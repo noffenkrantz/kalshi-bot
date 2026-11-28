@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 3859 snapshots from 2026-11-25 16:44 to 2026-11-28 23:04 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 3863 snapshots from 2026-11-25 16:44 to 2026-11-28 23:33 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-43,855 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+43,859 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 62 simulated bets so far; 62 have a closing price. Average edge when placed +4.0¢; average closing value +3.7¢ per contract. Kalshi moved toward Pinnacle's price after 47 of them and Pinnacle moved toward Kalshi's after 41. 50 have settled: 21 won, simulated profit $+15.50 on $1,294 staked.
 
@@ -16,14 +16,14 @@
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3061 | 31% | +1.3¢ | 1% | 329 | 2 | +9.0¢ | $+0.00 |
 | Japan - B.League One | 2012 | 34% | +2.9¢ | 4% | 17 | 8 | +4.3¢ | $-85.25 |
-| USA - American Hockey League | 1656 | 2% | +0.8¢ | 0% | 6 | 3 | +5.0¢ | $-0.82 |
+| USA - American Hockey League | 1657 | 2% | +0.8¢ | 0% | 7 | 3 | +5.0¢ | $-0.82 |
 | NHL | 1606 | 0% | +0.9¢ | 1% | 2,166 | 1 | +4.1¢ | – |
 | NBA | 958 | 0% | +0.7¢ | 1% | 52,316 | 5 | +1.5¢ | $+153.28 |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | England - Championship | 792 | 0% | +0.6¢ | 0% | 328 | 0 | – | – |
-| Australia - WNBL | 762 | 78% | +2.0¢ | 2% | 24 | 2 | -0.2¢ | $-0.45 |
+| Australia - WNBL | 763 | 78% | +2.0¢ | 2% | 24 | 2 | +0.6¢ | $-0.45 |
 | Russia - Kontinental Hockey League | 656 | 1% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Japan - J2 League | 585 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Finland - SM Liiga | 584 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
@@ -81,10 +81,10 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 549 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 551 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 39 | 3.4 pts | 5.6¢ | 5.4¢ | 4.9¢ | 4.7¢ | 4.8¢ | 4.8¢ | 13% |
-| Bolivia - Primera Division | 38 | 3.7 pts | 3.6¢ | 2.9¢ | 2.4¢ | 2.3¢ | 2.3¢ | 2.1¢ | 18% |
+| Bolivia - Primera Division | 39 | 3.7 pts | 3.7¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.3¢ | 2.0¢ | 18% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
 | USA - American Hockey League | 23 | 2.9 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.5¢ | 2.1¢ | 1.6¢ | 13% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
@@ -104,7 +104,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +2.7¢ | – |
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | – |
 | 11-28 19:17 | Manitoba Moose vs Belleville Senators (USA - American Hockey League) | YES Belleville Senators | 0.45 | 0.50 | +3.5¢ | +3.7¢ | lost $+0.00 |
-| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +1.8¢ | – |
+| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +3.4¢ | – |
 | 11-28 15:51 | Marshall vs East Texas A&M (NCAA) | NO Marshall | 0.22 | 0.26 | +3.1¢ | +4.2¢ | lost $+0.00 |
 | 11-28 13:07 | Harrogate Town vs Yeovil Town (England - National League) | NO Harrogate | 0.44 | 0.50 | +3.8¢ | +8.1¢ | – |
 | 11-28 11:58 | GV San Jose vs Real Potosi (Bolivia - Primera Division) | NO Real Potosi | 0.45 | 0.54 | +7.3¢ | +6.6¢ | lost $+0.00 |
