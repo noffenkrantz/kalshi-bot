@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 3832 snapshots from 2026-11-25 16:44 to 2026-11-28 21:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 3838 snapshots from 2026-11-25 16:44 to 2026-11-28 22:04 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-43,201 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+43,207 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-61 simulated bets so far; 61 have a closing price. Average edge when placed +4.0¢; average closing value +3.6¢ per contract. Kalshi moved toward Pinnacle's price after 46 of them and Pinnacle moved toward Kalshi's after 40. 50 have settled: 21 won, simulated profit $+15.50 on $1,294 staked.
+62 simulated bets so far; 61 have a closing price. Average edge when placed +4.0¢; average closing value +3.6¢ per contract. Kalshi moved toward Pinnacle's price after 46 of them and Pinnacle moved toward Kalshi's after 40. 50 have settled: 21 won, simulated profit $+15.50 on $1,294 staked.
 
 ## By league
 
@@ -23,7 +23,7 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | England - Championship | 789 | 0% | +0.6¢ | 0% | 327 | 0 | – | – |
-| Australia - WNBL | 750 | 78% | +2.0¢ | 2% | 24 | 2 | -1.6¢ | $-0.45 |
+| Australia - WNBL | 755 | 78% | +2.0¢ | 2% | 24 | 2 | -1.6¢ | $-0.45 |
 | Russia - Kontinental Hockey League | 650 | 1% | +0.8¢ | 0% | 1 | 0 | – | – |
 | Finland - SM Liiga | 582 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Japan - J2 League | 558 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | – | – |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +6.2¢ | – |
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +2.7¢ | – |
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-27 15:34 | IMT Novi Beograd vs Macva Sabac (Serbia - Super Liga) | NO IMT Novi Beograd | 0.35 | 0.40 | +3.3¢ | +3.9¢ | lost $+0.00 |
 | 11-27 11:44 | Yokohama Excellence vs Gifu Swoops (Japan - B.League One) | NO Gifu Swoops | 0.84 | 0.88 | +3.1¢ | +5.8¢ | lost $-0.85 |
 | 11-27 09:52 | VVV Venlo vs RKC Waalwijk (Netherlands - Eerste Divisie) | YES Venlo | 0.27 | 0.32 | +3.2¢ | +4.5¢ | – |
-| 11-27 09:10 | Jessika Ponchet vs Greet Minnen (ITF Women Trnava - QF) | NO Jessika Ponchet | 0.67 | 0.74 | +5.6¢ | +7.1¢ | won $+46.86 |
