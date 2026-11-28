@@ -81,13 +81,13 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 548 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 549 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 39 | 3.4 pts | 5.6¢ | 5.4¢ | 4.9¢ | 4.7¢ | 4.8¢ | 4.8¢ | 13% |
 | Bolivia - Primera Division | 38 | 3.7 pts | 3.6¢ | 2.9¢ | 2.4¢ | 2.3¢ | 2.3¢ | 2.1¢ | 18% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
 | USA - American Hockey League | 23 | 2.9 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.5¢ | 2.1¢ | 1.6¢ | 13% |
-| NBA | 14 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 1.0¢ | 1.0¢ | 0.8¢ | 43% |
+| NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
 | Lithuania - National Basketball League | 13 | 3.2 pts | 2.5¢ | 2.5¢ | 1.9¢ | 2.0¢ | 1.6¢ | 6.0¢ | 23% |
 | Serbia - Super Liga | 13 | 3.0 pts | 2.1¢ | 2.1¢ | 2.0¢ | 2.1¢ | 2.0¢ | 6.2¢ | 23% |
