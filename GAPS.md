@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 3773 snapshots from 2026-11-25 16:44 to 2026-11-28 20:40 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 3787 snapshots from 2026-11-25 16:44 to 2026-11-28 20:50 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-42,515 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+42,529 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 60 simulated bets so far; 60 have a closing price. Average edge when placed +4.0¢; average closing value +3.7¢ per contract. Kalshi moved toward Pinnacle's price after 44 of them and Pinnacle moved toward Kalshi's after 39. 47 have settled: 21 won, simulated profit $+15.50 on $1,294 staked.
 
@@ -23,7 +23,7 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | England - Championship | 786 | 0% | +0.6¢ | 0% | 328 | 0 | – | – |
-| Australia - WNBL | 693 | 76% | +2.0¢ | 2% | 24 | 2 | +2.2¢ | $-0.45 |
+| Australia - WNBL | 707 | 77% | +2.0¢ | 2% | 24 | 2 | +2.2¢ | $-0.45 |
 | Russia - Kontinental Hockey League | 644 | 1% | +0.8¢ | 0% | 2 | 0 | – | – |
 | Finland - SM Liiga | 580 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
@@ -81,12 +81,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 531 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 533 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 39 | 3.4 pts | 5.6¢ | 5.4¢ | 4.9¢ | 4.7¢ | 4.8¢ | 4.8¢ | 13% |
-| Bolivia - Primera Division | 32 | 3.7 pts | 3.7¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.1¢ | 19% |
+| Bolivia - Primera Division | 33 | 3.8 pts | 3.7¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.5¢ | 2.2¢ | 18% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
-| USA - American Hockey League | 22 | 2.9 pts | 3.5¢ | 3.1¢ | 2.9¢ | 2.6¢ | 2.1¢ | 1.7¢ | 14% |
+| USA - American Hockey League | 23 | 2.9 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.5¢ | 2.1¢ | 1.6¢ | 13% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
 | NBA | 13 | 3.1 pts | 1.4¢ | 1.4¢ | 1.2¢ | 1.0¢ | 1.0¢ | 0.8¢ | 38% |
 | Lithuania - National Basketball League | 13 | 3.2 pts | 2.5¢ | 2.5¢ | 1.9¢ | 2.0¢ | 1.6¢ | 6.0¢ | 23% |
