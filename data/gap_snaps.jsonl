@@ -43210,3 +43210,9 @@
 {"ts":"2026-11-28T22:17:15+00:00","ticker":"KXITFWMATCH-26NOV29ADETOM-ADE","league":"ITF Women Lousada - Final","fair":0.5443,"bid":0.5,"ask":0.54,"vol24":147}
 {"ts":"2026-11-28T22:17:48+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.5835,"bid":0.35,"ask":0.54,"vol24":25}
 {"ts":"2026-11-28T22:22:20+00:00","ticker":"KXITFWMATCH-26NOV29ADETOM-ADE","league":"ITF Women Lousada - Final","fair":0.5443,"bid":0.5,"ask":0.53,"vol24":147}
+{"ts":"2026-11-28T22:26:57+00:00","ticker":"KXITFWMATCH-26NOV29ADETOM-ADE","league":"ITF Women Lousada - Final","fair":0.5443,"bid":0.5,"ask":0.51,"vol24":147}
+{"ts":"2026-11-28T22:27:28+00:00","ticker":"KXAHLGAME-26NOV281900ROCMIL-MIL","league":"USA - American Hockey League","fair":0.5764,"bid":0.57,"ask":0.6,"vol24":28}
+{"ts":"2026-11-28T22:30:02+00:00","ticker":"KXAHLGAME-26NOV281900ROCMIL-MIL","league":"USA - American Hockey League","fair":0.5764,"bid":0.56,"ask":0.6,"vol24":28}
+{"ts":"2026-11-28T22:30:15+00:00","ticker":"KXAPFDDHGAME-26NOV28TRIREC-REC","league":"Paraguay - Division Profesional","fair":0.1351,"bid":0.12,"ask":0.13,"vol24":129218}
+{"ts":"2026-11-28T22:30:29+00:00","ticker":"KXAPFDDHGAME-26NOV28TRIREC-REC","league":"Paraguay - Division Profesional","fair":0.1304,"bid":0.12,"ask":0.13,"vol24":129218}
+{"ts":"2026-11-28T22:34:35+00:00","ticker":"KXNBAGAME-26NOV28OKCMIL-MIL","league":"NBA","fair":0.1706,"bid":0.15,"ask":0.16,"vol24":133348}
