@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4261 snapshots from 2026-11-25 16:44 to 2026-11-29 08:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4262 snapshots from 2026-11-25 16:44 to 2026-11-29 09:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-50,738 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+50,739 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-68 simulated bets so far; 68 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 53 of them and Pinnacle moved toward Kalshi's after 42. 58 have settled: 27 won, simulated profit $+155.40 on $1,497 staked.
+69 simulated bets so far; 68 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 53 of them and Pinnacle moved toward Kalshi's after 42. 58 have settled: 27 won, simulated profit $+155.40 on $1,497 staked.
 
 ## By league
 
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 11-29 09:09 | Marwan Ehab vs Karim Ibrahim (ATP Challenger Soma Bay - Qualifiers) | YES Marwan Ehab | 0.32 | 0.37 | +3.3¢ | – | – |
 | 11-29 06:16 | Matias Olivero Vidal vs Ezequiel Monferrer (ATP Challenger Temuco - Qualifiers) | NO Ezequiel Monferrer | 0.20 | 0.24 | +3.3¢ | +5.1¢ | – |
 | 11-29 06:09 | Mario Gonzalez Fernandez vs Karol Malirz (ATP Challenger Chisinau - Qualifiers) | YES Karol Malirz | 0.11 | 0.17 | +5.2¢ | +7.2¢ | – |
 | 11-29 05:34 | Tomas Martinez vs Alessio Vasquez Gehrke (ATP Challenger Temuco - Qualifiers) | YES Alessio Vasquez | 0.43 | 0.50 | +5.1¢ | +0.8¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-27 19:21 | Veltex Shizuoka vs Fukui Blowwinds (Japan - B.League One) | YES Veltex Shizuoka | 0.55 | 0.60 | +3.1¢ | +11.2¢ | won $+31.58 |
 | 11-27 18:29 | Portland Trail Blazers vs Golden State Warriors (NBA) | NO Golden State | 0.72 | 0.78 | +4.2¢ | +1.9¢ | won $+0.00 |
 | 11-27 18:19 | Augsburger Panther vs Eisbaren Berlin (Germany - DEL) | NO Eisbären Berlin | 0.37 | 0.43 | +3.9¢ | +6.1¢ | lost $+0.00 |
-| 11-27 17:19 | Sydney Uni Flames vs Townsville Fire (Australia - WNBL) | YES Sydney Uni Flames | 0.21 | 0.26 | +3.7¢ | -2.2¢ | lost $-0.45 |
