@@ -141,7 +141,7 @@ def test_experiments_favorites_only_and_sell_early(tmp_path):
                                            {"ts": T(-9), "ticker": "B-BRO", "result": "yes"}])
     d = build_data(tmp_path, CFG, NOW)
     main, fav, sell = d["modes"]["main"], d["modes"]["fav"], d["modes"]["sell"]
-    assert d["account"] == main["account"] and d["mode_order"] == ["main", "fav", "sell"]
+    assert d["account"] == main["account"] and d["mode_order"] == ["main", "fav", "deep", "topup", "sell"]
     # main: A lost (-10.42), B won: 18 x 55c = 9.90 + fee ceil(0.07*18*.2475)=0.32 -> cost 10.22, +7.78
     assert main["account"]["realized"] == round(-10.42 + 7.78, 2) and main["account"]["settled_n"] == 2
     assert fav["account"]["realized"] == 7.78 and fav["account"]["settled_n"] == 1
@@ -151,3 +151,30 @@ def test_experiments_favorites_only_and_sell_early(tmp_path):
     assert sell["settled"][-1]["how"] == "sold" and sell["settled"][-1]["exit_price"] == 0.47
     html = render(d)
     assert "Favorites only" in html and "Sell early" in html
+
+
+def test_buy_deeper_and_top_up_views(tmp_path):
+    from bot.gaps import fill_levels
+    # order book for YES: 10 at 55c, 30 at 56c, 50 at 58c; Pinnacle says 61c: 55 and 56 keep 3c+, 58 doesn't
+    levels = [(0.55, 10), (0.56, 30), (0.58, 50)]
+    f = fill_levels(levels, 0.61, 100.0, 0.03)
+    assert f["n"] == 40 and f["levels"] == [[0.55, 10], [0.56, 30]] and f["spent"] == 22.3
+    assert fill_levels(levels, 0.61, 100.0, 0.03, taken={0.55: 10, 0.56: 25})["n"] == 5      # top-up: only new ones
+    (tmp_path / "data").mkdir()
+    b = {**bet("A-BRO", -30, 0.55, 0.61, 10), "deep": f}                      # favourite, new-format bet
+    old = bet("B-BRO", -40, 0.55, 0.61, 10)                                    # before the order book was recorded
+    write(tmp_path, "gap_bets.jsonl", [old, b])
+    write(tmp_path, "gap_topups.jsonl", [{"ts": T(-28), "ticker": "A-BRO", "side": "yes", "fair": 0.61,
+                                          **fill_levels([(0.56, 20)], 0.61, 100 - 5.5, 0.03)}])
+    write(tmp_path, "gap_outcomes.jsonl", [{"ts": T(-10), "ticker": "A-BRO", "result": "yes"},
+                                           {"ts": T(-12), "ticker": "B-BRO", "result": "yes"}])
+    d = build_data(tmp_path, CFG, NOW)
+    M = d["modes"]
+    assert M["fav"]["account"]["settled_n"] == 2                               # both bets
+    assert M["deep"]["account"]["settled_n"] == 1 and M["deep"]["since"] == T(-30)   # only the new-format one
+    deep_cost = f["cost"]
+    assert M["deep"]["account"]["realized"] == round(40 - deep_cost, 2)
+    # top up: 10 at 55c (5.50 + 18c fee) + 20 at 56c (11.20 + 35c fee)
+    assert M["topup"]["settled"][0]["n"] == 30
+    assert M["topup"]["account"]["realized"] == round(30 - (5.5 + 0.18) - (11.2 + 0.35), 2)
+    assert M["topup"]["which"].startswith("Favorites only")

@@ -339,18 +339,17 @@ def edges(fair: float, bid: float | None, ask: float | None) -> dict:
     return out
 
 
-def available_at(kalshi: KalshiClient, ticker: str, side: str, price: float) -> int | None:
-    """Contracts of `side` for sale at `price` or better right now (None if the order book can't be read).
-    Buying YES at p takes NO bids at 1 - p or higher, and buying NO takes YES bids the same way."""
+def book_levels(kalshi: KalshiClient, ticker: str, side: str) -> list[tuple[float, int]] | None:
+    """Contracts of `side` for sale right now, cheapest first, as (price, how many); None if the order
+    book can't be read. Buying YES at p takes NO bids at 1 - p, and buying NO takes YES bids the same way."""
     try:
         d = kalshi.request("GET", f"/markets/{ticker}/orderbook")
     except KalshiError:
         return None
     ob = d.get("orderbook_fp") or d.get("orderbook") or {}
     other = "no" if side == "yes" else "yes"
-    rows = ob.get(f"{other}_dollars") or ob.get(other) or []
-    total = 0.0
-    for level in rows:
+    out = {}
+    for level in ob.get(f"{other}_dollars") or ob.get(other) or []:
         try:
             q_price, qty = to_float(level[0]), to_float(level[1], 0.0)
         except (TypeError, IndexError):
@@ -359,9 +358,41 @@ def available_at(kalshi: KalshiClient, ticker: str, side: str, price: float) -> 
             continue
         if q_price > 1:                   # older format: cents
             q_price /= 100
-        if q_price >= round(1 - price, 4) - 1e-9:
-            total += qty or 0.0
-    return int(total)
+        price = round(1 - q_price, 4)
+        out[price] = out.get(price, 0) + int(qty or 0)
+    return sorted(out.items())
+
+
+def available_at(kalshi: KalshiClient, ticker: str, side: str, price: float,
+                 levels: list[tuple[float, int]] | None = None) -> int | None:
+    """Contracts of `side` for sale at `price` or better right now (None if the order book can't be read)."""
+    levels = book_levels(kalshi, ticker, side) if levels is None else levels
+    if levels is None:
+        return None
+    return int(sum(q for p, q in levels if p <= price + 1e-9))
+
+
+def edge_at(fair_side: float, price: float) -> float:
+    return fair_side - price - fee_per_contract(price)
+
+
+def fill_levels(levels, fair_side: float, budget: float, min_edge: float, taken: dict | None = None) -> dict:
+    """Buy cheapest first, at every price that still leaves min_edge after the fee, until `budget`
+    dollars of contracts. `taken`: contracts already counted at each price (a top-up must not count
+    the same contracts twice). Kalshi's fee is charged per price level, rounded up."""
+    n, spent, cost, got = 0, 0.0, 0.0, []
+    for price, qty in levels or []:
+        if edge_at(fair_side, price) < min_edge:
+            break
+        free = qty - (taken or {}).get(price, 0)
+        k = min(free, math.floor((budget - spent) / price + 1e-9)) if free > 0 else 0
+        if k <= 0:
+            continue
+        n, spent = n + k, spent + k * price
+        cost += k * price + order_fee(price, k)
+        got.append([price, k])
+    return {"n": n, "spent": round(spent, 2), "cost": round(cost, 2),
+            "avg": round(spent / n, 4) if n else None, "levels": got}
 
 
 def size_bet(stake: float, price: float, available: int | None) -> dict:
@@ -475,7 +506,10 @@ def snapshot(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, now: da
                     best = (m, side, price, edge, fair)
         if best:
             m, side, price, edge, fair = best
-            size = size_bet(float(g["stake_usd"]), price, available_at(kalshi, m["ticker"], side, price))
+            levels = book_levels(kalshi, m["ticker"], side)
+            size = size_bet(float(g["stake_usd"]), price, available_at(kalshi, m["ticker"], side, price, levels))
+            size["deep"] = None if levels is None else fill_levels(
+                levels, fair if side == "yes" else 1 - fair, float(g["stake_usd"]), float(g["min_edge"]))
             bets.append({"ts": iso(now), "ticker": m["ticker"], "event": k["event"], "series": k["series"],
                          "league": p["league"], "team": outcome_name(m), "side": side, "price": round(price, 4),
                          "fair": round(fair if side == "yes" else 1 - fair, 4), "edge": round(edge, 4),

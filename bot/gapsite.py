@@ -80,13 +80,40 @@ def verdict(scored: list[dict], done: list[dict]) -> dict:
 
 MODES = [
     {"key": "main", "name": "All bets",
-     "about": "Buys whenever Kalshi is cheap enough compared with Pinnacle, and holds every bet until the game ends."},
+     "which": "Every game where Kalshi sells a side at least 3¢ below Pinnacle's price, after Kalshi's fee.",
+     "size": "Up to $100, at the single cheapest price only.",
+     "exit": "Holds every bet until the game ends."},
     {"key": "fav", "name": "Favorites only",
-     "about": "The same bets, but only when Pinnacle gives the side the bot backs more than a 50% chance."},
+     "which": "Like All bets, but only when Pinnacle gives the side it backs more than a 50% chance.",
+     "size": "Up to $100, at the single cheapest price only.",
+     "exit": "Holds every bet until the game ends."},
+    {"key": "deep", "name": "Favorites, buy deeper",
+     "which": "Favorites only (Pinnacle over 50%).",
+     "size": "Up to $100, starting at the cheapest price and also buying at the next prices up, as long as each "
+             "contract is still at least 3¢ below Pinnacle after the fee.",
+     "exit": "Holds every bet until the game ends."},
+    {"key": "topup", "name": "Favorites, top up",
+     "which": "Favorites only (Pinnacle over 50%).",
+     "size": "First buys like Favorites only, then keeps buying more of the same bet before the game whenever new "
+             "contracts show up at least 3¢ below Pinnacle, up to $100 per game in all.",
+     "exit": "Holds every bet until the game ends."},
     {"key": "sell", "name": "Sell early",
-     "about": "The same bets, but sells before the game if Kalshi will pay the price Pinnacle gave when the bet "
-              "was placed (paying Kalshi's fee again on the sale). Bets that never get there are held to the end."},
+     "which": "Every game, like All bets.",
+     "size": "Up to $100, at the single cheapest price only.",
+     "exit": "Sells before the game if Kalshi will pay the price Pinnacle gave when the bet was placed (paying "
+             "Kalshi's fee again); otherwise holds until the game ends."},
 ]
+
+
+def variant(b: dict, n: int, cost: float, spent: float) -> dict:
+    """The same bet with a different size (buy deeper / top up): new average price, cost, closing
+    value and result."""
+    v = {**b, "n": n, "cost": round(cost, 2), "available": n, "price": round(spent / n, 4) if n else b["price"]}
+    if b.get("close_fair") is not None:
+        v["clv"] = round(b["close_fair"] - v["price"], 4)
+    if b.get("result"):
+        v["profit"] = round((n if b["result"] == b["side"] else 0) - v["cost"], 2)
+    return v
 
 
 def account(bets: list[dict], settled_at: dict, latest_fair: dict, start: float, now: datetime, first: str,
@@ -183,10 +210,24 @@ def build_data(root: Path, cfg: dict, now: datetime | None = None) -> dict:
         state = {}
     start = float(g["bankroll_usd"])
     first = snaps[0]["ts"] if snaps else (min(b["ts"] for b in bets) if bets else iso(now))
+    fav = [b for b in bets if (b.get("fair") or 0) > 0.5]
+    new_format = [b for b in fav if "deep" in b]             # bets that recorded the whole order book
+    topups = {}
+    for r in read_jsonl(data / "gap_topups.jsonl"):
+        topups.setdefault(r["ticker"], []).append(r)
+    deep = [variant(b, b["deep"]["n"], b["deep"]["cost"], b["deep"]["spent"]) for b in new_format if b.get("deep")]
+    topped = []
+    for b in new_format:
+        extra = topups.get(b["ticker"], [])
+        n0 = b.get("filled") or 0
+        topped.append(variant(b, n0 + sum(r["n"] for r in extra), (b["cost"] if n0 else 0) + sum(r["cost"] for r in extra),
+                              n0 * b["price"] + sum(r["spent"] for r in extra)))
+    since_new = min((b["ts"] for b in new_format), default=None)
+    pick = {"main": bets, "fav": fav, "deep": deep, "topup": topped, "sell": bets}
     modes = {}
     for m in MODES:
-        subset = [b for b in bets if (b.get("fair") or 0) > 0.5] if m["key"] == "fav" else bets
-        modes[m["key"]] = {**m, **account(subset, settled_at, latest_fair, start, now, first, sell=m["key"] == "sell")}
+        modes[m["key"]] = {**m, "since": since_new if m["key"] in ("deep", "topup") else first,
+                           **account(pick[m["key"]], settled_at, latest_fair, start, now, first, sell=m["key"] == "sell")}
     tight = [s for s in snaps if _tight(s)]
     return {
         "updated": iso(now), "repo": repo_slug(root),
@@ -194,7 +235,7 @@ def build_data(root: Path, cfg: dict, now: datetime | None = None) -> dict:
                   "max_edge": float(g["max_edge"]), "mode": g.get("mode", "hourly"), "every": g["every_minutes"],
                   "poll": g.get("poll_seconds", 5)},
         "status": {"last_run": state.get("last_run"), "calls_today": state.get("calls"), "day": state.get("day")},
-        **{k: v for k, v in modes["main"].items() if k not in ("key", "name", "about")},   # the main page, as before
+        **{k: v for k, v in modes["main"].items() if k not in ("key", "name", "which", "size", "exit", "since")},
         "modes": modes, "mode_order": [m["key"] for m in MODES],
         "scan": {"rows": len(snaps), "since": first if snaps else None, "edge": _share_edge(tight) if tight else None},
     }

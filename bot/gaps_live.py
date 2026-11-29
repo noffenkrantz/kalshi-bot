@@ -21,7 +21,8 @@ import math
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from .gaps import (SPORTS, PinnAPI, PinnError, append_jsonl, available_at, budget, edges, game_series, is_side_event,
+from .gaps import (SPORTS, PinnAPI, PinnError, append_jsonl, available_at, book_levels, budget, edge_at, edges,
+                   fill_levels, game_series, is_side_event,
                    is_tie, kalshi_games, match, name_index, outcome_name, pairs, parse_event, read_jsonl, save_budget,
                    settings, settle, size_bet, write_report)
 from .kalshi import KalshiClient, KalshiError
@@ -60,6 +61,18 @@ class LiveGaps:
         self.games_bet = {b.get("event") for b in bets}      # one bet per game
         self.open_bets = {b["ticker"]: b for b in bets if (parse_time(b["starts"]) or now) > now}
         self.written: dict = {}        # ticker -> last (fair, bid, ask) written for an open bet
+        # "top up" view: contracts already counted per price, dollars spent, last check, per bet
+        self.taken: dict = {}
+        self.spent: dict = {}
+        self.topup_checked: dict = {}
+        for b in bets:
+            if "deep" in b and b.get("filled"):
+                self.taken.setdefault(b["ticker"], {})[b["price"]] = b["filled"]
+                self.spent[b["ticker"]] = b["filled"] * b["price"]
+        for r in read_jsonl(self.data / "gap_topups.jsonl"):
+            for price, k in r.get("levels") or []:
+                self.taken.setdefault(r["ticker"], {})[price] = self.taken.get(r["ticker"], {}).get(price, 0) + k
+            self.spent[r["ticker"]] = self.spent.get(r["ticker"], 0) + r.get("spent", 0)
         self.flagged: set = set()
         self.sweep_by_tickers = True
         self.scan: dict | None = None    # a re-pairing in progress
@@ -326,6 +339,9 @@ class LiveGaps:
                         continue
                     if best is None or edge > best[3]:
                         best = (t, side, price, edge, fair)
+            ob = self.open_bets.get(t)
+            if ob and "deep" in ob and (game["starts"] - now).total_seconds() / 60 >= float(self.g["min_minutes_before_start"]):
+                self.top_up(t, ob, fair, bid, ask, now)
             if t in self.open_bets and now < game["starts"]:
                 last = (round(fair, 4), bid, ask)
                 if self.written.get(t) != last:          # keeps the closing price of every open bet
@@ -336,12 +352,41 @@ class LiveGaps:
             t, side, price, edge, fair = best
             self.bet(t, side, price, fair, edge, game, link, now)
 
+    def top_up(self, t, b, fair, bid, ask, now) -> None:
+        """The "top up" view: after the first buy, keep buying the same side before the game whenever
+        contracts are for sale with min_edge left, up to stake_usd per game in all. Contracts already
+        counted (at the first buy or an earlier top-up) aren't counted again."""
+        side = b["side"]
+        fair_side = fair if side == "yes" else 1 - fair
+        price = ask if side == "yes" else (None if bid is None else round(1 - bid, 4))
+        if price is None or not 0 < price < 1 or edge_at(fair_side, price) < float(self.g["min_edge"]):
+            return
+        budget = float(self.g["stake_usd"]) - self.spent.get(t, 0)
+        last = self.topup_checked.get(t)
+        if budget < price or (last and now - last < timedelta(seconds=60)):
+            return
+        self.topup_checked[t] = now
+        levels = book_levels(self.kalshi, t, side)
+        fill = fill_levels(levels, fair_side, budget, float(self.g["min_edge"]), self.taken.get(t)) if levels else None
+        if not fill or not fill["n"]:
+            return
+        append_jsonl(self.data / "gap_topups.jsonl", [{"ts": iso(now), "ticker": t, "side": side,
+                                                       "fair": round(fair_side, 4), **fill}])
+        for p_, k in fill["levels"]:
+            self.taken.setdefault(t, {})[p_] = self.taken.get(t, {}).get(p_, 0) + k
+        self.spent[t] = self.spent.get(t, 0) + fill["spent"]
+        self.dirty = True
+
     def bet(self, t, side, price, fair, edge, game, link, now) -> None:
         m = next((x for x in link["kev"]["markets"] if x["ticker"] == t), {"ticker": t})
+        fair_side, stake = (fair if side == "yes" else 1 - fair), float(self.g["stake_usd"])
+        levels = book_levels(self.kalshi, t, side)          # the whole order book, read once
+        size = size_bet(stake, price, available_at(self.kalshi, t, side, price, levels))
+        # "buy deeper" view: also the next prices up, while each contract still has min_edge
+        size["deep"] = None if levels is None else fill_levels(levels, fair_side, stake, float(self.g["min_edge"]))
         row = {"ts": iso(now), "ticker": t, "event": link["kev"]["event"], "series": link["kev"]["series"],
                "league": game["league"], "team": outcome_name(m), "side": side, "price": round(price, 4),
-               "fair": round(fair if side == "yes" else 1 - fair, 4), "edge": round(edge, 4),
-               **size_bet(float(self.g["stake_usd"]), price, available_at(self.kalshi, t, side, price)),
+               "fair": round(fair_side, 4), "edge": round(edge, 4), **size,
                "starts": iso(game["starts"]),
                "pin_id": game["id"], "pin_teams": f"{game['home']} vs {game['away']}", "live": True}
         append_jsonl(self.data / "gap_bets.jsonl", [row])
@@ -351,6 +396,10 @@ class LiveGaps:
         self.have.add((t, side))
         self.games_bet.add(link["kev"]["event"])
         self.open_bets[t] = row
+        if row.get("filled"):
+            self.taken[t] = {row["price"]: row["filled"]}
+            self.spent[t] = row["filled"] * row["price"]
+            self.topup_checked[t] = now
         self.dirty, self.new_bets = True, self.new_bets + 1
         self.bets_placed += 1
         self.say(f"  bet {side.upper()} {row['team']} ({game['league']}) at {price:.2f}, Pinnacle fair "

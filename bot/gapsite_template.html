@@ -90,7 +90,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .modes button:hover{border-color:var(--muted);color:var(--ink)}
 .modes button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .modes button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.about{font-size:15px;color:var(--ink2);margin:-4px 0 14px;max-width:70ch}
+.view{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 18px;padding:12px 16px;border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:10px;font-size:15px;max-width:760px}
+.view dt{color:var(--muted);font-weight:600}
+.view dd{margin:0;color:var(--ink)}
+@media(max-width:600px){.view{grid-template-columns:1fr}.view dd{margin-bottom:6px}}
+.cmp button{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--accent);cursor:pointer;text-align:left}
+.cmp tr.on td{background:color-mix(in srgb,var(--accent) 8%,transparent)}
 .foot{border-top:1px solid var(--rule);color:var(--ink2);font-size:15px}
 .foot p+p{margin-top:6px}
 .foot a{color:var(--accent)}
@@ -110,7 +115,7 @@ table{font-size:15px}
 <header class="band"><div class="wrap">
   <p class="fl" style="font-size:15px;margin-bottom:8px">Experiment: buy on Kalshi when it's cheaper than Pinnacle's price</p>
   <div class="modes" id="modes" role="tablist" aria-label="Experiment"></div>
-  <p class="about" id="about"></p>
+  <dl class="view" id="view"></dl>
   <h1 id="finding">Loading results</h1>
   <p class="sub" id="why" style="font-size:19px"></p>
   <div class="cards">
@@ -119,6 +124,7 @@ table{font-size:15px}
     <div class="card"><h3>Proof: does it make money?</h3><div class="fv" id="p-v"></div><div class="fl" id="p-l"></div>
       <div class="prog" aria-hidden="true"><i id="p-bar"></i></div><div class="fl" id="p-p"></div><span class="state" id="p-s"></span></div>
   </div>
+  <div id="compare" style="margin-top:26px"></div>
   <div class="status" style="margin-top:18px">
     <p class="fl" id="subline"></p>
     <button type="button" class="btn" id="reload" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 4v5h-5"/></svg><span>Reload latest</span></button>
@@ -177,7 +183,15 @@ function render() {
   if (!D.modes || !D.modes[MODE]) MODE = 'main';
   $('modes').innerHTML = order.map(k => `<button type="button" role="tab" data-k="${k}" aria-selected="${k === MODE}">${esc(D.modes[k].name)}</button>`).join('');
   $('modes').hidden = order.length < 2;
-  $('about').textContent = M.about || '';
+  const since = M.since ? new Date(M.since).toLocaleString('en-US', {month: 'short', day: 'numeric'}) : '';
+  $('view').innerHTML = M.which ? [['Which bets', M.which], ['How much', M.size], ['When it sells', M.exit],
+    ['Counting since', ['deep', 'topup'].includes(MODE)
+      ? (since ? since + ' (this view needs order-book details the bot only started recording then)'
+               : 'The next favorite bet. This view needs order-book details the bot only started recording on Nov 29, so older bets can’t be replayed.')
+      : since + ' (replays every bet since the start)']]
+    .map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('') : '';
+  $('compare').innerHTML = order.length > 1 ? `<p class="fl" style="font-weight:600;color:var(--ink);margin-bottom:4px">All views side by side</p><div class="scroll"><table class="stack cmp"><thead><tr><th>View</th><th class="n">Bets</th><th class="n">Settled</th><th class="n">Profit</th><th class="n">vs Pinnacle's final price</th><th class="n">Since</th></tr></thead><tbody>` +
+    order.map(k => { const X = D.modes[k], XA = X.account, XV = X.verdict; return `<tr class="${k === MODE ? 'on' : ''}"><td class="q"><button type="button" data-k="${k}">${esc(X.name)}</button></td><td class="n">${XA.placed_n}</td><td class="n">${XA.settled_n}</td><td class="n ${XA.settled_n ? cls(XA.realized) : ''}">${XA.settled_n ? money(XA.realized, true) : '–'}</td><td class="n ${cls(XV.mean)}">${XV.n ? `${sc(XV.mean)} <span class="meta" style="display:inline">(${XV.beat} of ${XV.n})</span>` : '–'}</td><td class="n">${X.since ? new Date(X.since).toLocaleString('en-US', {month: 'short', day: 'numeric'}) : (['deep', 'topup'].includes(k) ? 'next bet' : '–')}</td></tr>`; }).join('') + `</tbody></table></div>` : '';
   // ---- the read
   const head = {early: 'Too early to tell', promising: 'Promising so far', leaning: 'Leaning positive, not proven yet', not_working: 'Not working so far'}[V.state];
   $('finding').textContent = head;
@@ -299,14 +313,16 @@ s.addEventListener('pointermove', e => {
 });
 s.addEventListener('pointerleave', () => { const c = document.getElementById('cross'); if (c) c.style.display = 'none'; tip.hidden = true; });
 
-$('modes').addEventListener('click', e => {
+const pickMode = e => {
   const k = e.target.closest('button')?.dataset.k;
   if (!k || k === MODE) return;
   MODE = k;
   try { localStorage.setItem(MODEKEY, k); } catch (err) {}
   history.replaceState(null, '', k === 'main' ? location.pathname + location.search : '#' + k);
   render();
-});
+};
+$('modes').addEventListener('click', pickMode);
+$('compare').addEventListener('click', pickMode);
 render();
 
 // ---- on GitHub Pages: pull the newest results straight from the repo (no redeploy needed)
