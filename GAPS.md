@@ -81,10 +81,10 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 620 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.4¢ | 20% |
+| All | 621 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.4¢ | 20% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 59 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.2¢ | 4.2¢ | 4.9¢ | 12% |
-| Bolivia - Primera Division | 40 | 3.8 pts | 3.7¢ | 2.9¢ | 2.4¢ | 2.3¢ | 2.3¢ | 2.0¢ | 18% |
+| Bolivia - Primera Division | 41 | 3.8 pts | 3.8¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.4¢ | 2.1¢ | 17% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
 | USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
