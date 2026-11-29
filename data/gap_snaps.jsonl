@@ -53537,3 +53537,5 @@
 {"ts":"2026-11-29T14:10:54+00:00","ticker":"KXSRBSLGAME-26NOV29NPACZV-NPA","league":"Serbia - Super Liga","fair":0.1529,"bid":0.1,"ask":0.11,"vol24":1543}
 {"ts":"2026-11-29T14:21:05+00:00","ticker":"KXSRBSLGAME-26NOV29NPACZV-NPA","league":"Serbia - Super Liga","fair":0.1523,"bid":0.1,"ask":0.11,"vol24":1543}
 {"ts":"2026-11-29T14:28:18+00:00","ticker":"KXSRBSLGAME-26NOV29NPACZV-NPA","league":"Serbia - Super Liga","fair":0.1523,"bid":0.11,"ask":0.12,"vol24":1543}
+{"ts":"2026-11-29T14:31:53+00:00","ticker":"KXBBSERIEA2GAME-26NOV291200FORSAS-FOR","league":"Italy - Serie A2","fair":0.255,"bid":0.3,"ask":0.31,"vol24":141}
+{"ts":"2026-11-29T14:33:26+00:00","ticker":"KXLIGMAGGAME-26NOV291200ROUGAP-GAP","league":"France - Ligue Magnus","fair":0.2625,"bid":0.16,"ask":0.22,"vol24":3}
