@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4409 snapshots from 2026-11-25 16:44 to 2026-11-29 14:33 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4410 snapshots from 2026-11-25 16:44 to 2026-11-29 14:35 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-53,541 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+53,543 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-74 simulated bets so far; 73 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 57 of them and Pinnacle moved toward Kalshi's after 43. 63 have settled: 29 won, simulated profit $+200.38 on $1,550 staked.
+75 simulated bets so far; 73 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 57 of them and Pinnacle moved toward Kalshi's after 43. 63 have settled: 29 won, simulated profit $+200.38 on $1,550 staked.
 
 ## By league
 
@@ -48,7 +48,7 @@
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | Czech Republic - Extraliga | 532 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
-| Germany - DEL | 524 | 19% | +1.3¢ | 1% | 0 | 2 | +6.8¢ | $+0.00 |
+| Germany - DEL | 525 | 18% | +1.4¢ | 1% | 0 | 3 | +6.8¢ | $+0.00 |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 512 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | USA - Major League Soccer | 510 | 0% | +0.6¢ | 0% | 1,336 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | – | – |
 | 11-29 14:33 | GAP vs Rouen Dragons (France - Ligue Magnus) | YES Rapaces de Gap | 0.22 | 0.26 | +3.0¢ | – | – |
 | 11-29 14:00 | Novi Pazar vs Crvena Zvezda (Serbia - Super Liga) | YES Novi Pazar | 0.10 | 0.14 | +3.4¢ | +5.2¢ | – |
 | 11-29 13:22 | Dinamo Basket Sassari vs Pallacanestro 2.015 Forli (Italy - Serie A2) | NO Pallacanestro 2.015 Forli | 0.69 | 0.74 | +3.9¢ | +5.5¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-28 04:49 | Milwaukee Admirals vs Rockford Icehogs (USA - American Hockey League) | YES Milwaukee Admirals | 0.51 | 0.57 | +4.1¢ | +6.6¢ | won $+3.30 |
 | 11-28 04:32 | Jensi Dipakbhai Kanabar vs Florentine Dekkers (ITF Women Kolkata - SF) | YES Jensi Dipakbhai Kanabar | 0.84 | 0.89 | +3.8¢ | +4.3¢ | won $+3.76 |
 | 11-28 04:05 | Sportivo Trinidense vs Deportivo Recoleta (Paraguay - Division Profesional) | YES CD Recoleta | 0.09 | 0.14 | +3.9¢ | +4.6¢ | won $+0.00 |
-| 11-28 03:02 | Priska Madelyn Nugroho vs Kamonwan Yodpetch (ITF Women Kolkata - SF) | YES Priska Madelyn Nugroho | 0.83 | 0.88 | +4.2¢ | +5.2¢ | won $+2.40 |
