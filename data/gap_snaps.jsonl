@@ -45165,3 +45165,18 @@
 {"ts":"2026-11-29T00:58:32+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7521,"bid":0.63,"ask":0.75,"vol24":214}
 {"ts":"2026-11-29T01:00:34+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7521,"bid":0.64,"ask":0.75,"vol24":214}
 {"ts":"2026-11-29T01:01:04+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7521,"bid":0.65,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:02:10+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7521,"bid":0.64,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:03:10+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7521,"bid":0.65,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:03:23+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7877,"bid":0.65,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:03:29+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7877,"bid":0.66,"ask":0.74,"vol24":214}
+{"ts":"2026-11-29T01:03:46+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7762,"bid":0.66,"ask":0.74,"vol24":214}
+{"ts":"2026-11-29T01:03:55+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7826,"bid":0.65,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:04:25+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7805,"bid":0.65,"ask":0.75,"vol24":214}
+{"ts":"2026-11-29T01:04:56+00:00","ticker":"KXNBAGAME-26NOV28OKCMIL-MIL","league":"NBA","fair":0.1645,"bid":0.15,"ask":0.16,"vol24":271673}
+{"ts":"2026-11-29T01:04:56+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7789,"bid":0.71,"ask":0.75,"vol24":428}
+{"ts":"2026-11-29T01:06:40+00:00","ticker":"KXBLEAGUEONEGAME-26NOV290335FENOKA-OKA","league":"Japan - B.League One","fair":0.5801,"bid":0.63,"ask":0.64,"vol24":0}
+{"ts":"2026-11-29T01:08:24+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.775,"bid":0.71,"ask":0.75,"vol24":428}
+{"ts":"2026-11-29T01:09:03+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7773,"bid":0.71,"ask":0.8,"vol24":428}
+{"ts":"2026-11-29T01:09:19+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7794,"bid":0.71,"ask":0.8,"vol24":428}
+{"ts":"2026-11-29T01:09:49+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7727,"bid":0.72,"ask":0.8,"vol24":428}
+{"ts":"2026-11-29T01:11:34+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7669,"bid":0.72,"ask":0.8,"vol24":428}
