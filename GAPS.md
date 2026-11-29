@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4229 snapshots from 2026-11-25 16:44 to 2026-11-29 08:23 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4239 snapshots from 2026-11-25 16:44 to 2026-11-29 08:34 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-50,084 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+50,097 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 68 simulated bets so far; 68 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 53 of them and Pinnacle moved toward Kalshi's after 42. 58 have settled: 27 won, simulated profit $+155.40 on $1,497 staked.
 
@@ -15,7 +15,7 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3209 | 30% | +1.3¢ | 1% | 320 | 2 | +9.0¢ | $-1.45 |
-| Japan - B.League One | 2254 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-85.25 |
+| Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-85.25 |
 | USA - American Hockey League | 1795 | 2% | +0.7¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1674 | 0% | +0.8¢ | 1% | 2,188 | 1 | +4.1¢ | $+60.85 |
 | NBA | 1098 | 0% | +0.7¢ | 1% | 39,798 | 5 | +1.3¢ | $+297.10 |
