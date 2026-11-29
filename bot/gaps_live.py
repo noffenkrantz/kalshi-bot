@@ -30,6 +30,7 @@ from .util import iso, parse_time, to_float, utcnow
 LIVE_DEFAULTS = {"poll_seconds": 5, "kalshi_sweep_seconds": 30, "rematch_minutes": 30, "snapshot_minutes": 60,
                  "move_points": 0.02}
 FOLLOW_SECONDS = (5, 15, 60, 300)
+SCAN_PER_TICK = 4        # Kalshi leagues read per tick while re-pairing (about one request each)
 MOVED = 0.005            # a fair-price change smaller than half a point is noise
 
 
@@ -61,6 +62,8 @@ class LiveGaps:
         self.written: dict = {}        # ticker -> last (fair, bid, ask) written for an open bet
         self.flagged: set = set()
         self.sweep_by_tickers = True
+        self.scan: dict | None = None    # a re-pairing in progress
+        self.last_scan: dict = {}
         self.slow: dict = {}           # sport -> next poll time, when pinnapi sends full lists instead of changes
         self.next = {"rematch": now, "poll": now, "sweep": now + timedelta(seconds=30),
                      "snapshot": now + timedelta(minutes=5), "settle": now + timedelta(minutes=10),
@@ -81,6 +84,8 @@ class LiveGaps:
                 "moves_logged": self.moves_logged, "moves_waiting": len(self.pending), "bets_placed": self.bets_placed,
                 "pinnapi_requests": self.pinn.calls, "slowed_sports": sorted(s for s, t in self.slow.items() if t > now),
                 "kalshi_batch_reads": self.sweep_by_tickers, "last_error": self.last_error,
+                "last_pairing": self.last_scan, "pairing_now": None if self.scan is None else
+                f"{self.scan['i']} of {len(self.scan['series'])} leagues",
                 "settings": {k: self.g.get(k) for k in ("poll_seconds", "kalshi_sweep_seconds", "min_edge", "stake_usd",
                                                        "bankroll_usd", "move_points", "sports")}}
 
@@ -100,6 +105,8 @@ class LiveGaps:
         try:
             if self._due("rematch", now, timedelta(minutes=float(g["rematch_minutes"]))):
                 self.rematch(now)
+            elif self.scan is not None:
+                self.scan_step(now)
             if self.links and self._due("poll", now, timedelta(seconds=float(g["poll_seconds"]))):
                 self.poll(now)
         except PinnError as e:
@@ -142,6 +149,11 @@ class LiveGaps:
 
     # ---- pairing -----------------------------------------------------------------------------
     def rematch(self, now: datetime) -> None:
+        """Start re-pairing: fresh Pinnacle lists now, then Kalshi's leagues a few per tick (see
+        scan_step), so polling, sweeps and saving never stop for long, and Kalshi isn't hit with
+        hundreds of requests at once. The old pairs stay in use until the new set is ready."""
+        if self.scan is not None:
+            return                                          # the last one is still going
         pin = {}
         for sport in self.g["sports"]:
             if sport not in SPORTS:
@@ -153,12 +165,23 @@ class LiveGaps:
                     game = parse_event(e)
                     if game:
                         pin[game["id"]] = game
+        self.pin.update(pin)
         horizon = now + timedelta(hours=float(self.g["window_hours"]))
         games = [x for x in pin.values() if now < x["starts"] <= horizon]
+        self.scan = {"started": now, "games": games, "idx": name_index(games), "kev": [],
+                     "series": game_series(self.root, self.g["skip_series"], self.kalshi, now), "i": 0}
+        self.scan_step(now)
+
+    def scan_step(self, now: datetime) -> None:
+        sc = self.scan
+        chunk = sc["series"][sc["i"]:sc["i"] + SCAN_PER_TICK]
+        sc["i"] += len(chunk)
+        sc["kev"] += kalshi_games(self.kalshi, chunk, say=self.say)
+        if sc["i"] < len(sc["series"]):
+            return
         links, by_ticker = {}, {}
-        idx = name_index(games)
-        for k in kalshi_games(self.kalshi, game_series(self.root, self.g["skip_series"], self.kalshi, now), say=self.say):
-            hit = match(k, games, float(self.g["match_score"]), idx)
+        for k in sc["kev"]:
+            hit = match(k, sc["games"], float(self.g["match_score"]), sc["idx"])
             if not hit:
                 continue
             p, sides, _ = hit
@@ -170,10 +193,12 @@ class LiveGaps:
                 by_ticker[m["ticker"]] = (p["id"], "draw" if is_tie(m) else sides.get(outcome_name(m)))
                 self.quotes[m["ticker"]] = (to_float(m.get("yes_bid_dollars")), to_float(m.get("yes_ask_dollars")))
                 self.vol24[m["ticker"]] = round(to_float(m.get("volume_24h_fp"), 0.0))
-        self.pin.update(pin)
         self.links, self.by_ticker = links, by_ticker
-        self.say(f"live gaps: {len(links)} Kalshi games paired with Pinnacle ({len(by_ticker)} prices), "
-                 f"watching every {self.g['poll_seconds']} s")
+        self.scan, self.last_scan = None, {"leagues": len(sc["series"]),
+                                           "seconds": round((now - sc["started"]).total_seconds())}
+        self.say(f"live gaps: {len(links)} Kalshi games paired with Pinnacle ({len(by_ticker)} prices) "
+                 f"across {len(sc['series'])} Kalshi leagues in {self.last_scan['seconds']} s, watching every "
+                 f"{self.g['poll_seconds']} s")
         for pid in links:
             self.evaluate(pid, now)
 

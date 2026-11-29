@@ -214,7 +214,7 @@ class Supervisor:
         if want and self.live is None:
             from .gaps import PinnAPI
             from .gaps_live import LiveGaps
-            self.live = LiveGaps(self.root, self.cfg, KalshiClient("prod"),
+            self.live = LiveGaps(self.root, self.cfg, KalshiClient("prod", min_interval=0.2),   # gentler on Kalshi
                                  PinnAPI(os.environ["PINNAPI_KEY"], sleep=lambda _s: None), clock=self.clock, say=self.log)
             self.log("gap tracker: live mode on")
         elif not want and self.live is not None:

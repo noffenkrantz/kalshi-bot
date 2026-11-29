@@ -162,3 +162,19 @@ def test_results_are_picked_up_soon_after_the_game_and_published_at_once(tmp_pat
     live.tick()
     assert [o["result"] for o in rows(tmp_path, "gap_outcomes.jsonl")] == ["yes"]
     assert live.new_results == 1 and live.dirty and (tmp_path / "site" / "gaps.json").exists()
+
+
+def test_pairing_runs_a_few_leagues_per_tick(tmp_path):
+    live, clock, kalshi, pinn, _ = setup(tmp_path)
+    extra = [{"series": f"KXAAA{i}GAME", "category": "Sports"} for i in range(8)]        # 8 empty leagues first
+    (tmp_path / "data" / "niche_survey.json").write_text(json.dumps({"series": extra + [{"series": "KXEFLL2GAME", "category": "Sports"}]}))
+    kalshi.iter_markets = lambda max_markets=1000, **p: iter(
+        [kalshi.market(t) for t in kalshi.q] if p["series_ticker"] == "KXEFLL2GAME" else [])
+    live.tick()
+    assert live.links == {} and live.status(clock.t)["pairing_now"] == "4 of 9 leagues"
+    clock.t += timedelta(seconds=1)
+    live.tick()
+    assert live.links == {}
+    clock.t += timedelta(seconds=1)
+    live.tick()
+    assert len(live.links) == 1 and live.scan is None and live.last_scan["leagues"] == 9
