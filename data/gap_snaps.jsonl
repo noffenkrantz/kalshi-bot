@@ -54323,3 +54323,6 @@
 {"ts":"2026-11-29T16:11:25+00:00","ticker":"KXBBSERIEA2GAME-26NOV291200FORSAS-FOR","league":"Italy - Serie A2","fair":0.255,"bid":0.23,"ask":0.26,"vol24":160}
 {"ts":"2026-11-29T16:12:26+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OLIMON-MON","league":"ATP Challenger Temuco - Qualifiers","fair":0.751,"bid":0.76,"ask":0.77,"vol24":105}
 {"ts":"2026-11-29T16:12:57+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OLIMON-MON","league":"ATP Challenger Temuco - Qualifiers","fair":0.751,"bid":0.75,"ask":0.77,"vol24":105}
+{"ts":"2026-11-29T16:15:32+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OLIMON-MON","league":"ATP Challenger Temuco - Qualifiers","fair":0.751,"bid":0.76,"ask":0.77,"vol24":105}
+{"ts":"2026-11-29T16:16:34+00:00","ticker":"KXBBSERIEA2GAME-26NOV291200FORSAS-FOR","league":"Italy - Serie A2","fair":0.255,"bid":0.24,"ask":0.25,"vol24":160}
+{"ts":"2026-11-29T16:19:40+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OLIMON-MON","league":"ATP Challenger Temuco - Qualifiers","fair":0.7497,"bid":0.75,"ask":0.77,"vol24":105}
