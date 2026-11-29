@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4402 snapshots from 2026-11-25 16:44 to 2026-11-29 14:00 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4404 snapshots from 2026-11-25 16:44 to 2026-11-29 14:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-53,533 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+53,536 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-73 simulated bets so far; 72 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 56 of them and Pinnacle moved toward Kalshi's after 43. 63 have settled: 29 won, simulated profit $+200.38 on $1,550 staked.
+73 simulated bets so far; 73 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 57 of them and Pinnacle moved toward Kalshi's after 43. 63 have settled: 29 won, simulated profit $+200.38 on $1,550 staked.
 
 ## By league
 
@@ -55,7 +55,7 @@
 | Netherlands - Eredivisie | 510 | 0% | +0.6¢ | 0% | 24 | 0 | – | – |
 | France - Ligue 1 | 510 | 0% | +0.4¢ | 0% | 391 | 0 | – | – |
 | Turkey - Super League | 504 | 0% | +0.6¢ | 0% | 122 | 0 | – | – |
-| Serbia - Super Liga | 501 | 0% | +1.6¢ | 0% | 3 | 2 | +3.9¢ | $+0.00 |
+| Serbia - Super Liga | 502 | 0% | +1.6¢ | 0% | 3 | 2 | +4.0¢ | $+0.00 |
 | Czech Republic - First Liga | 501 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Norway - Eliteserien | 486 | 0% | +0.5¢ | 0% | 5 | 0 | – | – |
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
@@ -81,10 +81,10 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 685 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 686 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
-| Bolivia - Primera Division | 41 | 3.8 pts | 3.8¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.4¢ | 2.1¢ | 17% |
+| Bolivia - Primera Division | 42 | 3.8 pts | 3.7¢ | 2.9¢ | 2.4¢ | 2.4¢ | 2.3¢ | 2.0¢ | 19% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
 | Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 14:00 | Novi Pazar vs Crvena Zvezda (Serbia - Super Liga) | YES Novi Pazar | 0.10 | 0.14 | +3.4¢ | – | – |
+| 11-29 14:00 | Novi Pazar vs Crvena Zvezda (Serbia - Super Liga) | YES Novi Pazar | 0.10 | 0.14 | +3.4¢ | +4.0¢ | – |
 | 11-29 13:22 | Dinamo Basket Sassari vs Pallacanestro 2.015 Forli (Italy - Serie A2) | NO Pallacanestro 2.015 Forli | 0.69 | 0.74 | +3.9¢ | +5.7¢ | – |
 | 11-29 12:24 | Adler Mannheim vs Augsburger Panther (Germany - DEL) | YES Augsburger Panther | 0.25 | 0.29 | +3.2¢ | +7.5¢ | – |
 | 11-29 09:39 | Janos Fekete vs Brian Bozemoj (ATP Challenger Trnava - Qualifiers) | NO Janos Fekete | 0.65 | 0.70 | +3.6¢ | +4.6¢ | won $+10.02 |
@@ -108,7 +108,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-29 06:09 | Mario Gonzalez Fernandez vs Karol Malirz (ATP Challenger Chisinau - Qualifiers) | YES Karol Malirz | 0.11 | 0.17 | +5.2¢ | +6.5¢ | – |
 | 11-29 05:34 | Tomas Martinez vs Alessio Vasquez Gehrke (ATP Challenger Temuco - Qualifiers) | YES Alessio Vasquez | 0.43 | 0.50 | +5.1¢ | +8.1¢ | – |
 | 11-29 04:40 | Kumamoto Volters vs Ehime Orange Vikings (Japan - B.League One) | YES Ehime Orange Vikings | 0.18 | 0.22 | +3.3¢ | +4.9¢ | won $+55.05 |
-| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | +6.2¢ | – |
+| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | +6.0¢ | – |
 | 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | +3.3¢ | lost $-20.09 |
 | 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +6.4¢ | lost $+0.00 |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +4.3¢ | lost $+0.00 |

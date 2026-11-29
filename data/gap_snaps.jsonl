@@ -53531,3 +53531,6 @@
 {"ts":"2026-11-29T13:39:26+00:00","ticker":"KXUKRPLGAME-26NOV29KARPOL-POL","league":"Ukraine - Premier League","fair":0.4738,"bid":0.47,"ask":0.49,"vol24":63}
 {"ts":"2026-11-29T13:39:26+00:00","ticker":"KXUKRPLGAME-26NOV29KARPOL-KAR","league":"Ukraine - Premier League","fair":0.2388,"bid":0.22,"ask":0.24,"vol24":112}
 {"ts":"2026-11-29T14:00:20+00:00","ticker":"KXSRBSLGAME-26NOV29NPACZV-NPA","league":"Serbia - Super Liga","fair":0.1399,"bid":0.09,"ask":0.1,"vol24":1478}
+{"ts":"2026-11-29T14:05:22+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29GONMAL-MAL","league":"ATP Challenger Chisinau - Qualifiers","fair":0.1754,"bid":0.14,"ask":0.15,"vol24":23}
+{"ts":"2026-11-29T14:05:22+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OZDTAL-OZD","league":"ATP Challenger Chisinau - Qualifiers","fair":0.2301,"bid":0.2,"ask":0.21,"vol24":1464}
+{"ts":"2026-11-29T14:09:16+00:00","ticker":"KXSRBSLGAME-26NOV29NPACZV-NPA","league":"Serbia - Super Liga","fair":0.1399,"bid":0.1,"ask":0.11,"vol24":1543}
