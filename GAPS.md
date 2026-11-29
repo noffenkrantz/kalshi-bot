@@ -81,15 +81,15 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 669 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 671 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 41 | 3.8 pts | 3.8¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.4¢ | 2.1¢ | 17% |
 | Finland - SM Liiga | 30 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 20% |
 | USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
+| Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
 | Serbia - Super Liga | 16 | 3.1 pts | 2.2¢ | 2.1¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.6¢ | 19% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
-| Germany - DEL | 15 | 3.1 pts | 3.3¢ | 3.1¢ | 2.3¢ | 2.2¢ | 2.2¢ | 1.5¢ | 20% |
 | Thailand - League 1 | 15 | 3.2 pts | 2.8¢ | 2.6¢ | 1.6¢ | 1.3¢ | 1.2¢ | 1.1¢ | 20% |
 | Indonesia - Super League | 14 | 2.5 pts | 2.1¢ | 1.9¢ | 1.3¢ | 1.1¢ | 0.9¢ | 0.8¢ | 29% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
