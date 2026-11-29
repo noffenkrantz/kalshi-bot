@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4670 snapshots from 2026-11-25 16:44 to 2026-11-29 21:37 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4673 snapshots from 2026-11-25 16:44 to 2026-11-29 21:41 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-55,422 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
+55,425 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
 
-79 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 61 of them and Pinnacle moved toward Kalshi's after 45. 75 have settled: 36 won, simulated profit $+107.91 on $1,723 staked.
+79 simulated bets so far; 79 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 62 of them and Pinnacle moved toward Kalshi's after 46. 76 have settled: 36 won, simulated profit $+106.57 on $1,724 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3666 | 26% | +1.8¢ | 4% | 376 | 3 | +7.6¢ | $-1.45 |
+| NCAA | 3666 | 26% | +1.8¢ | 4% | 376 | 3 | +7.6¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1985 | 2% | +0.8¢ | 0% | 1 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1720 | 0% | +0.8¢ | 1% | 2,194 | 1 | +4.1¢ | $+60.85 |
@@ -36,7 +36,7 @@
 | Brazil - Serie A | 657 | 0% | +0.4¢ | 0% | 309 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Bolivia - Primera Division | 618 | 0% | +1.9¢ | 3% | 212 | 4 | +5.5¢ | $-67.03 |
+| Bolivia - Primera Division | 621 | 0% | +1.9¢ | 3% | 217 | 4 | +5.0¢ | $-67.03 |
 | Finland - SM Liiga | 616 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Poland - Ekstraklasa | 594 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -99,8 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | – | – |
-| 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | – |
+| 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | +3.5¢ | – |
+| 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | lost $-1.34 |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
 | 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | +2.9¢ | won $+0.00 |
 | 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | won $+0.00 |
