@@ -53084,3 +53084,5 @@
 {"ts":"2026-11-29T12:51:39+00:00","ticker":"KXDELGAME-26NOV290800AUGADL-AUG","league":"Germany - DEL","fair":0.3248,"bid":0.27,"ask":0.3,"vol24":811}
 {"ts":"2026-11-29T12:52:10+00:00","ticker":"KXDELGAME-26NOV290800AUGADL-AUG","league":"Germany - DEL","fair":0.3248,"bid":0.26,"ask":0.3,"vol24":811}
 {"ts":"2026-11-29T12:52:41+00:00","ticker":"KXDELGAME-26NOV290800AUGADL-AUG","league":"Germany - DEL","fair":0.3248,"bid":0.27,"ask":0.31,"vol24":811}
+{"ts":"2026-11-29T13:05:20+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OZDTAL-OZD","league":"ATP Challenger Chisinau - Qualifiers","fair":0.2325,"bid":0.19,"ask":0.2,"vol24":1464}
+{"ts":"2026-11-29T13:13:50+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29OZDTAL-OZD","league":"ATP Challenger Chisinau - Qualifiers","fair":0.2325,"bid":0.2,"ask":0.21,"vol24":1464}
