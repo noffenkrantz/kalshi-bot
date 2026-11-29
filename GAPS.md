@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4069 snapshots from 2026-11-25 16:44 to 2026-11-29 03:08 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4083 snapshots from 2026-11-25 16:44 to 2026-11-29 03:18 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-46,679 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+46,696 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-64 simulated bets so far; 63 have a closing price. Average edge when placed +4.0¢; average closing value +3.8¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 54 have settled: 23 won, simulated profit $-49.68 on $1,367 staked.
+64 simulated bets so far; 64 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 54 have settled: 23 won, simulated profit $-49.68 on $1,367 staked.
 
 ## By league
 
@@ -15,11 +15,11 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3119 | 31% | +1.3¢ | 1% | 329 | 2 | +9.0¢ | $-1.45 |
-| Japan - B.League One | 2128 | 36% | +2.9¢ | 4% | 16 | 9 | +3.6¢ | $-85.25 |
+| Japan - B.League One | 2129 | 36% | +2.9¢ | 4% | 16 | 9 | +3.6¢ | $-85.25 |
 | USA - American Hockey League | 1719 | 2% | +0.7¢ | 0% | 5 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1654 | 0% | +0.8¢ | 1% | 2,214 | 1 | +4.1¢ | – |
 | NBA | 1002 | 0% | +0.7¢ | 1% | 52,136 | 5 | +1.3¢ | $+153.28 |
-| Australia - WNBL | 931 | 70% | +2.8¢ | 7% | 24 | 2 | +8.0¢ | $-0.45 |
+| Australia - WNBL | 939 | 69% | +2.8¢ | 7% | 24 | 2 | +7.0¢ | $-0.45 |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 804 | 0% | +0.6¢ | 0% | 330 | 0 | – | – |
@@ -81,12 +81,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 577 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 20% |
+| All | 580 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
-| Japan - B.League One | 51 | 3.5 pts | 5.3¢ | 5.2¢ | 4.7¢ | 4.4¢ | 4.3¢ | 4.3¢ | 10% |
+| Japan - B.League One | 52 | 3.5 pts | 5.2¢ | 5.1¢ | 4.6¢ | 4.3¢ | 4.2¢ | 4.2¢ | 12% |
 | Bolivia - Primera Division | 39 | 3.7 pts | 3.7¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.3¢ | 2.0¢ | 18% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
-| USA - American Hockey League | 23 | 2.9 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.5¢ | 2.1¢ | 1.6¢ | 13% |
+| USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
 | Serbia - Super Liga | 14 | 3.2 pts | 2.1¢ | 2.0¢ | 2.0¢ | 2.0¢ | 2.0¢ | 6.0¢ | 21% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
@@ -99,14 +99,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | – | – |
+| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | +7.3¢ | – |
 | 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -1.8¢ | – |
 | 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +5.0¢ | – |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +6.2¢ | – |
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +1.5¢ | – |
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | – |
 | 11-28 19:17 | Manitoba Moose vs Belleville Senators (USA - American Hockey League) | YES Belleville Senators | 0.45 | 0.50 | +3.5¢ | +3.7¢ | lost $+0.00 |
-| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +18.3¢ | – |
+| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +16.2¢ | – |
 | 11-28 15:51 | Marshall vs East Texas A&M (NCAA) | NO Marshall | 0.22 | 0.26 | +3.1¢ | +4.2¢ | lost $+0.00 |
 | 11-28 13:07 | Harrogate Town vs Yeovil Town (England - National League) | NO Harrogate | 0.44 | 0.50 | +3.8¢ | +8.1¢ | – |
 | 11-28 11:58 | GV San Jose vs Real Potosi (Bolivia - Primera Division) | NO Real Potosi | 0.45 | 0.54 | +7.3¢ | +6.6¢ | lost $+0.00 |
