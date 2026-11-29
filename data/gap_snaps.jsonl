@@ -45889,3 +45889,5 @@
 {"ts":"2026-11-29T01:39:06+00:00","ticker":"KXWKBLGAME-26NOV290200BLUBNK-BLU","league":"Korea - WKBL","fair":0.4166,"bid":0.39,"ask":0.44,"vol24":0}
 {"ts":"2026-11-29T01:39:06+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-TAS","league":"Australia - WNBL","fair":0.7673,"bid":0.72,"ask":0.82,"vol24":428}
 {"ts":"2026-11-29T01:39:06+00:00","ticker":"KXWNBLGAME-26NOV282300CANTAS-CAN","league":"Australia - WNBL","fair":0.2327,"bid":0.19,"ask":0.29,"vol24":187}
+{"ts":"2026-11-29T01:54:52+00:00","ticker":"KXBLEAGUEONEGAME-26NOV290335FENOKA-OKA","league":"Japan - B.League One","fair":0.641,"bid":0.55,"ask":0.66,"vol24":0}
+{"ts":"2026-11-29T01:55:54+00:00","ticker":"KXBLEAGUEONEGAME-26NOV290335FENOKA-OKA","league":"Japan - B.League One","fair":0.641,"bid":0.56,"ask":0.66,"vol24":0}
