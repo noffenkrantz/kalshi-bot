@@ -217,3 +217,4 @@
 {"ts":"2026-11-29T14:03:36+00:00","kind":"followup","ticker":"KXRAIN-26NOV29-NOLA","signal_detected":"2026-11-29T13:03:34+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
 {"ts":"2026-11-29T14:26:47+00:00","kind":"followup","ticker":"KXRAIN-26NOV29-SDF","signal_detected":"2026-11-29T13:26:46+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
 {"ts":"2026-11-29T14:26:47+00:00","kind":"followup","ticker":"KXRAIN-26NOV29-IND","signal_detected":"2026-11-29T13:26:46+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
+{"ts":"2026-11-29T14:31:56+00:00","kind":"followup","ticker":"KXRAIN-26NOV29-OKC","signal_detected":"2026-11-29T13:31:42+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}

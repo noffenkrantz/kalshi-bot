@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T14:26:53+00:00",
+ "updated": "2026-11-29T14:36:58+00:00",
  "markets_open": 74,
  "markets_in_play": 37,
  "stations_known": 37,
  "signals_today": 7,
  "bets_today": 0,
- "station_checks_since_start": 17533,
+ "station_checks_since_start": 17640,
  "recent_errors": [
   "2026-11-29T13:01:13+00:00 weather data for KXRAIN-26NOV29-MKE: GET https://api.weather.gov/stations/KMKE/observations -> HTTP 503: <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>\nAn error occurred while processing your request.<p>\nReference&#32;&#35;102&#46;8c4ddb17&#46;1795957273&#46;1abd88b0\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;102&#46;8c4ddb17&#46;1795957273&#46;1abd88b0</P>\n</BODY></HTML>\n"
  ],
@@ -16,6 +16,6 @@
  "last_research_error": null,
  "gap_tracker": true,
  "gap_mode": "live",
- "last_gap_snapshot": "2026-11-29T14:17:26+00:00",
+ "last_gap_snapshot": "2026-11-29T14:27:27+00:00",
  "last_gaps_error": null
 }
