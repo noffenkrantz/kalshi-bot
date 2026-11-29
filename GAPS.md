@@ -6,7 +6,7 @@
 
 55,204 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
 
-78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 45. 72 have settled: 35 won, simulated profit $+108.73 on $1,722 staked.
+78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 45. 73 have settled: 35 won, simulated profit $+108.15 on $1,723 staked.
 
 ## By league
 
@@ -28,7 +28,7 @@
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | England - Premier League | 738 | 0% | +0.5¢ | 0% | 6,052 | 0 | – | – |
 | Italy - Serie B | 681 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| France - Ligue Magnus | 668 | 34% | +2.9¢ | 11% | 0 | 4 | +5.4¢ | $-68.26 |
+| France - Ligue Magnus | 668 | 34% | +2.9¢ | 11% | 0 | 4 | +5.4¢ | $-68.84 |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 657 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
@@ -100,7 +100,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
 | 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | – |
-| 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | – |
+| 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
 | 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | +2.9¢ | – |
 | 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | won $+0.00 |
 | 11-29 14:33 | GAP vs Rouen Dragons (France - Ligue Magnus) | YES Rapaces de Gap | 0.22 | 0.26 | +3.0¢ | +9.7¢ | – |
