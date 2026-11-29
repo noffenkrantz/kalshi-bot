@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4113 snapshots from 2026-11-25 16:44 to 2026-11-29 04:01 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4121 snapshots from 2026-11-25 16:44 to 2026-11-29 04:12 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-47,395 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+47,403 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 64 simulated bets so far; 64 have a closing price. Average edge when placed +4.0¢; average closing value +3.8¢ per contract. Kalshi moved toward Pinnacle's price after 49 of them and Pinnacle moved toward Kalshi's after 41. 55 have settled: 24 won, simulated profit $+94.14 on $1,394 staked.
 
@@ -15,7 +15,7 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3137 | 30% | +1.3¢ | 1% | 326 | 2 | +9.0¢ | $-1.45 |
-| Japan - B.League One | 2155 | 36% | +2.9¢ | 4% | 16 | 9 | +3.6¢ | $-85.25 |
+| Japan - B.League One | 2160 | 36% | +2.9¢ | 4% | 16 | 9 | +3.6¢ | $-85.25 |
 | USA - American Hockey League | 1733 | 2% | +0.7¢ | 0% | 5 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1658 | 0% | +0.8¢ | 1% | 2,207 | 1 | +4.1¢ | – |
 | NBA | 1018 | 0% | +0.7¢ | 1% | 49,274 | 5 | +1.3¢ | $+297.10 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 590 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 21% |
+| All | 594 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 52 | 3.5 pts | 5.2¢ | 5.1¢ | 4.6¢ | 4.3¢ | 4.2¢ | 4.2¢ | 12% |
 | Bolivia - Primera Division | 39 | 3.7 pts | 3.7¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.3¢ | 2.0¢ | 18% |
@@ -91,17 +91,17 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | Serbia - Super Liga | 14 | 3.2 pts | 2.1¢ | 2.0¢ | 2.0¢ | 2.0¢ | 2.0¢ | 6.0¢ | 21% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
 | Lithuania - National Basketball League | 13 | 3.2 pts | 2.5¢ | 2.5¢ | 1.9¢ | 2.0¢ | 1.6¢ | 6.0¢ | 23% |
+| Korea Republic - K League 2 | 12 | 2.7 pts | 2.9¢ | 1.7¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.9¢ | 33% |
 | Russia - Kontinental Hockey League | 11 | 3.2 pts | 3.2¢ | 2.7¢ | 2.7¢ | 2.4¢ | 2.3¢ | 1.9¢ | 0% |
-| Korea Republic - K League 2 | 11 | 2.7 pts | 2.9¢ | 1.7¢ | 1.0¢ | 0.9¢ | 1.0¢ | 0.9¢ | 36% |
 | England - National League | 11 | 2.6 pts | 2.3¢ | 1.8¢ | 1.4¢ | 0.9¢ | 1.0¢ | 1.0¢ | 36% |
 
 ## Latest simulated bets
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | +5.4¢ | – |
+| 11-29 03:08 | S Mert Ozdemir vs Luka Talan Lopatic (ATP Challenger Chisinau - Qualifiers) | YES S Mert Ozdemir | 0.17 | 0.22 | +3.9¢ | +5.0¢ | – |
 | 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -1.8¢ | – |
-| 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +5.0¢ | – |
+| 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +4.8¢ | – |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +6.2¢ | – |
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +1.5¢ | won $+143.82 |
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | – |
