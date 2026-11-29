@@ -48754,3 +48754,6 @@
 {"ts":"2026-11-29T05:44:14+00:00","ticker":"KXBLEAGUEONEGAME-26NOV290335FENOKA-OKA","league":"Japan - B.League One","fair":0.6525,"bid":0.08,"ask":0.69,"vol24":0}
 {"ts":"2026-11-29T05:44:44+00:00","ticker":"KXBLEAGUEONEGAME-26NOV290335FENOKA-OKA","league":"Japan - B.League One","fair":0.6525,"bid":0.05,"ask":0.69,"vol24":0}
 {"ts":"2026-11-29T05:56:00+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29MARVAA-VAA","league":"ATP Challenger Temuco - Qualifiers","fair":0.4686,"bid":0.44,"ask":0.49,"vol24":261}
+{"ts":"2026-11-29T06:02:46+00:00","ticker":"KXITFWMATCH-26NOV29ADETOM-ADE","league":"ITF Women Lousada - Final","fair":0.5392,"bid":0.54,"ask":0.55,"vol24":2257}
+{"ts":"2026-11-29T06:05:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29MARVAA-VAA","league":"ATP Challenger Temuco - Qualifiers","fair":0.4686,"bid":0.44,"ask":0.47,"vol24":267}
+{"ts":"2026-11-29T06:09:09+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29GONMAL-MAL","league":"ATP Challenger Chisinau - Qualifiers","fair":0.1691,"bid":0.1,"ask":0.11,"vol24":0}
