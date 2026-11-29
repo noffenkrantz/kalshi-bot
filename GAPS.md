@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4346 snapshots from 2026-11-25 16:44 to 2026-11-29 11:20 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4347 snapshots from 2026-11-25 16:44 to 2026-11-29 11:39 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-52,009 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+52,545 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 70 simulated bets so far; 70 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 53 of them and Pinnacle moved toward Kalshi's after 44. 59 have settled: 27 won, simulated profit $+155.40 on $1,497 staked.
 
@@ -14,64 +14,64 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3263 | 29% | +1.3¢ | 1% | 320 | 2 | +9.0¢ | $-1.45 |
+| NCAA | 3281 | 29% | +1.3¢ | 1% | 320 | 2 | +9.0¢ | $-1.45 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-85.25 |
-| USA - American Hockey League | 1843 | 2% | +0.8¢ | 0% | 0 | 3 | +5.0¢ | $+2.48 |
-| NHL | 1686 | 0% | +0.8¢ | 1% | 2,176 | 1 | +4.1¢ | $+60.85 |
-| NBA | 1158 | 0% | +0.7¢ | 1% | 36,562 | 5 | +1.3¢ | $+297.10 |
+| USA - American Hockey League | 1859 | 2% | +0.8¢ | 0% | 0 | 3 | +5.0¢ | $+2.48 |
+| NHL | 1690 | 0% | +0.8¢ | 1% | 2,166 | 1 | +4.1¢ | $+60.85 |
+| NBA | 1178 | 0% | +0.7¢ | 1% | 35,440 | 5 | +1.3¢ | $+297.10 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
-| England - Championship | 828 | 0% | +0.6¢ | 0% | 352 | 0 | – | – |
+| England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Russia - Kontinental Hockey League | 728 | 1% | +0.7¢ | 0% | 0 | 0 | – | – |
-| England - Premier League | 684 | 0% | +0.5¢ | 0% | 5,076 | 0 | – | – |
-| Italy - Serie B | 627 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Italy - Serie C Group C | 621 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| Italy - Serie C Group A | 618 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| Germany - 3. Liga | 618 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Finland - SM Liiga | 608 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
-| Belgium - Pro League | 603 | 0% | +0.6¢ | 0% | 2 | 0 | – | – |
-| Spain - Segunda Division | 597 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
-| Spain - La Liga | 597 | 0% | +0.7¢ | 0% | 6,111 | 0 | – | – |
+| Russia - Kontinental Hockey League | 730 | 1% | +0.7¢ | 0% | 0 | 0 | – | – |
+| England - Premier League | 702 | 0% | +0.6¢ | 0% | 5,357 | 0 | – | – |
+| Italy - Serie B | 639 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
+| Italy - Serie C Group C | 633 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Italy - Serie C Group A | 630 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
+| Germany - 3. Liga | 624 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
+| Belgium - Pro League | 615 | 0% | +0.6¢ | 0% | 3 | 0 | – | – |
+| Finland - SM Liiga | 610 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
+| Spain - Segunda Division | 609 | 0% | +0.5¢ | 0% | 2 | 0 | – | – |
+| Spain - La Liga | 609 | 0% | +0.7¢ | 0% | 6,241 | 0 | – | – |
 | Korea Republic - K League 2 | 594 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| Indonesia - Super League | 558 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Germany - Bundesliga | 555 | 0% | +0.6¢ | 0% | 580 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
-| Germany - Bundesliga | 546 | 0% | +0.6¢ | 0% | 558 | 0 | – | – |
-| Poland - Ekstraklasa | 540 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
-| Germany - Bundesliga 2 | 540 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
+| Sweden - Allsvenskan | 552 | 0% | +0.6¢ | 0% | 5 | 0 | – | – |
+| Poland - Ekstraklasa | 549 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
+| Bolivia - Primera Division | 547 | 0% | +2.0¢ | 3% | 232 | 3 | +5.5¢ | $-67.03 |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
-| Bolivia - Primera Division | 538 | 0% | +2.0¢ | 3% | 232 | 3 | +5.5¢ | $-67.03 |
-| Sweden - Allsvenskan | 528 | 0% | +0.6¢ | 0% | 3 | 0 | – | – |
-| Italy - Serie A | 525 | 0% | +0.6¢ | 0% | 1,404 | 0 | – | – |
-| France - Ligue Magnus | 521 | 35% | +2.4¢ | 8% | 0 | 1 | +3.8¢ | $-68.26 |
+| Italy - Serie A | 534 | 0% | +0.6¢ | 0% | 1,494 | 0 | – | – |
+| France - Ligue Magnus | 531 | 35% | +2.4¢ | 8% | 0 | 1 | +3.8¢ | $-68.26 |
+| Brazil - Serie A | 519 | 0% | +0.4¢ | 0% | 289 | 0 | – | – |
+| Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
 | USA - Major League Soccer | 510 | 0% | +0.6¢ | 0% | 1,336 | 0 | – | – |
-| Thailand - League 1 | 510 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
-| Brazil - Serie A | 501 | 0% | +0.4¢ | 0% | 309 | 0 | – | – |
-| Czech Republic - Extraliga | 498 | 10% | +1.6¢ | 0% | 0 | 0 | – | – |
-| France - Ligue 1 | 492 | 0% | +0.4¢ | 0% | 380 | 0 | – | – |
-| Turkey - Super League | 489 | 0% | +0.5¢ | 0% | 108 | 0 | – | – |
-| Netherlands - Eredivisie | 489 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
-| Italy - Serie C Group B | 488 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | – |
-| Serbia - Super Liga | 482 | 0% | +1.6¢ | 0% | 3 | 1 | +3.9¢ | $+0.00 |
+| Czech Republic - Extraliga | 510 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
+| Netherlands - Eredivisie | 498 | 0% | +0.6¢ | 0% | 10 | 0 | – | – |
+| France - Ligue 1 | 498 | 0% | +0.4¢ | 0% | 382 | 0 | – | – |
+| Italy - Serie C Group B | 497 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | – |
+| Turkey - Super League | 495 | 0% | +0.5¢ | 0% | 115 | 0 | – | – |
+| Serbia - Super Liga | 488 | 0% | +1.6¢ | 0% | 3 | 1 | +3.9¢ | $+0.00 |
+| Czech Republic - First Liga | 483 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
-| Germany - DEL | 471 | 20% | +1.1¢ | 0% | 0 | 1 | +6.1¢ | $+0.00 |
-| Czech Republic - First Liga | 471 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Norway - Eliteserien | 444 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Germany - DEL | 481 | 20% | +1.1¢ | 0% | 0 | 1 | +6.1¢ | $+0.00 |
+| Norway - Eliteserien | 459 | 0% | +0.5¢ | 0% | 2 | 0 | – | – |
 | Korea Republic - K League 1 | 441 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Netherlands - Eerste Divisie | 428 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
-| South Africa - PSL | 424 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
-| Hungary - NB 1 | 417 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| Mexico - Liga MX | 414 | 0% | +0.6¢ | 0% | 9,356 | 0 | – | – |
-| Czech Republic - FNL | 405 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| Paraguay - Division Profesional | 393 | 0% | +1.5¢ | 10% | 80 | 1 | +4.6¢ | $+0.00 |
+| Netherlands - Eerste Divisie | 431 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
+| South Africa - PSL | 430 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
+| Hungary - NB 1 | 423 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Mexico - Liga MX | 420 | 0% | +0.6¢ | 0% | 9,326 | 0 | – | – |
+| Czech Republic - FNL | 411 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
+| Paraguay - Division Profesional | 402 | 0% | +1.5¢ | 10% | 77 | 1 | +4.6¢ | $+0.00 |
+| Chile - Primera Division | 396 | 0% | +0.6¢ | 0% | 6 | 0 | – | – |
 | Ecuador - Serie A | 393 | 0% | +0.4¢ | 0% | 105 | 0 | – | – |
-| Chile - Primera Division | 378 | 0% | +0.6¢ | 0% | 5 | 0 | – | – |
 | Portugal - Liga 2 | 363 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Bulgaria - First League | 348 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Croatia - HNL | 339 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| Austria - Bundesliga | 339 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Bulgaria - First League | 351 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
+| Austria - Bundesliga | 348 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Croatia - HNL | 345 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | ITF Men Heraklion - R16 | 322 | 4% | +1.4¢ | 1% | 182 | 1 | -4.8¢ | $+0.00 |
 | ITF Men Santa Cruz - R16 | 310 | 1% | +1.6¢ | 1% | 245 | 1 | +2.4¢ | $-0.09 |
 
@@ -81,14 +81,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 653 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 654 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 41 | 3.8 pts | 3.8¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.4¢ | 2.1¢ | 17% |
 | Finland - SM Liiga | 30 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 20% |
 | USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
+| Serbia - Super Liga | 16 | 3.1 pts | 2.2¢ | 2.1¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.6¢ | 19% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
-| Serbia - Super Liga | 15 | 3.1 pts | 2.0¢ | 2.0¢ | 2.0¢ | 2.1¢ | 2.1¢ | 5.8¢ | 20% |
 | Thailand - League 1 | 15 | 3.2 pts | 2.8¢ | 2.6¢ | 1.6¢ | 1.3¢ | 1.2¢ | 1.1¢ | 20% |
 | Indonesia - Super League | 14 | 2.5 pts | 2.1¢ | 1.9¢ | 1.3¢ | 1.1¢ | 0.9¢ | 0.8¢ | 29% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
