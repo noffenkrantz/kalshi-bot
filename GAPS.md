@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4429 snapshots from 2026-11-25 16:44 to 2026-11-29 14:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4440 snapshots from 2026-11-25 16:44 to 2026-11-29 15:02 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-53,944 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+53,959 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 76 simulated bets so far; 76 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 59 of them and Pinnacle moved toward Kalshi's after 44. 64 have settled: 30 won, simulated profit $+200.38 on $1,550 staked.
 
@@ -41,13 +41,13 @@
 | Bolivia - Primera Division | 574 | 0% | +1.9¢ | 3% | 207 | 3 | +5.5¢ | $-67.03 |
 | Poland - Ekstraklasa | 573 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | Brazil - Serie A | 573 | 0% | +0.4¢ | 0% | 289 | 0 | – | – |
-| France - Ligue Magnus | 568 | 34% | +2.6¢ | 8% | 0 | 3 | +4.1¢ | $-68.26 |
+| France - Ligue Magnus | 572 | 34% | +2.6¢ | 8% | 0 | 3 | +4.1¢ | $-68.26 |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie A | 558 | 0% | +0.6¢ | 0% | 1,633 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
+| Germany - DEL | 542 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Czech Republic - Extraliga | 540 | 10% | +1.6¢ | 0% | 0 | 0 | – | – |
-| Germany - DEL | 539 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | Italy - Serie C Group B | 518 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
@@ -81,14 +81,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 695 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 697 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 63 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
-| Bolivia - Primera Division | 42 | 3.8 pts | 3.7¢ | 2.9¢ | 2.4¢ | 2.4¢ | 2.3¢ | 2.0¢ | 19% |
+| Bolivia - Primera Division | 43 | 3.8 pts | 3.7¢ | 2.9¢ | 2.4¢ | 2.3¢ | 2.3¢ | 2.0¢ | 19% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 25 | 3.0 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 12% |
+| Serbia - Super Liga | 17 | 3.1 pts | 2.1¢ | 2.0¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.5¢ | 24% |
 | Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
-| Serbia - Super Liga | 16 | 3.1 pts | 2.2¢ | 2.1¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.6¢ | 19% |
 | Czech Republic - Extraliga | 16 | 3.2 pts | 3.3¢ | 3.3¢ | 2.9¢ | 2.6¢ | 2.1¢ | 1.6¢ | 6% |
 | NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
 | Thailand - League 1 | 15 | 3.2 pts | 2.8¢ | 2.6¢ | 1.6¢ | 1.3¢ | 1.2¢ | 1.1¢ | 20% |
