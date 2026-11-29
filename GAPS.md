@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4420 snapshots from 2026-11-25 16:44 to 2026-11-29 14:44 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4429 snapshots from 2026-11-25 16:44 to 2026-11-29 14:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-53,931 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+53,944 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-76 simulated bets so far; 75 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 57 of them and Pinnacle moved toward Kalshi's after 43. 63 have settled: 29 won, simulated profit $+200.38 on $1,550 staked.
+76 simulated bets so far; 76 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 59 of them and Pinnacle moved toward Kalshi's after 44. 64 have settled: 30 won, simulated profit $+200.38 on $1,550 staked.
 
 ## By league
 
@@ -41,14 +41,14 @@
 | Bolivia - Primera Division | 574 | 0% | +1.9¢ | 3% | 207 | 3 | +5.5¢ | $-67.03 |
 | Poland - Ekstraklasa | 573 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | Brazil - Serie A | 573 | 0% | +0.4¢ | 0% | 289 | 0 | – | – |
+| France - Ligue Magnus | 568 | 34% | +2.6¢ | 8% | 0 | 3 | +4.1¢ | $-68.26 |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| France - Ligue Magnus | 561 | 34% | +2.5¢ | 8% | 0 | 3 | +4.2¢ | $-68.26 |
 | Italy - Serie A | 558 | 0% | +0.6¢ | 0% | 1,633 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Czech Republic - Extraliga | 540 | 10% | +1.6¢ | 0% | 0 | 0 | – | – |
+| Germany - DEL | 539 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
-| Germany - DEL | 534 | 18% | +1.4¢ | 2% | 0 | 3 | +6.2¢ | $+0.00 |
 | Italy - Serie C Group B | 518 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Netherlands - Eredivisie | 513 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 694 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 695 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 63 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 42 | 3.8 pts | 3.7¢ | 2.9¢ | 2.4¢ | 2.4¢ | 2.3¢ | 2.0¢ | 19% |
@@ -99,14 +99,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | – | – |
+| 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | +4.1¢ | – |
 | 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | – |
 | 11-29 14:33 | GAP vs Rouen Dragons (France - Ligue Magnus) | YES Rapaces de Gap | 0.22 | 0.26 | +3.0¢ | +4.6¢ | – |
 | 11-29 14:00 | Novi Pazar vs Crvena Zvezda (Serbia - Super Liga) | YES Novi Pazar | 0.10 | 0.14 | +3.4¢ | +5.2¢ | – |
 | 11-29 13:22 | Dinamo Basket Sassari vs Pallacanestro 2.015 Forli (Italy - Serie A2) | NO Pallacanestro 2.015 Forli | 0.69 | 0.74 | +3.9¢ | +5.5¢ | – |
 | 11-29 12:24 | Adler Mannheim vs Augsburger Panther (Germany - DEL) | YES Augsburger Panther | 0.25 | 0.29 | +3.2¢ | +7.5¢ | – |
 | 11-29 09:39 | Janos Fekete vs Brian Bozemoj (ATP Challenger Trnava - Qualifiers) | NO Janos Fekete | 0.65 | 0.70 | +3.6¢ | +4.6¢ | won $+10.02 |
-| 11-29 09:09 | Marwan Ehab vs Karim Ibrahim (ATP Challenger Soma Bay - Qualifiers) | YES Marwan Ehab | 0.32 | 0.37 | +3.3¢ | +0.1¢ | – |
+| 11-29 09:09 | Marwan Ehab vs Karim Ibrahim (ATP Challenger Soma Bay - Qualifiers) | YES Marwan Ehab | 0.32 | 0.37 | +3.3¢ | +0.1¢ | won $+0.00 |
 | 11-29 06:16 | Matias Olivero Vidal vs Ezequiel Monferrer (ATP Challenger Temuco - Qualifiers) | NO Ezequiel Monferrer | 0.20 | 0.24 | +3.3¢ | +4.9¢ | – |
 | 11-29 06:09 | Mario Gonzalez Fernandez vs Karol Malirz (ATP Challenger Chisinau - Qualifiers) | YES Karol Malirz | 0.11 | 0.17 | +5.2¢ | +6.5¢ | – |
 | 11-29 05:34 | Tomas Martinez vs Alessio Vasquez Gehrke (ATP Challenger Temuco - Qualifiers) | YES Alessio Vasquez | 0.43 | 0.50 | +5.1¢ | +8.1¢ | – |

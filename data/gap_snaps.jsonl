@@ -53929,3 +53929,16 @@
 {"ts":"2026-11-29T14:43:05+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.22,"ask":0.23,"vol24":0}
 {"ts":"2026-11-29T14:44:39+00:00","ticker":"KXBBSERIEA2GAME-26NOV291200FORSAS-FOR","league":"Italy - Serie A2","fair":0.255,"bid":0.23,"ask":0.26,"vol24":158}
 {"ts":"2026-11-29T14:44:57+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4535,"bid":0.31,"ask":0.4,"vol24":1}
+{"ts":"2026-11-29T14:45:10+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4535,"bid":0.32,"ask":0.4,"vol24":1}
+{"ts":"2026-11-29T14:45:10+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.21,"ask":0.23,"vol24":0}
+{"ts":"2026-11-29T14:45:42+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4508,"bid":0.32,"ask":0.44,"vol24":1}
+{"ts":"2026-11-29T14:45:42+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.21,"ask":0.24,"vol24":0}
+{"ts":"2026-11-29T14:45:42+00:00","ticker":"KXLIGMAGGAME-26NOV291200ROUGAP-GAP","league":"France - Ligue Magnus","fair":0.2656,"bid":0.16,"ask":0.23,"vol24":3}
+{"ts":"2026-11-29T14:46:12+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4508,"bid":0.33,"ask":0.44,"vol24":1}
+{"ts":"2026-11-29T14:46:12+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.22,"ask":0.23,"vol24":0}
+{"ts":"2026-11-29T14:46:42+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4508,"bid":0.33,"ask":0.43,"vol24":1}
+{"ts":"2026-11-29T14:47:12+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4508,"bid":0.34,"ask":0.43,"vol24":1}
+{"ts":"2026-11-29T14:48:36+00:00","ticker":"KXLIGMAGGAME-26NOV291230BORMAR-MAR","league":"France - Ligue Magnus","fair":0.4408,"bid":0.34,"ask":0.43,"vol24":1}
+{"ts":"2026-11-29T14:48:46+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV29GONMAL-MAL","league":"ATP Challenger Chisinau - Qualifiers","fair":0.1773,"bid":0.14,"ask":0.16,"vol24":190}
+{"ts":"2026-11-29T14:51:20+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.21,"ask":0.24,"vol24":0}
+{"ts":"2026-11-29T14:52:22+00:00","ticker":"KXDELGAME-26NOV291030LOWNUR-LOW","league":"Germany - DEL","fair":0.2799,"bid":0.21,"ask":0.23,"vol24":0}
