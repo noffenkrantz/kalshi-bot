@@ -192,3 +192,24 @@ def test_pairing_shortlist_finds_the_same_games():
         a, b = match(kev, pin, 0.8), match(kev, pin, 0.8, idx)
         assert (a and a[0]["id"]) == (b and b[0]["id"])
     assert match({"teams": ["St. John's", "Louisville"], "time": None, "day": NOW.date()}, pin, 0.8, idx) is None
+
+
+def test_game_series_adds_kalshis_own_list_once_a_day(tmp_path):
+    from bot.gaps import game_series
+
+    class K:
+        calls = 0
+
+        def request(self, method, path, params=None):
+            K.calls += 1
+            assert path == "/series" and params == {"category": "Sports"}
+            return {"series": [{"ticker": "KXUFCFIGHT"}, {"ticker": "KXNFLGAME"}, {"ticker": "KXNFLSPREAD"},
+                               {"ticker": "KXESOCCERGAME"}]}
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "niche_survey.json").write_text(json.dumps({"series": [
+        {"series": "KXEFLL2GAME", "category": "Sports"}, {"series": "KXATPMATCH", "category": "Sports"}]}))
+    got = game_series(tmp_path, skip=("KXESOCCERGAME",), kalshi=K(), now=NOW)
+    assert got == ["KXATPMATCH", "KXEFLL2GAME", "KXNFLGAME", "KXUFCFIGHT"] and K.calls == 1
+    assert game_series(tmp_path, kalshi=K(), now=NOW + timedelta(hours=5))[-1] == "KXUFCFIGHT" and K.calls == 1
+    game_series(tmp_path, kalshi=K(), now=NOW + timedelta(hours=25))
+    assert K.calls == 2                                       # re-read after a day

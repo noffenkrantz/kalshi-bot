@@ -41,7 +41,9 @@ from .util import iso, parse_time, to_float, utcnow
 PINNAPI = "https://pinnapi.com"
 SPORTS = {"soccer": 1, "tennis": 2, "basketball": 3, "hockey": 4, "football": 5, "baseball": 6,
           "rugby": 7, "mma": 8, "boxing": 9, "esports": 11}
-DEFAULTS = {"enabled": True, "every_minutes": 60, "sports": ["soccer", "basketball", "hockey", "tennis"],
+DEFAULTS = {"enabled": True, "every_minutes": 60,
+            "sports": ["soccer", "basketball", "hockey", "tennis", "football", "baseball", "mma", "boxing", "esports",
+                       "rugby"],
             "daily_requests": 95, "min_edge": 0.03,
             "max_edge": 0.15, "bankroll_usd": 1000.0,
             "stake_usd": 10.0, "window_hours": 24, "min_minutes_before_start": 10, "match_score": 0.8,
@@ -143,14 +145,36 @@ def pinnacle_games(payload: dict) -> list[dict]:
 
 
 # ==== Kalshi ====================================================================================
-def game_series(root: Path, skip=()) -> list[str]:
-    """Kalshi's sports match-winner series, from the market survey."""
+HEAD_TO_HEAD = ("GAME", "MATCH", "FIGHT", "BOUT")     # Kalshi's one-winner-per-game series end like this
+
+
+def game_series(root: Path, skip=(), kalshi: KalshiClient | None = None, now: datetime | None = None) -> list[str]:
+    """Kalshi's head-to-head sports series: from the market survey, plus Kalshi's own list of sports
+    series, re-read once a day (data/gap_series.json) so new leagues show up by themselves."""
+    now = now or utcnow()
     try:
         rows = json.load(open(root / "data" / "niche_survey.json"))["series"]
+        survey = {r["series"] for r in rows if r.get("category") == "Sports" and r["series"].endswith(HEAD_TO_HEAD)}
     except (OSError, ValueError, KeyError):
-        return []
-    return sorted(r["series"] for r in rows if r.get("category") == "Sports"
-                  and r["series"].endswith(("GAME", "MATCH")) and r["series"] not in skip)
+        survey = set()
+    cache = root / "data" / "gap_series.json"
+    try:
+        known = json.loads(cache.read_text())
+    except (OSError, ValueError):
+        known = {}
+    stale = (parse_time(known.get("ts")) or now - timedelta(days=2)) < now - timedelta(hours=24)
+    if kalshi is not None and stale:
+        try:
+            d = kalshi.request("GET", "/series", params={"category": "Sports"})
+            found = sorted({s.get("ticker", "") for s in d.get("series") or []} - {""})
+            found = [t for t in found if t.endswith(HEAD_TO_HEAD)]
+            if found:
+                known = {"ts": iso(now), "series": found}
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps(known) + "\n")
+        except (KalshiError, AttributeError, TypeError):
+            pass
+    return sorted((survey | set(known.get("series") or [])) - set(skip))
 
 
 def event_when(event_ticker: str) -> tuple[date, datetime | None] | None:
@@ -415,7 +439,7 @@ def snapshot(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, now: da
     pin = [p for p in pin if now < p["starts"] <= horizon]
     say(f"Pinnacle: {len(pin)} games starting in the next {g['window_hours']}h ({', '.join(sports)})")
 
-    kev = kalshi_games(kalshi, game_series(root, g["skip_series"]), say=say)
+    kev = kalshi_games(kalshi, game_series(root, g["skip_series"], kalshi, now), say=say)
     bets_so_far = read_jsonl(data / "gap_bets.jsonl")
     have = {(b["ticker"], b["side"]) for b in bets_so_far}
     games_bet = {b.get("event") for b in bets_so_far}            # one bet per game: YES on one team and NO on
@@ -705,7 +729,7 @@ def probe(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, say=print)
     (root / "data").mkdir(parents=True, exist_ok=True)
     state, _ = budget(root / "data", utcnow(), int(g["daily_requests"]))
     save_budget(root / "data", state, pinn.calls)       # (saved only if the run commits; GitHub probes don't)
-    kev = kalshi_games(kalshi, game_series(root, g["skip_series"]), say=say)
+    kev = kalshi_games(kalshi, game_series(root, g["skip_series"], kalshi), say=say)
     by_series = defaultdict(lambda: [0, 0, 0, []])
     for k in kev:
         row = by_series[k["series"]]

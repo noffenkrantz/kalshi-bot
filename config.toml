@@ -81,7 +81,8 @@ poll_seconds = 2             # live mode: how often to ask pinnapi for changed o
 kalshi_sweep_seconds = 30    # live mode: how often to re-read Kalshi's prices for all paired games
 rematch_minutes = 30         # live mode: how often to re-pair Kalshi and Pinnacle games
 move_points = 0.02           # live mode: Pinnacle moves this big are logged with Kalshi's price 15 s, 1 min and 5 min later
-sports = ["soccer", "basketball", "hockey", "tennis"]   # one pinnapi request each per snapshot
+sports = ["soccer", "basketball", "hockey", "tennis", "football", "baseball", "mma", "boxing", "esports", "rugby"]
+                             # every head-to-head sport pinnapi has (golf is tournaments, not head-to-head): one request each per check
 daily_requests = 95          # pinnapi's free trial allows 100 a day
 min_edge = 0.03              # simulated bet when Kalshi is this much cheaper than Pinnacle's fair price, after fees
 max_edge = 0.15              # bigger "edges" are almost always a wrong match or stale odds: skipped

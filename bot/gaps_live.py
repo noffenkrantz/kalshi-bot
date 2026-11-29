@@ -157,7 +157,7 @@ class LiveGaps:
         games = [x for x in pin.values() if now < x["starts"] <= horizon]
         links, by_ticker = {}, {}
         idx = name_index(games)
-        for k in kalshi_games(self.kalshi, game_series(self.root, self.g["skip_series"]), say=self.say):
+        for k in kalshi_games(self.kalshi, game_series(self.root, self.g["skip_series"], self.kalshi, now), say=self.say):
             hit = match(k, games, float(self.g["match_score"]), idx)
             if not hit:
                 continue
