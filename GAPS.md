@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 3953 snapshots from 2026-11-25 16:44 to 2026-11-29 01:21 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 3962 snapshots from 2026-11-25 16:44 to 2026-11-29 01:27 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-45,198 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+45,209 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-63 simulated bets so far; 63 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 51 have settled: 22 won, simulated profit $+15.50 on $1,294 staked.
+63 simulated bets so far; 63 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 52 have settled: 22 won, simulated profit $-51.53 on $1,362 staked.
 
 ## By league
 
@@ -15,13 +15,13 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3077 | 31% | +1.3¢ | 1% | 334 | 2 | +9.0¢ | $+0.00 |
-| Japan - B.League One | 2053 | 34% | +2.9¢ | 4% | 16 | 9 | +3.8¢ | $-85.25 |
+| Japan - B.League One | 2056 | 34% | +2.9¢ | 4% | 16 | 9 | +3.7¢ | $-85.25 |
 | USA - American Hockey League | 1693 | 2% | +0.8¢ | 0% | 7 | 3 | +5.0¢ | $-0.82 |
 | NHL | 1638 | 0% | +0.8¢ | 1% | 2,214 | 1 | +4.1¢ | – |
 | NBA | 974 | 0% | +0.7¢ | 1% | 54,438 | 5 | +1.3¢ | $+153.28 |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
-| Australia - WNBL | 848 | 76% | +3.1¢ | 10% | 24 | 2 | +8.9¢ | $-0.45 |
+| Australia - WNBL | 856 | 76% | +3.1¢ | 10% | 24 | 2 | +8.8¢ | $-0.45 |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | England - Championship | 798 | 0% | +0.6¢ | 0% | 330 | 0 | – | – |
 | Russia - Kontinental Hockey League | 668 | 1% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -44,7 +44,7 @@
 | Germany - Bundesliga | 456 | 0% | +0.6¢ | 0% | 418 | 0 | – | – |
 | Poland - Ekstraklasa | 450 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | Germany - Bundesliga 2 | 450 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
-| Bolivia - Primera Division | 448 | 0% | +2.1¢ | 4% | 246 | 3 | +5.5¢ | $+0.00 |
+| Bolivia - Primera Division | 448 | 0% | +2.1¢ | 4% | 246 | 3 | +5.5¢ | $-67.03 |
 | France - Ligue 1 | 432 | 0% | +0.4¢ | 0% | 352 | 0 | – | – |
 | Serbia - Super Liga | 422 | 0% | +1.5¢ | 0% | 2 | 1 | +3.9¢ | $+0.00 |
 | France - Ligue Magnus | 421 | 36% | +2.4¢ | 10% | 0 | 1 | +3.8¢ | $-68.26 |
@@ -99,13 +99,13 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -0.2¢ | – |
+| 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -1.1¢ | – |
 | 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +5.0¢ | – |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +6.2¢ | – |
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +1.5¢ | – |
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | – |
 | 11-28 19:17 | Manitoba Moose vs Belleville Senators (USA - American Hockey League) | YES Belleville Senators | 0.45 | 0.50 | +3.5¢ | +3.7¢ | lost $+0.00 |
-| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +20.0¢ | – |
+| 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +19.8¢ | – |
 | 11-28 15:51 | Marshall vs East Texas A&M (NCAA) | NO Marshall | 0.22 | 0.26 | +3.1¢ | +4.2¢ | lost $+0.00 |
 | 11-28 13:07 | Harrogate Town vs Yeovil Town (England - National League) | NO Harrogate | 0.44 | 0.50 | +3.8¢ | +8.1¢ | – |
 | 11-28 11:58 | GV San Jose vs Real Potosi (Bolivia - Primera Division) | NO Real Potosi | 0.45 | 0.54 | +7.3¢ | +6.6¢ | lost $+0.00 |
@@ -119,7 +119,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-28 04:05 | Sportivo Trinidense vs Deportivo Recoleta (Paraguay - Division Profesional) | YES CD Recoleta | 0.09 | 0.14 | +3.9¢ | +4.6¢ | won $+0.00 |
 | 11-28 03:02 | Priska Madelyn Nugroho vs Kamonwan Yodpetch (ITF Women Kolkata - SF) | YES Priska Madelyn Nugroho | 0.83 | 0.88 | +4.2¢ | +5.2¢ | won $+2.40 |
 | 11-28 01:44 | Rizing Fukuoka vs Koshigaya Alphas (Japan - B.League One) | YES Koshigaya Alphas | 0.80 | 0.84 | +3.1¢ | +2.2¢ | won $+0.18 |
-| 11-28 00:02 | Nacional Potosi vs Oriente Petrolero (Bolivia - Primera Division) | NO Nacional Potosi | 0.13 | 0.17 | +3.3¢ | +4.1¢ | – |
+| 11-28 00:02 | Nacional Potosi vs Oriente Petrolero (Bolivia - Primera Division) | NO Nacional Potosi | 0.13 | 0.17 | +3.3¢ | +4.1¢ | lost $-67.03 |
 | 11-27 19:21 | Veltex Shizuoka vs Fukui Blowwinds (Japan - B.League One) | YES Veltex Shizuoka | 0.55 | 0.60 | +3.1¢ | +11.2¢ | won $+31.58 |
 | 11-27 18:29 | Portland Trail Blazers vs Golden State Warriors (NBA) | NO Golden State | 0.72 | 0.78 | +4.2¢ | +1.9¢ | won $+0.00 |
 | 11-27 18:19 | Augsburger Panther vs Eisbaren Berlin (Germany - DEL) | NO Eisbären Berlin | 0.37 | 0.43 | +3.9¢ | +6.1¢ | lost $+0.00 |
