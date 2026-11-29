@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4541 snapshots from 2026-11-25 16:44 to 2026-11-29 17:03 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4552 snapshots from 2026-11-25 16:44 to 2026-11-29 17:12 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-54,666 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
+54,678 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
 
 77 simulated bets so far; 77 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 44. 67 have settled: 31 won, simulated profit $+107.15 on $1,643 staked.
 
@@ -30,11 +30,11 @@
 | Italy - Serie B | 678 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
+| France - Ligue Magnus | 659 | 35% | +2.8¢ | 10% | 0 | 4 | +5.4¢ | $-68.26 |
 | Belgium - Pro League | 654 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Spain - Segunda Division | 651 | 0% | +0.5¢ | 0% | 2 | 0 | – | – |
 | Spain - La Liga | 651 | 0% | +0.7¢ | 0% | 6,733 | 0 | – | – |
 | Germany - 3. Liga | 648 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| France - Ligue Magnus | 647 | 35% | +2.8¢ | 10% | 0 | 4 | +5.4¢ | $-68.26 |
 | Finland - SM Liiga | 616 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Brazil - Serie A | 609 | 0% | +0.4¢ | 0% | 289 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
