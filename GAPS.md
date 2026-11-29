@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4561 snapshots from 2026-11-25 16:44 to 2026-11-29 18:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4573 snapshots from 2026-11-25 16:44 to 2026-11-29 18:16 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-54,913 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
+54,925 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
 
-78 simulated bets so far; 77 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 44. 69 have settled: 32 won, simulated profit $+84.84 on $1,665 staked.
+78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 61 of them and Pinnacle moved toward Kalshi's after 44. 69 have settled: 32 won, simulated profit $+84.84 on $1,665 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3504 | 27% | +1.3¢ | 1% | 346 | 3 | +9.0¢ | $-1.45 |
+| NCAA | 3516 | 27% | +1.3¢ | 1% | 341 | 3 | +8.0¢ | $-1.45 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1955 | 2% | +0.8¢ | 0% | 0 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1714 | 0% | +0.8¢ | 1% | 2,186 | 1 | +4.1¢ | $+60.85 |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | – | – |
+| 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +5.8¢ | – |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | – |
 | 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | +2.9¢ | – |
 | 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | won $+0.00 |
