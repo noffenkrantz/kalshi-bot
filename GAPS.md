@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 3978 snapshots from 2026-11-25 16:44 to 2026-11-29 02:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 3990 snapshots from 2026-11-25 16:44 to 2026-11-29 02:16 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-45,902 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+45,914 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
-63 simulated bets so far; 63 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 53 have settled: 22 won, simulated profit $-52.98 on $1,363 staked.
+63 simulated bets so far; 63 have a closing price. Average edge when placed +4.0¢; average closing value +3.8¢ per contract. Kalshi moved toward Pinnacle's price after 48 of them and Pinnacle moved toward Kalshi's after 41. 53 have settled: 22 won, simulated profit $-52.98 on $1,363 staked.
 
 ## By league
 
@@ -15,7 +15,7 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 3097 | 31% | +1.3¢ | 1% | 332 | 2 | +9.0¢ | $-1.45 |
-| Japan - B.League One | 2079 | 35% | +2.9¢ | 4% | 16 | 9 | +3.6¢ | $-85.25 |
+| Japan - B.League One | 2091 | 35% | +2.9¢ | 4% | 16 | 9 | +3.0¢ | $-85.25 |
 | USA - American Hockey League | 1707 | 2% | +0.7¢ | 0% | 7 | 3 | +5.0¢ | $-0.82 |
 | NHL | 1648 | 0% | +0.8¢ | 1% | 2,222 | 1 | +4.1¢ | – |
 | NBA | 986 | 0% | +0.7¢ | 1% | 53,342 | 5 | +1.3¢ | $+153.28 |
@@ -81,9 +81,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 574 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 21% |
+| All | 575 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 21% |
 | NCAA | 61 | 2.6 pts | 2.0¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 16% |
-| Japan - B.League One | 50 | 3.5 pts | 5.2¢ | 5.1¢ | 4.6¢ | 4.3¢ | 4.4¢ | 4.2¢ | 10% |
+| Japan - B.League One | 51 | 3.5 pts | 5.3¢ | 5.2¢ | 4.7¢ | 4.4¢ | 4.3¢ | 4.3¢ | 10% |
 | Bolivia - Primera Division | 39 | 3.7 pts | 3.7¢ | 3.0¢ | 2.5¢ | 2.4¢ | 2.3¢ | 2.0¢ | 18% |
 | Finland - SM Liiga | 28 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.7¢ | 1.2¢ | 1.4¢ | 21% |
 | USA - American Hockey League | 23 | 2.9 pts | 3.5¢ | 3.1¢ | 3.0¢ | 2.5¢ | 2.1¢ | 1.6¢ | 13% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -2.2¢ | – |
+| 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | -7.0¢ | – |
 | 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +5.0¢ | – |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +6.2¢ | – |
 | 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +1.5¢ | – |
