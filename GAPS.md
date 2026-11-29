@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4576 snapshots from 2026-11-25 16:44 to 2026-11-29 18:17 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4591 snapshots from 2026-11-25 16:44 to 2026-11-29 18:29 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-54,928 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
+54,943 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
 
-78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 61 of them and Pinnacle moved toward Kalshi's after 44. 70 have settled: 33 won, simulated profit $+84.84 on $1,665 staked.
+78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 44. 70 have settled: 33 won, simulated profit $+84.84 on $1,665 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3519 | 27% | +1.3¢ | 1% | 339 | 3 | +8.0¢ | $-1.45 |
+| NCAA | 3534 | 27% | +1.3¢ | 1% | 332 | 3 | +8.0¢ | $-1.45 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1955 | 2% | +0.8¢ | 0% | 0 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1714 | 0% | +0.8¢ | 1% | 2,186 | 1 | +4.1¢ | $+60.85 |
