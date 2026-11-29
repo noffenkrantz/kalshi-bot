@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4608 snapshots from 2026-11-25 16:44 to 2026-11-29 18:47 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4612 snapshots from 2026-11-25 16:44 to 2026-11-29 18:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-55,173 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
+55,177 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.1% could be bought at a 3¢+ edge after fees.
 
-78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 44. 70 have settled: 33 won, simulated profit $+84.84 on $1,665 staked.
+78 simulated bets so far; 78 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 60 of them and Pinnacle moved toward Kalshi's after 44. 72 have settled: 35 won, simulated profit $+108.73 on $1,722 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3588 | 27% | +1.4¢ | 1% | 342 | 3 | +8.0¢ | $-1.45 |
+| NCAA | 3592 | 27% | +1.4¢ | 2% | 344 | 3 | +8.0¢ | $-1.45 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1971 | 2% | +0.8¢ | 0% | 0 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1718 | 0% | +0.8¢ | 1% | 2,190 | 1 | +4.1¢ | $+60.85 |
@@ -105,11 +105,11 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | won $+0.00 |
 | 11-29 14:33 | GAP vs Rouen Dragons (France - Ligue Magnus) | YES Rapaces de Gap | 0.22 | 0.26 | +3.0¢ | +9.7¢ | – |
 | 11-29 14:00 | Novi Pazar vs Crvena Zvezda (Serbia - Super Liga) | YES Novi Pazar | 0.10 | 0.14 | +3.4¢ | +5.2¢ | lost $-93.23 |
-| 11-29 13:22 | Dinamo Basket Sassari vs Pallacanestro 2.015 Forli (Italy - Serie A2) | NO Pallacanestro 2.015 Forli | 0.69 | 0.74 | +3.9¢ | +7.8¢ | – |
+| 11-29 13:22 | Dinamo Basket Sassari vs Pallacanestro 2.015 Forli (Italy - Serie A2) | NO Pallacanestro 2.015 Forli | 0.69 | 0.74 | +3.9¢ | +7.8¢ | won $+23.89 |
 | 11-29 12:24 | Adler Mannheim vs Augsburger Panther (Germany - DEL) | YES Augsburger Panther | 0.25 | 0.29 | +3.2¢ | +7.5¢ | won $+0.00 |
 | 11-29 09:39 | Janos Fekete vs Brian Bozemoj (ATP Challenger Trnava - Qualifiers) | NO Janos Fekete | 0.65 | 0.70 | +3.6¢ | +4.6¢ | won $+10.02 |
 | 11-29 09:09 | Marwan Ehab vs Karim Ibrahim (ATP Challenger Soma Bay - Qualifiers) | YES Marwan Ehab | 0.32 | 0.37 | +3.3¢ | +0.1¢ | won $+0.00 |
-| 11-29 06:16 | Matias Olivero Vidal vs Ezequiel Monferrer (ATP Challenger Temuco - Qualifiers) | NO Ezequiel Monferrer | 0.20 | 0.24 | +3.3¢ | +5.0¢ | – |
+| 11-29 06:16 | Matias Olivero Vidal vs Ezequiel Monferrer (ATP Challenger Temuco - Qualifiers) | NO Ezequiel Monferrer | 0.20 | 0.24 | +3.3¢ | +5.0¢ | won $+0.00 |
 | 11-29 06:09 | Mario Gonzalez Fernandez vs Karol Malirz (ATP Challenger Chisinau - Qualifiers) | YES Karol Malirz | 0.11 | 0.17 | +5.2¢ | +6.5¢ | lost $+0.00 |
 | 11-29 05:34 | Tomas Martinez vs Alessio Vasquez Gehrke (ATP Challenger Temuco - Qualifiers) | YES Alessio Vasquez | 0.43 | 0.50 | +5.1¢ | +9.5¢ | won $+0.00 |
 | 11-29 04:40 | Kumamoto Volters vs Ehime Orange Vikings (Japan - B.League One) | YES Ehime Orange Vikings | 0.18 | 0.22 | +3.3¢ | +4.9¢ | won $+55.05 |
