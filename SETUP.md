@@ -52,7 +52,7 @@ Pinnacle is the sportsbook whose odds are hardest to beat. The gap tracker reads
 - **Simulated bets:** when Kalshi sells an outcome for 3¢ or more below the fair price after Kalshi's fee, it records a simulated bet of up to $100. Never a real order.
 - **Scored by closing value:** each bet is compared with Pinnacle's last fair price before the game, which shows whether a gap was real within days, long before wins and losses can. Results also count once games settle.
 - **Report:** `GAPS.md`, by league. Data in `data/gap_*.jsonl`.
-- **Cost:** It watches every head-to-head sport pinnapi covers (soccer, basketball, hockey, tennis, American football, baseball, MMA, boxing, esports, rugby) and picks up new Kalshi leagues by itself each day. Live mode (a paid pinnapi plan) checks Pinnacle every 2 seconds.
+- **Coverage:** it watches every head-to-head sport pinnapi covers (soccer, basketball, hockey, tennis, American football, baseball, MMA, boxing, esports, rugby) and picks up new Kalshi leagues by itself each day. Live mode (a paid pinnapi plan) checks Pinnacle every 2 seconds.
 
 ## Always-on server (Render)
 
