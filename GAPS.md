@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4452 snapshots from 2026-11-25 16:44 to 2026-11-29 15:22 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4457 snapshots from 2026-11-25 16:44 to 2026-11-29 15:31 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-53,971 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
+53,976 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.0¢ from Pinnacle's fair price on average, and 1.0% could be bought at a 3¢+ edge after fees.
 
 76 simulated bets so far; 76 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 59 of them and Pinnacle moved toward Kalshi's after 44. 65 have settled: 31 won, simulated profit $+200.38 on $1,550 staked.
 
@@ -37,7 +37,7 @@
 | Finland - SM Liiga | 616 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Korea Republic - K League 2 | 594 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| France - Ligue Magnus | 583 | 34% | +2.6¢ | 8% | 0 | 3 | +4.1¢ | $-68.26 |
+| France - Ligue Magnus | 587 | 34% | +2.6¢ | 8% | 0 | 3 | +4.1¢ | $-68.26 |
 | Germany - Bundesliga | 579 | 0% | +0.6¢ | 0% | 603 | 0 | – | – |
 | Bolivia - Primera Division | 574 | 0% | +1.9¢ | 3% | 207 | 3 | +5.5¢ | $-67.03 |
 | Poland - Ekstraklasa | 573 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -46,7 +46,7 @@
 | Italy - Serie A | 558 | 0% | +0.6¢ | 0% | 1,633 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
-| Germany - DEL | 542 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
+| Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Czech Republic - Extraliga | 540 | 10% | +1.6¢ | 0% | 0 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | Italy - Serie C Group B | 518 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
