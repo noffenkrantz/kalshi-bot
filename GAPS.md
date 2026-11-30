@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4676 snapshots from 2026-11-25 16:44 to 2026-11-30 02:11 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4678 snapshots from 2026-11-25 16:44 to 2026-11-30 02:47 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-55,621 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
+55,623 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
 
-80 simulated bets so far; 80 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 62 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+81 simulated bets so far; 80 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 62 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -99,7 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.9¢ | – |
+| 11-30 02:47 | Nongshim RedForce vs For You (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.06 | 0.10 | +3.5¢ | – | – |
+| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.6¢ | – |
 | 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | +3.5¢ | lost $-104.19 |
 | 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | lost $-1.34 |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-28 11:58 | GV San Jose vs Real Potosi (Bolivia - Primera Division) | NO Real Potosi | 0.45 | 0.54 | +7.3¢ | +6.6¢ | lost $+0.00 |
 | 11-28 08:49 | Tadeas Paroulek vs Karl Friberg (ITF Men Hradec Kralove - SF) | NO Karl Friberg | 0.35 | 0.40 | +3.2¢ | +3.9¢ | won $+180.71 |
 | 11-28 08:48 | Sabah vs Selangor (Malaysia - Super League) | NO Selangor FC | 0.38 | 0.43 | +3.2¢ | +2.9¢ | lost $-47.58 |
-| 11-28 05:35 | Tokushima Gambarous vs Niigata Albirex BB (Japan - B.League One) | NO Tokushima Gambarous | 0.37 | 0.42 | +3.8¢ | +2.1¢ | lost $+0.00 |
