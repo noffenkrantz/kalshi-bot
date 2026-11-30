@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4763 snapshots from 2026-11-25 16:44 to 2026-11-30 06:36 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4769 snapshots from 2026-11-25 16:44 to 2026-11-30 06:43 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-56,497 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
+56,505 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
 
-85 simulated bets so far; 85 have a closing price. Average edge when placed +3.9¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 66 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+86 simulated bets so far; 85 have a closing price. Average edge when placed +4.0¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 66 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -72,7 +72,7 @@
 | Croatia - HNL | 366 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Austria - Bundesliga | 366 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | Bulgaria - First League | 357 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| ATP Challenger Temuco - Qualifiers | 343 | 0% | +1.9¢ | 6% | 254 | 4 | +5.9¢ | $+0.00 |
+| ATP Challenger Temuco - Qualifiers | 345 | 0% | +1.9¢ | 6% | 254 | 4 | +5.9¢ | $+0.00 |
 | ATP Challenger Chisinau - Qualifiers | 337 | 0% | +2.0¢ | 6% | 402 | 2 | +6.3¢ | $-22.31 |
 
 ## How fast Kalshi follows Pinnacle (live mode)
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 11-30 06:43 | Lukas Pokorny vs Milos Karol (ATP Challenger Trnava - R1) | NO Lukas Pokorny | 0.53 | 0.61 | +6.4¢ | – | – |
 | 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +6.2¢ | – |
 | 11-30 04:46 | Woori Bank Woori Won vs Incheon Shinhan Bank S-Birds (Korea - WKBL) | YES Woori Bank Woori WON | 0.43 | 0.50 | +5.1¢ | +7.0¢ | – |
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +4.8¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-28 19:21 | Murkel Dellien vs Lautaro Rocha Lautaroerocha (ITF Men Santa Cruz - SF) | NO Lautaro Rocha | 0.85 | 0.89 | +3.2¢ | +4.8¢ | won $+0.00 |
 | 11-28 19:17 | Manitoba Moose vs Belleville Senators (USA - American Hockey League) | YES Belleville Senators | 0.45 | 0.50 | +3.5¢ | +3.7¢ | lost $+0.00 |
 | 11-28 18:00 | Tasmania Jewels vs Canberra Capitals (Australia - WNBL) | YES Tasmania Jewels | 0.57 | 0.64 | +4.9¢ | +15.9¢ | won $+0.41 |
-| 11-28 15:51 | Marshall vs East Texas A&M (NCAA) | NO Marshall | 0.22 | 0.26 | +3.1¢ | +4.2¢ | lost $+0.00 |
