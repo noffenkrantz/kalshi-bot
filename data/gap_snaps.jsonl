@@ -58366,3 +58366,10 @@
 {"ts":"2026-11-30T13:28:25+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.3927,"bid":0.35,"ask":0.36,"vol24":223}
 {"ts":"2026-11-30T13:29:38+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.3803,"bid":0.35,"ask":0.36,"vol24":223}
 {"ts":"2026-11-30T13:30:30+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","league":"ATP Challenger Bogota - Qualifiers","fair":0.8375,"bid":0.87,"ask":0.88,"vol24":407}
+{"ts":"2026-11-30T13:32:42+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.21,"ask":0.25,"vol24":743}
+{"ts":"2026-11-30T13:33:14+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.25,"ask":0.27,"vol24":743}
+{"ts":"2026-11-30T13:33:47+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.31,"ask":0.32,"vol24":743}
+{"ts":"2026-11-30T13:34:20+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.3977,"bid":0.35,"ask":0.36,"vol24":223}
+{"ts":"2026-11-30T13:34:48+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.29,"ask":0.3,"vol24":743}
+{"ts":"2026-11-30T13:35:19+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.26,"ask":0.27,"vol24":743}
+{"ts":"2026-11-30T13:35:51+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30COSDRE-DRE","league":"ATP Challenger Temuco - Qualifiers","fair":0.8691,"bid":0.89,"ask":0.9,"vol24":102}
