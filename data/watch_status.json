@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T09:46:58+00:00",
+ "updated": "2026-11-30T09:52:20+00:00",
  "markets_open": 37,
  "markets_in_play": 37,
  "stations_known": 37,
- "signals_today": 13,
+ "signals_today": 14,
  "bets_today": 0,
- "station_checks_since_start": 4725,
+ "station_checks_since_start": 4796,
  "recent_errors": [
   "2026-11-30T02:50:07+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
   "2026-11-30T05:52:42+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
