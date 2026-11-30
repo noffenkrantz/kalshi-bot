@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5378 snapshots from 2026-11-25 16:44 to 2026-11-30 21:35 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5379 snapshots from 2026-11-25 16:44 to 2026-11-30 21:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-60,433 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+60,434 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
 106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 93 have settled: 45 won, simulated profit $+141.63 on $1,911 staked.
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 811 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 812 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -125,7 +125,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +3.1¢ | lost $+0.00 |
 | 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.5¢ | lost $-10.72 |
 | 11-30 02:47 | Nongshim RedForce vs For You (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.06 | 0.10 | +3.5¢ | +1.2¢ | lost $-0.77 |
-| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.2¢ | – |
+| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.0¢ | – |
 | 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | +3.5¢ | lost $-104.19 |
 | 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | lost $-1.34 |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
