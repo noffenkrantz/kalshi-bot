@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4691 snapshots from 2026-11-25 16:44 to 2026-11-30 04:53 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4695 snapshots from 2026-11-25 16:44 to 2026-11-30 05:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-56,022 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
+56,026 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
 
-84 simulated bets so far; 82 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 63 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+84 simulated bets so far; 83 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 63 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -73,7 +73,7 @@
 | Austria - Bundesliga | 366 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | Bulgaria - First League | 357 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Colombia - Primera A | 333 | 0% | +0.5¢ | 0% | 529 | 0 | – | – |
-| ATP Challenger Temuco - Qualifiers | 329 | 0% | +1.8¢ | 3% | 254 | 4 | +7.3¢ | $+0.00 |
+| ATP Challenger Temuco - Qualifiers | 330 | 0% | +1.8¢ | 4% | 254 | 4 | +6.3¢ | $+0.00 |
 
 ## How fast Kalshi follows Pinnacle (live mode)
 
@@ -101,7 +101,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 |---|---|---|---|---|---|---|---|
 | 11-30 04:46 | Woori Bank Woori Won vs Incheon Shinhan Bank S-Birds (Korea - WKBL) | YES Woori Bank Woori WON | 0.43 | 0.50 | +5.1¢ | +6.8¢ | – |
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | – | – |
-| 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | – | – |
+| 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.3¢ | – |
 | 11-30 02:47 | Nongshim RedForce vs For You (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.06 | 0.10 | +3.5¢ | +3.9¢ | – |
 | 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.6¢ | – |
 | 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | +3.5¢ | lost $-104.19 |
