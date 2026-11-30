@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4948 snapshots from 2026-11-25 16:44 to 2026-11-30 10:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4949 snapshots from 2026-11-25 16:44 to 2026-11-30 11:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-57,642 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
+57,643 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
 
-89 simulated bets so far; 89 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 70 of them and Pinnacle moved toward Kalshi's after 53. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+90 simulated bets so far; 89 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 70 of them and Pinnacle moved toward Kalshi's after 53. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 11-30 11:09 | Trigon Titans vs Fire Flux (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Fire Flux Esports | 0.39 | 0.46 | +5.2¢ | – | – |
 | 11-30 10:53 | Septemvri Sofia vs Levski Sofia (Bulgaria - First League) | YES Septemvri Sofia | 0.07 | 0.11 | +3.1¢ | +3.3¢ | – |
 | 11-30 08:10 | Hapoel Afula vs Bnei Yehuda Tel Aviv (Israel - Ligat Leumit) | NO Bnei Yehuda | 0.41 | 0.46 | +3.6¢ | +4.6¢ | – |
 | 11-30 07:05 | Darya Astakhova vs Shuai Zhang (WTA 125k Angers - R1) | YES Darya Astakhova | 0.24 | 0.28 | +3.2¢ | +4.4¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-29 00:56 | Tryhoop Okayama vs Fighting Eagles Nagoya (Japan - B.League One) | NO Tryhoop Okayama | 0.37 | 0.43 | +4.5¢ | +3.3¢ | lost $-20.09 |
 | 11-28 22:04 | Esther Adeshina vs Elza Tomase (ITF Women Lousada - Final) | YES Esther Adeshina | 0.49 | 0.54 | +3.7¢ | +6.4¢ | lost $+0.00 |
 | 11-28 21:41 | Spezia vs Pineto (Italy - Serie C Group B) | NO Spezia | 0.28 | 0.33 | +3.5¢ | +4.3¢ | lost $+0.00 |
-| 11-28 19:30 | Milwaukee Bucks vs Oklahoma City Thunder (NBA) | YES Milwaukee | 0.15 | 0.19 | +3.4¢ | +1.5¢ | won $+143.82 |
