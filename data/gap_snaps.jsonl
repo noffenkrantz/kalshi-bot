@@ -61225,3 +61225,9 @@
 {"ts":"2026-11-30T23:36:49+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.26,"vol24":634}
 {"ts":"2026-11-30T23:36:49+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.53,"vol24":695}
 {"ts":"2026-11-30T23:36:49+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.59,"ask":0.61,"vol24":382}
+{"ts":"2026-11-30T23:38:27+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.58,"ask":0.61,"vol24":382}
+{"ts":"2026-11-30T23:38:57+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.26,"vol24":634}
+{"ts":"2026-11-30T23:41:05+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DET","league":"NBA","fair":0.6345,"bid":0.64,"ask":0.65,"vol24":315286}
+{"ts":"2026-11-30T23:41:05+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.58,"ask":0.6,"vol24":382}
+{"ts":"2026-11-30T23:42:11+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.58,"ask":0.61,"vol24":382}
+{"ts":"2026-11-30T23:43:00+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8269,"bid":0.88,"ask":0.89,"vol24":70}
