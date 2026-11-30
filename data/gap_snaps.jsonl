@@ -59351,3 +59351,7 @@
 {"ts":"2026-11-30T17:29:35+00:00","ticker":"KXVALORANTGAME-26NOV301230BJKPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3305,"bid":0.28,"ask":0.32,"vol24":2000}
 {"ts":"2026-11-30T17:29:47+00:00","ticker":"KXVALORANTGAME-26NOV301230BJKPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3222,"bid":0.28,"ask":0.32,"vol24":2000}
 {"ts":"2026-11-30T17:30:53+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.2899,"bid":0.28,"ask":0.29,"vol24":442}
+{"ts":"2026-11-30T17:44:32+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.0967,"bid":0.05,"ask":0.06,"vol24":301}
+{"ts":"2026-11-30T17:44:36+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - Primeira Liga","fair":0.1134,"bid":0.1,"ask":0.11,"vol24":2396}
+{"ts":"2026-11-30T17:47:30+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.289,"bid":0.27,"ask":0.28,"vol24":943}
+{"ts":"2026-11-30T17:52:10+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.289,"bid":0.27,"ask":0.29,"vol24":943}
