@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4758 snapshots from 2026-11-25 16:44 to 2026-11-30 06:26 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4763 snapshots from 2026-11-25 16:44 to 2026-11-30 06:36 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-56,492 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
+56,497 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
 
 85 simulated bets so far; 85 have a closing price. Average edge when placed +3.9¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 66 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +6.7¢ | – |
+| 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +6.2¢ | – |
 | 11-30 04:46 | Woori Bank Woori Won vs Incheon Shinhan Bank S-Birds (Korea - WKBL) | YES Woori Bank Woori WON | 0.43 | 0.50 | +5.1¢ | +7.0¢ | – |
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +4.8¢ | – |
 | 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.3¢ | – |
