@@ -58117,3 +58117,12 @@
 {"ts":"2026-11-30T12:31:17+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","league":"ATP Challenger Bogota - Qualifiers","fair":0.839,"bid":0.89,"ask":0.9,"vol24":383}
 {"ts":"2026-11-30T12:33:23+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4795,"bid":0.47,"ask":0.48,"vol24":1760}
 {"ts":"2026-11-30T12:35:40+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.3006,"bid":0.21,"ask":0.25,"vol24":286}
+{"ts":"2026-11-30T12:35:49+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.3006,"bid":0.27,"ask":0.3,"vol24":286}
+{"ts":"2026-11-30T12:36:03+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","league":"ATP Challenger Bogota - Qualifiers","fair":0.8405,"bid":0.89,"ask":0.9,"vol24":383}
+{"ts":"2026-11-30T12:36:33+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.3006,"bid":0.28,"ask":0.3,"vol24":286}
+{"ts":"2026-11-30T12:37:36+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.2889,"bid":0.26,"ask":0.29,"vol24":286}
+{"ts":"2026-11-30T12:42:23+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.2,"vol24":705}
+{"ts":"2026-11-30T12:43:25+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.22,"vol24":705}
+{"ts":"2026-11-30T12:43:57+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.21,"vol24":705}
+{"ts":"2026-11-30T12:45:16+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.19,"ask":0.2,"vol24":705}
+{"ts":"2026-11-30T12:45:16+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - U23 Championship","fair":0.2576,"bid":0.1,"ask":0.11,"vol24":652}
