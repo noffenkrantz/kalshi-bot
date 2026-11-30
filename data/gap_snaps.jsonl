@@ -57884,3 +57884,12 @@
 {"ts":"2026-11-30T11:36:06+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1005,"bid":0.06,"ask":0.07,"vol24":27824}
 {"ts":"2026-11-30T11:39:49+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4826,"bid":0.46,"ask":0.47,"vol24":1250}
 {"ts":"2026-11-30T11:40:27+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4826,"bid":0.47,"ask":0.48,"vol24":1250}
+{"ts":"2026-11-30T11:45:55+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-BYE","league":"Israel - Ligat Leumit","fair":0.5436,"bid":0.55,"ask":0.56,"vol24":404}
+{"ts":"2026-11-30T11:46:07+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4826,"bid":0.46,"ask":0.47,"vol24":1740}
+{"ts":"2026-11-30T11:46:07+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-BYE","league":"Israel - Ligat Leumit","fair":0.5436,"bid":0.56,"ask":0.57,"vol24":409}
+{"ts":"2026-11-30T11:46:27+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-BYE","league":"Israel - Ligat Leumit","fair":0.5436,"bid":0.55,"ask":0.56,"vol24":409}
+{"ts":"2026-11-30T11:46:27+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4826,"bid":0.47,"ask":0.48,"vol24":1740}
+{"ts":"2026-11-30T11:49:37+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1005,"bid":0.05,"ask":0.06,"vol24":39424}
+{"ts":"2026-11-30T11:49:44+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1001,"bid":0.05,"ask":0.06,"vol24":39424}
+{"ts":"2026-11-30T11:50:40+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-BYE","league":"Israel - Ligat Leumit","fair":0.5436,"bid":0.56,"ask":0.57,"vol24":409}
+{"ts":"2026-11-30T11:50:40+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1001,"bid":0.06,"ask":0.08,"vol24":39424}
