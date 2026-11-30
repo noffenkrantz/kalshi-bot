@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5124 snapshots from 2026-11-25 16:44 to 2026-11-30 15:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5130 snapshots from 2026-11-25 16:44 to 2026-11-30 15:12 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-58,675 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.4% could be bought at a 3¢+ edge after fees.
+58,891 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.4% could be bought at a 3¢+ edge after fees.
 
-98 simulated bets so far; 98 have a closing price. Average edge when placed +4.0¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 78 of them and Pinnacle moved toward Kalshi's after 58. 80 have settled: 37 won, simulated profit $+4.92 on $1,832 staked.
+98 simulated bets so far; 98 have a closing price. Average edge when placed +4.0¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 78 of them and Pinnacle moved toward Kalshi's after 58. 81 have settled: 38 won, simulated profit $+19.68 on $1,835 staked.
 
 ## By league
 
@@ -17,35 +17,35 @@
 | NCAA | 3666 | 26% | +1.8¢ | 4% | 376 | 3 | +7.6¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1985 | 2% | +0.8¢ | 0% | 1 | 3 | +5.0¢ | $+2.48 |
-| NHL | 1872 | 0% | +0.8¢ | 1% | 2,158 | 1 | +4.1¢ | $+60.85 |
-| NBA | 1462 | 0% | +0.7¢ | 1% | 31,204 | 5 | +1.3¢ | $+297.10 |
+| NHL | 1884 | 0% | +0.8¢ | 1% | 2,166 | 1 | +4.1¢ | $+60.85 |
+| NBA | 1476 | 0% | +0.7¢ | 1% | 31,418 | 5 | +1.3¢ | $+297.10 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| Russia - Kontinental Hockey League | 874 | 1% | +0.8¢ | 0% | 3 | 0 | – | – |
+| Russia - Kontinental Hockey League | 882 | 1% | +0.8¢ | 0% | 3 | 0 | – | – |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - League 1 | 798 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | England - Premier League | 738 | 0% | +0.5¢ | 0% | 6,052 | 0 | – | – |
-| Italy - Serie B | 723 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Spain - La Liga | 699 | 0% | +0.7¢ | 0% | 7,273 | 0 | – | – |
+| Italy - Serie B | 726 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
+| Spain - La Liga | 702 | 0% | +0.7¢ | 0% | 7,290 | 0 | – | – |
+| Italy - Serie A | 672 | 0% | +0.6¢ | 0% | 2,092 | 0 | – | – |
 | France - Ligue Magnus | 668 | 34% | +2.9¢ | 11% | 0 | 4 | +5.4¢ | $-69.08 |
-| Italy - Serie A | 666 | 0% | +0.6¢ | 0% | 2,050 | 0 | – | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Brazil - Serie A | 657 | 0% | +0.4¢ | 0% | 309 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Poland - Ekstraklasa | 633 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Poland - Ekstraklasa | 636 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Bolivia - Primera Division | 621 | 0% | +1.9¢ | 3% | 217 | 4 | +5.0¢ | $-171.22 |
 | Finland - SM Liiga | 616 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
-| Italy - Serie C Group B | 608 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
-| Turkey - Super League | 606 | 0% | +0.5¢ | 0% | 215 | 0 | – | – |
+| Italy - Serie C Group B | 614 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
+| Turkey - Super League | 612 | 0% | +0.5¢ | 0% | 217 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Korea Republic - K League 2 | 594 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
-| Norway - Eliteserien | 561 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
+| Norway - Eliteserien | 564 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 554 | 1% | +1.9¢ | 3% | 1,533 | 2 | +3.2¢ | $+24.16 |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
@@ -60,16 +60,16 @@
 | USA - Major League Soccer | 510 | 0% | +0.6¢ | 0% | 1,336 | 0 | – | – |
 | Czech Republic - First Liga | 510 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
+| ATP Challenger Temuco - Qualifiers | 475 | 0% | +2.1¢ | 6% | 261 | 4 | +5.5¢ | $+0.00 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
-| ATP Challenger Temuco - Qualifiers | 464 | 0% | +2.0¢ | 5% | 260 | 4 | +5.5¢ | $+0.00 |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
 | Korea Republic - K League 1 | 441 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| Ecuador - Serie A | 432 | 0% | +0.4¢ | 0% | 118 | 0 | – | – |
+| Ecuador - Serie A | 435 | 0% | +0.4¢ | 0% | 136 | 0 | – | – |
 | Czech Republic - FNL | 414 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| Portugal - Liga 2 | 405 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
+| Portugal - Liga 2 | 408 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Bulgaria - First League | 382 | 0% | +0.8¢ | 3% | 0 | 1 | +3.0¢ | – |
 | ATP Challenger Chisinau - Qualifiers | 379 | 0% | +1.9¢ | 5% | 468 | 2 | +6.3¢ | $-22.31 |
 | Croatia - HNL | 366 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -103,16 +103,16 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +5.3¢ | – |
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.0¢ | – |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.5¢ | – |
-| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +13.1¢ | – |
+| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +13.8¢ | – |
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.1¢ | – |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +4.0¢ | – |
 | 11-30 12:31 | Adhithya Ganesan vs Nicolas Hollender (ATP Challenger Bogota - Qualifiers) | NO Adhithya Ganesan | 0.10 | 0.16 | +5.5¢ | +5.3¢ | – |
 | 11-30 11:09 | Trigon Titans vs Fire Flux (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Fire Flux Esports | 0.39 | 0.46 | +5.2¢ | +2.4¢ | – |
 | 11-30 10:53 | Septemvri Sofia vs Levski Sofia (Bulgaria - First League) | YES Septemvri Sofia | 0.07 | 0.11 | +3.1¢ | +3.0¢ | – |
-| 11-30 08:10 | Hapoel Afula vs Bnei Yehuda Tel Aviv (Israel - Ligat Leumit) | NO Bnei Yehuda | 0.41 | 0.46 | +3.6¢ | +4.6¢ | – |
+| 11-30 08:10 | Hapoel Afula vs Bnei Yehuda Tel Aviv (Israel - Ligat Leumit) | NO Bnei Yehuda | 0.41 | 0.46 | +3.6¢ | +4.4¢ | – |
 | 11-30 07:05 | Darya Astakhova vs Shuai Zhang (WTA 125k Angers - R1) | YES Darya Astakhova | 0.24 | 0.28 | +3.2¢ | +4.4¢ | lost $+0.00 |
 | 11-30 06:43 | Lukas Pokorny vs Milos Karol (ATP Challenger Trnava - R1) | NO Lukas Pokorny | 0.53 | 0.61 | +6.4¢ | -3.0¢ | – |
-| 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +5.3¢ | – |
+| 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +5.3¢ | won $+14.76 |
 | 11-30 04:46 | Woori Bank Woori Won vs Incheon Shinhan Bank S-Birds (Korea - WKBL) | YES Woori Bank Woori WON | 0.43 | 0.50 | +5.1¢ | +7.2¢ | won $+3.31 |
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +3.1¢ | – |
 | 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.5¢ | – |
