@@ -60778,3 +60778,9 @@
 {"ts":"2026-11-30T22:15:03+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1573,"bid":0.13,"ask":0.14,"vol24":2042}
 {"ts":"2026-11-30T22:15:03+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.0935,"bid":0.05,"ask":0.06,"vol24":3284}
 {"ts":"2026-11-30T22:15:23+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.0935,"bid":0.06,"ask":0.07,"vol24":3284}
+{"ts":"2026-11-30T22:16:27+00:00","ticker":"KXITFMATCH-26DEC01PALGON-PAL","league":"ITF Men Madrid - R1","fair":0.198,"bid":0.14,"ask":0.15,"vol24":0}
+{"ts":"2026-11-30T22:16:27+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.26,"vol24":470}
+{"ts":"2026-11-30T22:23:30+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1484,"bid":0.13,"ask":0.14,"vol24":2042}
+{"ts":"2026-11-30T22:23:45+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1484,"bid":0.11,"ask":0.13,"vol24":2042}
+{"ts":"2026-11-30T22:25:17+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5344,"bid":0.56,"ask":0.57,"vol24":203}
+{"ts":"2026-11-30T22:25:48+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":470}
