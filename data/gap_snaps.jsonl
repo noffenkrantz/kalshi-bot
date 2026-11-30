@@ -61205,3 +61205,14 @@
 {"ts":"2026-11-30T23:18:09+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.49,"ask":0.52,"vol24":695}
 {"ts":"2026-11-30T23:18:09+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6379,"bid":0.52,"ask":0.58,"vol24":382}
 {"ts":"2026-11-30T23:18:09+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DET","league":"NBA","fair":0.6279,"bid":0.62,"ask":0.63,"vol24":315286}
+{"ts":"2026-11-30T23:18:34+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":634}
+{"ts":"2026-11-30T23:18:34+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6379,"bid":0.56,"ask":0.61,"vol24":382}
+{"ts":"2026-11-30T23:18:34+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.49,"ask":0.51,"vol24":695}
+{"ts":"2026-11-30T23:18:34+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DET","league":"NBA","fair":0.6279,"bid":0.63,"ask":0.64,"vol24":315286}
+{"ts":"2026-11-30T23:19:37+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.26,"ask":0.27,"vol24":634}
+{"ts":"2026-11-30T23:20:39+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.49,"ask":0.53,"vol24":695}
+{"ts":"2026-11-30T23:23:45+00:00","ticker":"KXITFMATCH-26DEC01PALGON-PAL","league":"ITF Men Madrid - R1","fair":0.198,"bid":0.14,"ask":0.19,"vol24":0}
+{"ts":"2026-11-30T23:25:03+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.56,"ask":0.61,"vol24":382}
+{"ts":"2026-11-30T23:26:22+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":634}
+{"ts":"2026-11-30T23:27:58+00:00","ticker":"KXITFMATCH-26DEC01PALGON-PAL","league":"ITF Men Madrid - R1","fair":0.198,"bid":0.14,"ask":0.18,"vol24":0}
+{"ts":"2026-11-30T23:27:58+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.26,"vol24":634}
