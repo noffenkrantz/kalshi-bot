@@ -58374,3 +58374,8 @@
 {"ts":"2026-11-30T13:35:19+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.26,"ask":0.27,"vol24":743}
 {"ts":"2026-11-30T13:35:51+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30COSDRE-DRE","league":"ATP Challenger Temuco - Qualifiers","fair":0.8691,"bid":0.89,"ask":0.9,"vol24":102}
 {"ts":"2026-11-30T13:42:32+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-SWE","league":"FIBA - World Cup Europe Qualification","fair":0.0946,"bid":0.05,"ask":0.06,"vol24":122}
+{"ts":"2026-11-30T13:44:01+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.4135,"bid":0.35,"ask":0.36,"vol24":223}
+{"ts":"2026-11-30T13:44:36+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.4135,"bid":0.38,"ask":0.39,"vol24":223}
+{"ts":"2026-11-30T13:46:11+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.108,"bid":0.05,"ask":0.06,"vol24":301}
+{"ts":"2026-11-30T13:46:11+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - U23 Championship","fair":0.2554,"bid":0.11,"ask":0.12,"vol24":1518}
+{"ts":"2026-11-30T13:46:11+00:00","ticker":"KXVALORANTGAME-26NOV300930FIRETT-FIRE","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.5998,"bid":0.61,"ask":0.62,"vol24":594}
