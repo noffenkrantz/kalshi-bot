@@ -20,3 +20,4 @@
 {"ts":"2026-11-30T14:46:39+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-SWE","side":"yes","fair":0.0948,"n":826,"spent":49.56,"cost":52.83,"avg":0.06,"levels":[[0.06,826]]}
 {"ts":"2026-11-30T17:15:45+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-SWE","side":"yes","fair":0.0973,"n":815,"spent":48.9,"cost":52.12,"avg":0.06,"levels":[[0.06,815]]}
 {"ts":"2026-11-30T18:26:28+00:00","ticker":"KXCS2GAME-26NOV301400JUMZOTIX-JUM","side":"yes","fair":0.4896,"n":223,"spent":95.53,"cost":99.36,"avg":0.4284,"levels":[[0.42,124],[0.43,11],[0.44,88]]}
+{"ts":"2026-11-30T20:55:53+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","side":"yes","fair":0.2885,"n":109,"spent":26.16,"cost":27.56,"avg":0.24,"levels":[[0.24,109]]}

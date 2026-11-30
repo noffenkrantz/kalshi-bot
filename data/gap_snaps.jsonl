@@ -60082,3 +60082,8 @@
 {"ts":"2026-11-30T20:52:43+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.22,"ask":0.26,"vol24":414}
 {"ts":"2026-11-30T20:53:46+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.22,"ask":0.27,"vol24":414}
 {"ts":"2026-11-30T20:54:48+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.23,"ask":0.27,"vol24":414}
+{"ts":"2026-11-30T20:55:53+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.23,"ask":0.24,"vol24":414}
+{"ts":"2026-11-30T20:59:00+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5709,"bid":0.59,"ask":0.6,"vol24":82}
+{"ts":"2026-11-30T21:01:37+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.7593,"bid":0.76,"ask":0.78,"vol24":306272}
+{"ts":"2026-11-30T21:02:41+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.7593,"bid":0.76,"ask":0.77,"vol24":306272}
+{"ts":"2026-11-30T21:03:44+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.7593,"bid":0.77,"ask":0.78,"vol24":306272}
