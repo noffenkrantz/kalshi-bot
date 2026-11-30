@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5199 snapshots from 2026-11-25 16:44 to 2026-11-30 16:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5204 snapshots from 2026-11-25 16:44 to 2026-11-30 17:07 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-59,159 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+59,164 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
 101 simulated bets so far; 100 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 80 of them and Pinnacle moved toward Kalshi's after 62. 84 have settled: 39 won, simulated profit $+8.96 on $1,846 staked.
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 784 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 785 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -102,7 +102,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 16:15 | CSKA Moscow vs Shanghai Dragons (Russia - Kontinental Hockey League) | YES Shanghai Dragons | 0.19 | 0.23 | +3.3¢ | +4.2¢ | – |
 | 11-30 16:15 | Slovenia vs Netherlands (FIFA - World Cup Qualifiers Europe Women) | NO Netherlands | 0.21 | 0.26 | +3.5¢ | – | – |
 | 11-30 15:30 | Shakhtar Donetsk vs Bukovyna Chernivtsi (Ukraine - Premier League) | NO Shakhtar | 0.24 | 0.29 | +3.6¢ | +3.7¢ | – |
-| 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | +5.4¢ | – |
+| 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | +6.2¢ | – |
 | 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +5.7¢ | – |
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +2.2¢ | – |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.3¢ | – |
