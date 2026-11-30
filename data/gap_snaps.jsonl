@@ -60062,3 +60062,13 @@
 {"ts":"2026-11-30T20:34:56+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.23,"ask":0.26,"vol24":309}
 {"ts":"2026-11-30T20:36:00+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1594,"bid":0.1,"ask":0.13,"vol24":1220}
 {"ts":"2026-11-30T20:36:51+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5424,"bid":0.59,"ask":0.6,"vol24":74}
+{"ts":"2026-11-30T20:37:00+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.59,"ask":0.6,"vol24":74}
+{"ts":"2026-11-30T20:37:09+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.58,"ask":0.59,"vol24":74}
+{"ts":"2026-11-30T20:37:09+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.26,"vol24":309}
+{"ts":"2026-11-30T20:37:41+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1594,"bid":0.11,"ask":0.13,"vol24":1220}
+{"ts":"2026-11-30T20:38:46+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.57,"ask":0.58,"vol24":74}
+{"ts":"2026-11-30T20:39:51+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.56,"ask":0.57,"vol24":74}
+{"ts":"2026-11-30T20:44:16+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.1019,"bid":0.05,"ask":0.06,"vol24":326}
+{"ts":"2026-11-30T20:44:53+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.58,"ask":0.59,"vol24":82}
+{"ts":"2026-11-30T20:44:53+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.7605,"bid":0.77,"ask":0.78,"vol24":306272}
+{"ts":"2026-11-30T20:45:18+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.544,"bid":0.56,"ask":0.57,"vol24":82}
