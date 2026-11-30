@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5280 snapshots from 2026-11-25 16:44 to 2026-11-30 19:23 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5291 snapshots from 2026-11-25 16:44 to 2026-11-30 19:29 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-59,763 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+59,777 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-103 simulated bets so far; 103 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 81 of them and Pinnacle moved toward Kalshi's after 64. 90 have settled: 43 won, simulated profit $+11.87 on $1,848 staked.
+103 simulated bets so far; 103 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 81 of them and Pinnacle moved toward Kalshi's after 65. 90 have settled: 43 won, simulated profit $+11.87 on $1,848 staked.
 
 ## By league
 
@@ -18,7 +18,7 @@
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1985 | 2% | +0.8¢ | 0% | 1 | 3 | +5.0¢ | $+2.48 |
 | NHL | 1928 | 0% | +0.8¢ | 1% | 2,224 | 1 | +4.1¢ | $+60.85 |
-| NBA | 1543 | 0% | +0.8¢ | 1% | 33,510 | 6 | +1.1¢ | $+297.10 |
+| NBA | 1546 | 0% | +0.8¢ | 1% | 33,636 | 6 | +1.2¢ | $+297.10 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | Russia - Kontinental Hockey League | 913 | 1% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | England - League 2 | 870 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -81,13 +81,13 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 799 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 803 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 30 | 3.0 pts | 3.4¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 13% |
-| NBA | 21 | 2.9 pts | 1.4¢ | 1.4¢ | 1.1¢ | 1.0¢ | 1.0¢ | 0.8¢ | 38% |
+| NBA | 23 | 3.0 pts | 1.4¢ | 1.4¢ | 1.2¢ | 1.0¢ | 1.0¢ | 0.8¢ | 35% |
 | Serbia - Super Liga | 17 | 3.1 pts | 2.1¢ | 2.0¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.5¢ | 24% |
 | Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
 | Czech Republic - Extraliga | 16 | 3.2 pts | 3.3¢ | 3.3¢ | 2.9¢ | 2.6¢ | 2.1¢ | 1.6¢ | 6% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | +0.1¢ | – |
+| 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | +0.8¢ | – |
 | 11-30 18:23 | ZOTIX vs JUMBO (CS2 - ESEA Advanced Division Europe) | YES JUMBO TEAM | 0.43 | 0.50 | +5.3¢ | +5.0¢ | – |
 | 11-30 16:15 | CSKA Moscow vs Shanghai Dragons (Russia - Kontinental Hockey League) | YES Shanghai Dragons | 0.19 | 0.23 | +3.3¢ | +4.2¢ | won $+0.00 |
 | 11-30 16:15 | Slovenia vs Netherlands (FIFA - World Cup Qualifiers Europe Women) | NO Netherlands | 0.21 | 0.26 | +3.5¢ | +4.6¢ | – |
@@ -108,7 +108,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +4.8¢ | – |
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.2¢ | – |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.4¢ | – |
-| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +5.9¢ | – |
+| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +1.3¢ | – |
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | – |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +3.4¢ | – |
 | 11-30 12:31 | Adhithya Ganesan vs Nicolas Hollender (ATP Challenger Bogota - Qualifiers) | NO Adhithya Ganesan | 0.10 | 0.16 | +5.5¢ | +5.3¢ | lost $+0.00 |
