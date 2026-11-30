@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5384 snapshots from 2026-11-25 16:44 to 2026-11-30 22:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5387 snapshots from 2026-11-25 16:44 to 2026-11-30 22:10 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-60,440 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+60,443 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 94 have settled: 45 won, simulated profit $+141.63 on $1,911 staked.
+106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 95 have settled: 45 won, simulated profit $+35.41 on $2,018 staked.
 
 ## By league
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 813 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 814 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -112,7 +112,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.2¢ | won $+134.24 |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.4¢ | – |
 | 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +1.3¢ | lost $+0.00 |
-| 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | – |
+| 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | lost $-106.22 |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +3.4¢ | won $+0.00 |
 | 11-30 12:31 | Adhithya Ganesan vs Nicolas Hollender (ATP Challenger Bogota - Qualifiers) | NO Adhithya Ganesan | 0.10 | 0.16 | +5.5¢ | +5.3¢ | lost $+0.00 |
 | 11-30 11:09 | Trigon Titans vs Fire Flux (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Fire Flux Esports | 0.39 | 0.46 | +5.2¢ | +2.4¢ | lost $-0.82 |
@@ -125,7 +125,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +3.1¢ | lost $+0.00 |
 | 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.5¢ | lost $-10.72 |
 | 11-30 02:47 | Nongshim RedForce vs For You (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.06 | 0.10 | +3.5¢ | +1.2¢ | lost $-0.77 |
-| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.0¢ | – |
+| 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +1.4¢ | – |
 | 11-29 21:37 | Blooming vs San Antonio Bulo Bulo (Bolivia - Primera Division) | NO Blooming | 0.36 | 0.41 | +3.0¢ | +3.5¢ | lost $-104.19 |
 | 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | lost $-1.34 |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
