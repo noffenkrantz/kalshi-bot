@@ -14,3 +14,4 @@
 {"ts":"2026-11-30T10:54:36+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","side":"yes","fair":0.1061,"n":355,"spent":21.3,"cost":22.71,"avg":0.06,"levels":[[0.06,355]]}
 {"ts":"2026-11-30T10:55:38+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","side":"yes","fair":0.1061,"n":428,"spent":29.96,"cost":31.92,"avg":0.07,"levels":[[0.07,428]]}
 {"ts":"2026-11-30T12:31:17+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","side":"no","fair":0.161,"n":658,"spent":77.78,"cost":82.59,"avg":0.1182,"levels":[[0.11,118],[0.12,540]]}
+{"ts":"2026-11-30T13:24:39+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","side":"no","fair":0.1702,"n":170,"spent":22.1,"cost":23.45,"avg":0.13,"levels":[[0.13,170]]}
