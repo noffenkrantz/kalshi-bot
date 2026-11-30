@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4713 snapshots from 2026-11-25 16:44 to 2026-11-30 05:46 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4724 snapshots from 2026-11-25 16:44 to 2026-11-30 05:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-56,245 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
+56,256 Kalshi prices compared with Pinnacle's. 93% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.2% could be bought at a 3¢+ edge after fees.
 
-84 simulated bets so far; 84 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 64 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+84 simulated bets so far; 84 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 65 of them and Pinnacle moved toward Kalshi's after 47. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -81,16 +81,16 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 738 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 739 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 30 | 3.0 pts | 3.4¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 13% |
 | Serbia - Super Liga | 17 | 3.1 pts | 2.1¢ | 2.0¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.5¢ | 24% |
+| NBA | 16 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 1.0¢ | 1.1¢ | 0.9¢ | 44% |
 | Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
 | Czech Republic - Extraliga | 16 | 3.2 pts | 3.3¢ | 3.3¢ | 2.9¢ | 2.6¢ | 2.1¢ | 1.6¢ | 6% |
-| NBA | 15 | 3.1 pts | 1.3¢ | 1.3¢ | 1.1¢ | 0.9¢ | 1.0¢ | 0.8¢ | 47% |
 | Thailand - League 1 | 15 | 3.2 pts | 2.8¢ | 2.6¢ | 1.6¢ | 1.3¢ | 1.2¢ | 1.1¢ | 20% |
 | Indonesia - Super League | 14 | 2.5 pts | 2.1¢ | 1.9¢ | 1.3¢ | 1.1¢ | 0.9¢ | 0.8¢ | 29% |
 | AFC - Champions League 2 | 13 | 3.4 pts | 3.1¢ | 3.2¢ | 6.1¢ | 6.3¢ | 6.5¢ | 6.3¢ | 15% |
