@@ -24,6 +24,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import shutil
 import signal
 import subprocess
 import sys
@@ -55,8 +56,10 @@ class RepoSync:
 
     WATCH_FILES = ("data/watch_decisions.jsonl", "data/watch_signals.jsonl", "data/watch_status.json")
 
-    def __init__(self, repo_dir: Path, slug: str, token: str, say=print, sleep=time.sleep, clock=time.monotonic):
+    def __init__(self, repo_dir: Path, slug: str, token: str, say=print, sleep=time.sleep, clock=time.monotonic,
+                 url: str | None = None):
         self.dir, self.slug, self.say, self.sleep, self.clock = Path(repo_dir), slug, say, sleep, clock
+        self.url = url or f"https://github.com/{slug}.git"
         self.blocked_until = 0.0        # after a permission error, don't hammer GitHub
         basic = base64.b64encode(f"x-access-token:{token}".encode()).decode()
         self.header = f"AUTHORIZATION: basic {basic}"
@@ -68,14 +71,28 @@ class RepoSync:
         except subprocess.TimeoutExpired:
             return 1, f"git {args[0]} timed out"
 
+    def healthy(self) -> bool:
+        """A usable copy: checked out, on a branch, not stuck in the middle of a rebase."""
+        git_dir = self.dir / ".git"
+        return (git_dir.is_dir() and (self.dir / "config.toml").exists()
+                and not (git_dir / "rebase-merge").exists() and not (git_dir / "rebase-apply").exists()
+                and self.git("symbolic-ref", "-q", "HEAD")[0] == 0)
+
     def ensure_clone(self) -> None:
         if (self.dir / ".git").exists():
-            return
+            self.git("rebase", "--abort")               # a restart can find a rebase left half done
+            if self.healthy():
+                return
+            self.say("the server's copy of the repo was broken (half-finished clone or rebase): cloning it again")
+            shutil.rmtree(self.dir, ignore_errors=True)
+        elif self.dir.exists():
+            shutil.rmtree(self.dir, ignore_errors=True)
         self.dir.parent.mkdir(parents=True, exist_ok=True)
         r = subprocess.run(["git", "-c", f"http.https://github.com/.extraheader={self.header}", "clone", "-q",
-                            f"https://github.com/{self.slug}.git", str(self.dir)],
+                            self.url, str(self.dir)],
                            capture_output=True, text=True, timeout=300)
         if r.returncode != 0:
+            shutil.rmtree(self.dir, ignore_errors=True)  # never leave a half-made copy for the next start
             raise RuntimeError(f"could not clone {self.slug}: {(r.stderr or r.stdout).strip()[:300]}")
         self.git("config", "--local", "http.https://github.com/.extraheader", self.header)
         self.git("config", "--local", "user.name", "kalshi-bot")
@@ -83,8 +100,13 @@ class RepoSync:
         self.say(f"cloned {self.slug}")
 
     def pull(self) -> bool:
-        code, out = self.git("pull", "-q", "--rebase", "--autostash")
+        """Rebase this server's result commits onto GitHub's latest. If both changed the same lines (the
+        old server's last save during a redeploy, or a hand-committed page), this server's version wins
+        ('-X theirs' means the commits being replayed). If it still fails, undo the half-done rebase so
+        the copy is never left stuck off its branch."""
+        code, out = self.git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
         if code:
+            self.git("rebase", "--abort")
             self.say(f"git pull failed: {out[:300]}")
         return code == 0
 
@@ -362,9 +384,17 @@ def main(research: bool = True, once: bool = False, dry_run: bool = False, say=p
         sup.stopping = True
     signal.signal(signal.SIGTERM, _stop)
 
+    def _safely(fn) -> None:
+        """Nothing in one pass (a bad file, a git hiccup) may stop the server: log it and carry on."""
+        try:
+            fn()
+        except Exception as e:
+            sup.log(f"error (server keeps running): {type(e).__name__}: {e}")
+            traceback.print_exc()
+
     while True:
         started = time.monotonic()
-        sup.step()
+        _safely(sup.step)
         if once or sup.stopping:
             if once:
                 s = sup.status(sup.clock())
@@ -373,4 +403,4 @@ def main(research: bool = True, once: bool = False, dry_run: bool = False, say=p
             return 0
         while time.monotonic() - started < sup.watcher.w["tick_seconds"] and not sup.stopping:
             time.sleep(1)   # short naps, so a shutdown request is handled within a second
-            sup.fast_tick()  # live gap tracking runs on its own, faster clock
+            _safely(sup.fast_tick)  # live gap tracking runs on its own, faster clock

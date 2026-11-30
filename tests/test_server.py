@@ -1,6 +1,7 @@
 """Offline tests for the always-on server: fake git, fake commands, fake clock."""
 from __future__ import annotations
 
+import json
 import shutil
 import subprocess
 from datetime import datetime, timedelta, timezone
@@ -216,3 +217,54 @@ def test_a_push_permission_error_backs_off_instead_of_retrying_every_tick(tmp_pa
     assert sync.push_commits() is False and calls.count("push") == 1            # still backing off
     t[0] = 2100.0
     assert sync.push_commits() is True and any("works again" in x for x in lines)
+
+
+def _git(*args, cwd):
+    subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True)
+
+
+def _remote(tmp_path):
+    """A stand-in for GitHub: a bare repo with config.toml and a watcher status file on main."""
+    remote, seed = tmp_path / "remote.git", tmp_path / "seed"
+    _git("init", "-q", "--bare", "-b", "main", str(remote), cwd=tmp_path)
+    _git("clone", "-q", str(remote), str(seed), cwd=tmp_path)
+    (seed / "config.toml").write_text("[gaps]\n")
+    (seed / "data").mkdir()
+    (seed / "data" / "watch_status.json").write_text('{"v": 0}\n')
+    _git("add", "-A", cwd=seed)
+    _git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "seed", cwd=seed)
+    _git("push", "-q", "origin", "HEAD:main", cwd=seed)
+    return remote
+
+
+def _server(tmp_path, remote, name):
+    return RepoSync(tmp_path / name, "someone/kalshi-bot", "ghp-x", say=lambda m: None, sleep=lambda s: None,
+                    url=str(remote))
+
+
+def test_a_redeploy_race_does_not_leave_the_new_server_stuck(tmp_path):
+    """The new server clones, then the old one saves on its way out, touching the same file: the new
+    server's next save must still go through (its version wins) instead of stopping mid-rebase."""
+    remote = _remote(tmp_path)
+    old, new = _server(tmp_path, remote, "old"), _server(tmp_path, remote, "new")
+    old.ensure_clone()
+    new.ensure_clone()
+    (old.dir / "data" / "watch_status.json").write_text('{"v": "old"}\n')
+    assert old.push("watcher: old server stopping")
+    (new.dir / "data" / "watch_status.json").write_text('{"v": "new"}\n')
+    assert new.push("watcher: new server")
+    assert new.healthy()
+    check = tmp_path / "check"
+    _git("clone", "-q", str(remote), str(check), cwd=tmp_path)
+    assert json.loads((check / "data" / "watch_status.json").read_text()) == {"v": "new"}
+
+
+def test_a_broken_copy_of_the_repo_is_cloned_again_on_start(tmp_path):
+    remote = _remote(tmp_path)
+    sync = _server(tmp_path, remote, "srv")
+    sync.ensure_clone()
+    (sync.dir / "config.toml").unlink()                       # what Render's crash loop found
+    _git("checkout", "-q", "--detach", cwd=sync.dir)
+    assert not sync.healthy()
+    sync.ensure_clone()
+    assert sync.healthy() and (sync.dir / "config.toml").exists()
