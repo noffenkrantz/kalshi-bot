@@ -56816,3 +56816,14 @@
 {"ts":"2026-11-30T07:44:46+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.19,"ask":0.2,"vol24":657}
 {"ts":"2026-11-30T07:44:46+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30NEFOLI-OLI","league":"ATP Challenger Temuco - Qualifiers","fair":0.0951,"bid":0.05,"ask":0.08,"vol24":473}
 {"ts":"2026-11-30T07:45:31+00:00","ticker":"KXVALORANTGAME-26NOV300300FORNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.9254,"bid":0.91,"ask":0.92,"vol24":511}
+{"ts":"2026-11-30T07:48:22+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5211,"bid":0.36,"ask":0.47,"vol24":2845}
+{"ts":"2026-11-30T07:49:04+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5179,"bid":0.36,"ask":0.47,"vol24":2845}
+{"ts":"2026-11-30T07:49:34+00:00","ticker":"KXVALORANTGAME-26NOV300300FORNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.9235,"bid":0.91,"ask":0.92,"vol24":511}
+{"ts":"2026-11-30T07:50:05+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5179,"bid":0.37,"ask":0.47,"vol24":2845}
+{"ts":"2026-11-30T07:52:10+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5179,"bid":0.37,"ask":0.48,"vol24":2845}
+{"ts":"2026-11-30T07:52:42+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5179,"bid":0.38,"ask":0.47,"vol24":2845}
+{"ts":"2026-11-30T07:53:12+00:00","ticker":"KXWKBLGAME-26NOV300500SHIWOO-WOO","league":"Korea - WKBL","fair":0.5179,"bid":0.38,"ask":0.48,"vol24":2845}
+{"ts":"2026-11-30T07:53:12+00:00","ticker":"KXVALORANTGAME-26NOV300300FORNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.9196,"bid":0.91,"ask":0.92,"vol24":511}
+{"ts":"2026-11-30T07:53:42+00:00","ticker":"KXVALORANTGAME-26NOV300300FORNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.9168,"bid":0.91,"ask":0.92,"vol24":511}
+{"ts":"2026-11-30T07:54:44+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.1053,"bid":0.05,"ask":0.06,"vol24":111}
+{"ts":"2026-11-30T07:55:17+00:00","ticker":"KXVALORANTGAME-26NOV300300FORNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.9168,"bid":0.92,"ask":0.95,"vol24":511}
