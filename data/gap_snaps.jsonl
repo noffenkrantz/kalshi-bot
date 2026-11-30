@@ -58952,3 +58952,193 @@
 {"ts":"2026-11-30T15:58:26+00:00","ticker":"KXFIBAGAME-26NOV301200SVNHUN-SVN","league":"FIBA - World Cup Europe Qualification","fair":0.4669,"bid":0.44,"ask":0.45,"vol24":1355}
 {"ts":"2026-11-30T16:06:48+00:00","ticker":"KXFIBAGAME-26NOV301200SVNHUN-SVN","league":"FIBA - World Cup Europe Qualification","fair":0.4669,"bid":0.46,"ask":0.47,"vol24":1355}
 {"ts":"2026-11-30T16:10:03+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - Primeira Liga","fair":0.1128,"bid":0.1,"ask":0.11,"vol24":1732}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01VIKNUJ-VIK","league":"AFC - Champions League Elite","fair":0.8153,"bid":0.84,"ask":0.85,"vol24":788}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01VIKNUJ-TIE","league":"AFC - Champions League Elite","fair":0.1152,"bid":0.09,"ask":0.11,"vol24":168}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01VIKNUJ-NUJ","league":"AFC - Champions League Elite","fair":0.0695,"bid":0.05,"ask":0.06,"vol24":437}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01REYCON-TIE","league":"AFC - Champions League Elite","fair":0.1377,"bid":0.12,"ask":0.13,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01REYCON-REY","league":"AFC - Champions League Elite","fair":0.7714,"bid":0.78,"ask":0.79,"vol24":1218}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01REYCON-CON","league":"AFC - Champions League Elite","fair":0.0909,"bid":0.07,"ask":0.08,"vol24":85}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01POHSHP-TIE","league":"AFC - Champions League Elite","fair":0.2441,"bid":0.24,"ask":0.25,"vol24":5}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01POHSHP-SHP","league":"AFC - Champions League Elite","fair":0.3681,"bid":0.35,"ask":0.36,"vol24":274}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01POHSHP-POH","league":"AFC - Champions League Elite","fair":0.3878,"bid":0.38,"ask":0.39,"vol24":5703}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01JOHDAJ-TIE","league":"AFC - Champions League Elite","fair":0.2113,"bid":0.19,"ask":0.21,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01JOHDAJ-JOH","league":"AFC - Champions League Elite","fair":0.6176,"bid":0.62,"ask":0.65,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01JOHDAJ-DAJ","league":"AFC - Champions League Elite","fair":0.1711,"bid":0.14,"ask":0.17,"vol24":50}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BJGRAT-TIE","league":"AFC - Champions League Elite","fair":0.2058,"bid":0.21,"ask":0.22,"vol24":82}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BJGRAT-RAT","league":"AFC - Champions League Elite","fair":0.1763,"bid":0.16,"ask":0.17,"vol24":230}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BJGRAT-BJG","league":"AFC - Champions League Elite","fair":0.6179,"bid":0.63,"ask":0.64,"vol24":280}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BURKYO-TIE","league":"AFC - Champions League Elite","fair":0.2737,"bid":0.27,"ask":0.28,"vol24":7}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BURKYO-KYO","league":"AFC - Champions League Elite","fair":0.3604,"bid":0.34,"ask":0.37,"vol24":120}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXAFCCLGAME-26DEC01BURKYO-BUR","league":"AFC - Champions League Elite","fair":0.366,"bid":0.36,"ask":0.37,"vol24":7}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30ZARBOJ-ZAR","league":"ATP Challenger Temuco - R1","fair":0.9528,"bid":0.95,"ask":0.96,"vol24":1204}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30ZARBOJ-BOJ","league":"ATP Challenger Temuco - R1","fair":0.0472,"bid":0.03,"ask":0.04,"vol24":562}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FICJAR-JAR","league":"ATP Challenger Bogota - R1","fair":0.7389,"bid":0.74,"ask":0.75,"vol24":105}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FICJAR-FIC","league":"ATP Challenger Bogota - R1","fair":0.2611,"bid":0.25,"ask":0.26,"vol24":304}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30DUTKUH-KUH","league":"ATP Challenger Temuco - R1","fair":0.4696,"bid":0.46,"ask":0.47,"vol24":1570}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30DUTKUH-DUT","league":"ATP Challenger Temuco - R1","fair":0.5304,"bid":0.53,"ask":0.54,"vol24":3672}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GUIHAI-HAI","league":"ATP Challenger Bogota - R1","fair":0.3195,"bid":0.29,"ask":0.3,"vol24":58}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GUIHAI-GUI","league":"ATP Challenger Bogota - R1","fair":0.6805,"bid":0.69,"ask":0.7,"vol24":113}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30TENHER-TEN","league":"ATP Challenger Bogota - Qualifiers","fair":0.4686,"bid":0.47,"ask":0.48,"vol24":284}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30TENHER-HER","league":"ATP Challenger Bogota - Qualifiers","fair":0.5314,"bid":0.52,"ask":0.53,"vol24":966}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE","league":"ATP Challenger Bogota - Qualifiers","fair":0.1917,"bid":0.18,"ask":0.19,"vol24":277}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FARVOE-FAR","league":"ATP Challenger Bogota - Qualifiers","fair":0.8083,"bid":0.81,"ask":0.82,"vol24":316}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30VILBEC-VIL","league":"ATP Challenger Temuco - Qualifiers","fair":0.5581,"bid":0.55,"ask":0.56,"vol24":160}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30VILBEC-BEC","league":"ATP Challenger Temuco - Qualifiers","fair":0.4419,"bid":0.44,"ask":0.45,"vol24":925}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30LEIFER-LEI","league":"ATP Challenger Temuco - Qualifiers","fair":0.4048,"bid":0.4,"ask":0.42,"vol24":23697}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30LEIFER-FER","league":"ATP Challenger Temuco - Qualifiers","fair":0.5952,"bid":0.58,"ask":0.59,"vol24":10499}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30CHAMAR-MAR","league":"ATP Challenger Trnava - R1","fair":0.2897,"bid":0.28,"ask":0.29,"vol24":1402}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30CHAMAR-CHA","league":"ATP Challenger Trnava - R1","fair":0.7103,"bid":0.71,"ask":0.72,"vol24":1157}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30MARROT-ROT","league":"ATP Challenger Hersonissos - R1","fair":0.7602,"bid":0.77,"ask":0.78,"vol24":20171}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30MARROT-MAR","league":"ATP Challenger Hersonissos - R1","fair":0.2398,"bid":0.22,"ask":0.23,"vol24":4440}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FOMPAP-PAP","league":"ATP Challenger Hersonissos - R1","fair":0.6685,"bid":0.67,"ask":0.68,"vol24":416}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30FOMPAP-FOM","league":"ATP Challenger Hersonissos - R1","fair":0.3315,"bid":0.32,"ask":0.33,"vol24":47}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30KRAPEN-PEN","league":"ATP Challenger Hersonissos - R1","fair":0.4365,"bid":0.43,"ask":0.44,"vol24":5732}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA","league":"ATP Challenger Hersonissos - R1","fair":0.5635,"bid":0.56,"ask":0.57,"vol24":18566}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30KRUARN-KRU","league":"ATP Challenger Hersonissos - R1","fair":0.7879,"bid":0.78,"ask":0.79,"vol24":2572}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30KRUARN-ARN","league":"ATP Challenger Hersonissos - R1","fair":0.2121,"bid":0.21,"ask":0.22,"vol24":12061}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301400JUMZOTIX-ZOTIX","league":"CS2 - ESEA Advanced Division Europe","fair":0.5062,"bid":0.49,"ask":0.51,"vol24":245}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301400JUMZOTIX-JUM","league":"CS2 - ESEA Advanced Division Europe","fair":0.4938,"bid":0.49,"ask":0.51,"vol24":23}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26DEC010600ISSNG-SNG","league":"CS2 - ROG JOURNEY","fair":0.6028,"bid":0.59,"ask":0.61,"vol24":804}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26DEC010600ISSNG-IS","league":"CS2 - ROG JOURNEY","fair":0.3972,"bid":0.39,"ask":0.4,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301400FORRGG-RGG","league":"CS2 - ESEA Advanced Division Europe","fair":0.552,"bid":0.56,"ask":0.57,"vol24":99}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301400FORRGG-FOR","league":"CS2 - ESEA Advanced Division Europe","fair":0.448,"bid":0.43,"ask":0.44,"vol24":3}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301200HECB8A-HEC","league":"CS2 - ESEA Advanced Division Europe","fair":0.3091,"bid":0.26,"ask":0.27,"vol24":87}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXCS2GAME-26NOV301200HECB8A-B8A","league":"CS2 - ESEA Advanced Division Europe","fair":0.6909,"bid":0.73,"ask":0.74,"vol24":106}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXDENSUPERLIGAGAME-26NOV30OBKNJA-TIE","league":"Denmark - Superliga","fair":0.2285,"bid":0.22,"ask":0.23,"vol24":406}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXDENSUPERLIGAGAME-26NOV30OBKNJA-OBK","league":"Denmark - Superliga","fair":0.241,"bid":0.23,"ask":0.24,"vol24":1037}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXDENSUPERLIGAGAME-26NOV30OBKNJA-NJA","league":"Denmark - Superliga","fair":0.5305,"bid":0.53,"ask":0.54,"vol24":633}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXECULPGAME-26NOV30MURTEC-TIE","league":"Ecuador - Serie A","fair":0.3021,"bid":0.29,"ask":0.3,"vol24":322}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXECULPGAME-26NOV30MURTEC-TEC","league":"Ecuador - Serie A","fair":0.3445,"bid":0.34,"ask":0.35,"vol24":560}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXECULPGAME-26NOV30MURTEC-MUR","league":"Ecuador - Serie A","fair":0.3534,"bid":0.36,"ask":0.37,"vol24":2407}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXEKSTRAKLASAGAME-26NOV30KORCRA-TIE","league":"Poland - Ekstraklasa","fair":0.2758,"bid":0.27,"ask":0.28,"vol24":17}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXEKSTRAKLASAGAME-26NOV30KORCRA-KOR","league":"Poland - Ekstraklasa","fair":0.4108,"bid":0.42,"ask":0.43,"vol24":4378}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXEKSTRAKLASAGAME-26NOV30KORCRA-CRA","league":"Poland - Ekstraklasa","fair":0.3134,"bid":0.3,"ask":0.31,"vol24":108}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXELITESERIENGAME-26NOV30LSKHAK-TIE","league":"Norway - Eliteserien","fair":0.2113,"bid":0.2,"ask":0.21,"vol24":110}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXELITESERIENGAME-26NOV30LSKHAK-LSK","league":"Norway - Eliteserien","fair":0.5727,"bid":0.57,"ask":0.58,"vol24":6220}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXELITESERIENGAME-26NOV30LSKHAK-HAK","league":"Norway - Eliteserien","fair":0.216,"bid":0.21,"ask":0.22,"vol24":562}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1629,"bid":0.1,"ask":0.12,"vol24":509}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-BRA","league":"FIBA - World Cup Americas Qualification","fair":0.8371,"bid":0.86,"ask":0.88,"vol24":52}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-DOM","league":"FIBA - World Cup Americas Qualification","fair":0.8923,"bid":0.94,"ask":0.95,"vol24":1388}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.1077,"bid":0.05,"ask":0.06,"vol24":301}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-SWE","league":"FIBA - World Cup Europe Qualification","fair":0.0932,"bid":0.05,"ask":0.06,"vol24":122}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-FRA","league":"FIBA - World Cup Europe Qualification","fair":0.9068,"bid":0.94,"ask":0.95,"vol24":845}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301200SVNHUN-SVN","league":"FIBA - World Cup Europe Qualification","fair":0.4669,"bid":0.46,"ask":0.47,"vol24":1355}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301200SVNHUN-HUN","league":"FIBA - World Cup Europe Qualification","fair":0.5331,"bid":0.53,"ask":0.54,"vol24":4386}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301130ESTFIN-FIN","league":"FIBA - World Cup Europe Qualification","fair":0.7375,"bid":0.74,"ask":0.75,"vol24":1803}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301130ESTFIN-EST","league":"FIBA - World Cup Europe Qualification","fair":0.2625,"bid":0.24,"ask":0.25,"vol24":1133}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301400NEDCRO-NED","league":"FIBA - World Cup Europe Qualification","fair":0.1468,"bid":0.11,"ask":0.13,"vol24":872}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301400NEDCRO-CRO","league":"FIBA - World Cup Europe Qualification","fair":0.8532,"bid":0.86,"ask":0.89,"vol24":498}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.2899,"bid":0.27,"ask":0.29,"vol24":442}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-DEU","league":"FIBA - World Cup Europe Qualification","fair":0.7101,"bid":0.7,"ask":0.73,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301230LVAISR-LVA","league":"FIBA - World Cup Europe Qualification","fair":0.5981,"bid":0.59,"ask":0.62,"vol24":849}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXFIBAGAME-26NOV301230LVAISR-ISR","league":"FIBA - World Cup Europe Qualification","fair":0.4019,"bid":0.39,"ask":0.4,"vol24":5}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HRLIRO-TIE","league":"Israel - Ligat Leumit","fair":0.2066,"bid":0.2,"ask":0.21,"vol24":18}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HRLIRO-IRO","league":"Israel - Ligat Leumit","fair":0.1749,"bid":0.16,"ask":0.17,"vol24":1629}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HRLIRO-HRL","league":"Israel - Ligat Leumit","fair":0.6185,"bid":0.62,"ask":0.63,"vol24":264}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-TIE","league":"Israel - Ligat Leumit","fair":0.2406,"bid":0.23,"ask":0.24,"vol24":421}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-HAF","league":"Israel - Ligat Leumit","fair":0.2132,"bid":0.2,"ask":0.21,"vol24":1520}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRNLGAME-26NOV30HAFBYE-BYE","league":"Israel - Ligat Leumit","fair":0.5462,"bid":0.55,"ask":0.56,"vol24":1004}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRPLGAME-26NOV30MNEHBS-TIE","league":"Israel - Premier League","fair":0.242,"bid":0.24,"ask":0.25,"vol24":2547}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRPLGAME-26NOV30MNEHBS-MNE","league":"Israel - Premier League","fair":0.3902,"bid":0.39,"ask":0.4,"vol24":3364}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXISRPLGAME-26NOV30MNEHBS-HBS","league":"Israel - Premier League","fair":0.3677,"bid":0.36,"ask":0.37,"vol24":1630}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01VISPAL-VIS","league":"ITF Men Islamabad - R1","fair":0.0546,"bid":0.04,"ask":0.07,"vol24":1}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01VISPAL-PAL","league":"ITF Men Islamabad - R1","fair":0.9454,"bid":0.91,"ask":0.97,"vol24":1}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01QABSEL-SEL","league":"ITF Men Islamabad - R1","fair":0.4596,"bid":0.45,"ask":0.48,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01QABSEL-QAB","league":"ITF Men Islamabad - R1","fair":0.5404,"bid":0.5,"ask":0.53,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01TAMWYG-WYG","league":"ITF Men Islamabad - R1","fair":0.1814,"bid":0.13,"ask":0.19,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26DEC01TAMWYG-TAM","league":"ITF Men Islamabad - R1","fair":0.8186,"bid":0.78,"ask":0.86,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26NOV30SINHEI-SIN","league":"ITF Men Gwalior - R1","fair":0.9358,"bid":0.9,"ask":0.95,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFMATCH-26NOV30SINHEI-HEI","league":"ITF Men Gwalior - R1","fair":0.0642,"bid":0.04,"ask":0.07,"vol24":1}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFWMATCH-26DEC01PANJAM-PAN","league":"ITF Women Gurugram - R1","fair":0.3026,"bid":0.27,"ask":0.31,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXITFWMATCH-26DEC01PANJAM-JAM","league":"ITF Women Gurugram - R1","fair":0.6974,"bid":0.64,"ask":0.73,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26DEC011000TRALAD-TRA","league":"Russia - Kontinental Hockey League","fair":0.6561,"bid":0.64,"ask":0.68,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26DEC011000TRALAD-LAD","league":"Russia - Kontinental Hockey League","fair":0.3439,"bid":0.3,"ask":0.36,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26DEC010900HCBAVT-HCB","league":"Russia - Kontinental Hockey League","fair":0.3588,"bid":0.33,"ask":0.37,"vol24":32}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26DEC010900HCBAVT-AVT","league":"Russia - Kontinental Hockey League","fair":0.6412,"bid":0.62,"ask":0.68,"vol24":0}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130SHACSK-SHA","league":"Russia - Kontinental Hockey League","fair":0.2154,"bid":0.18,"ask":0.19,"vol24":65}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130SHACSK-CSK","league":"Russia - Kontinental Hockey League","fair":0.7846,"bid":0.8,"ask":0.82,"vol24":3658}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130ADMHCS-HCS","league":"Russia - Kontinental Hockey League","fair":0.4773,"bid":0.46,"ask":0.48,"vol24":329}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130ADMHCS-ADM","league":"Russia - Kontinental Hockey League","fair":0.5227,"bid":0.51,"ask":0.53,"vol24":91}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130TORHCD-TOR","league":"Russia - Kontinental Hockey League","fair":0.473,"bid":0.46,"ask":0.48,"vol24":113}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXKHLGAME-26NOV301130TORHCD-HCD","league":"Russia - Kontinental Hockey League","fair":0.527,"bid":0.51,"ask":0.52,"vol24":416}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLALIGAGAME-26NOV30ESPGET-TIE","league":"Spain - La Liga","fair":0.3067,"bid":0.3,"ask":0.31,"vol24":63678}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLALIGAGAME-26NOV30ESPGET-GET","league":"Spain - La Liga","fair":0.2311,"bid":0.22,"ask":0.23,"vol24":43894}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLALIGAGAME-26NOV30ESPGET-ESP","league":"Spain - La Liga","fair":0.4622,"bid":0.46,"ask":0.47,"vol24":61579}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGAL2GAME-26NOV30AACTOR-TOR","league":"Portugal - Liga 2","fair":0.3477,"bid":0.35,"ask":0.36,"vol24":324}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGAL2GAME-26NOV30AACTOR-TIE","league":"Portugal - Liga 2","fair":0.2888,"bid":0.28,"ask":0.29,"vol24":33}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGAL2GAME-26NOV30AACTOR-AAC","league":"Portugal - Liga 2","fair":0.3635,"bid":0.36,"ask":0.37,"vol24":635}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30CASBRA-TIE","league":"Portugal - Primeira Liga","fair":0.2227,"bid":0.21,"ask":0.22,"vol24":180}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30CASBRA-CAS","league":"Portugal - Primeira Liga","fair":0.1375,"bid":0.12,"ask":0.13,"vol24":2762}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30CASBRA-BRA","league":"Portugal - Primeira Liga","fair":0.6399,"bid":0.65,"ask":0.66,"vol24":1704}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - Primeira Liga","fair":0.1118,"bid":0.1,"ask":0.11,"vol24":1732}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-FAM","league":"Portugal - Primeira Liga","fair":0.0648,"bid":0.05,"ask":0.06,"vol24":25776}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-BEN","league":"Portugal - Primeira Liga","fair":0.8234,"bid":0.83,"ask":0.84,"vol24":11837}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30NOPSAC-SAC","league":"NBA","fair":0.4292,"bid":0.42,"ask":0.43,"vol24":4661}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30NOPSAC-NOP","league":"NBA","fair":0.5708,"bid":0.57,"ask":0.58,"vol24":10560}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.8372,"bid":0.85,"ask":0.86,"vol24":132489}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-MIL","league":"NBA","fair":0.1628,"bid":0.15,"ask":0.16,"vol24":59064}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30LALHOU-LAL","league":"NBA","fair":0.3143,"bid":0.31,"ask":0.32,"vol24":291063}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30LALHOU-HOU","league":"NBA","fair":0.6857,"bid":0.68,"ask":0.69,"vol24":62424}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DET","league":"NBA","fair":0.5346,"bid":0.52,"ask":0.53,"vol24":31836}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DEN","league":"NBA","fair":0.4654,"bid":0.47,"ask":0.48,"vol24":142084}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30OKCBKN-OKC","league":"NBA","fair":0.7325,"bid":0.74,"ask":0.75,"vol24":113612}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30OKCBKN-BKN","league":"NBA","fair":0.2675,"bid":0.26,"ask":0.27,"vol24":39586}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30WASCHA-WAS","league":"NBA","fair":0.4149,"bid":0.4,"ask":0.41,"vol24":100452}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30WASCHA-CHA","league":"NBA","fair":0.5851,"bid":0.59,"ask":0.6,"vol24":7438}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30BOSDAL-DAL","league":"NBA","fair":0.4398,"bid":0.43,"ask":0.44,"vol24":36652}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNBAGAME-26NOV30BOSDAL-BOS","league":"NBA","fair":0.5602,"bid":0.57,"ask":0.58,"vol24":32384}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNCAAMBGAME-26NOV30WIUHCU-WIU","league":"NCAA","fair":0.1207,"bid":0.1,"ask":0.11,"vol24":732}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNCAAMBGAME-26NOV30WIUHCU-HCU","league":"NCAA","fair":0.8793,"bid":0.89,"ask":0.9,"vol24":1240}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNFLGAME-26NOV30CARTB-TB","league":"NFL","fair":0.6284,"bid":0.63,"ask":0.64,"vol24":506744}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNFLGAME-26NOV30CARTB-CAR","league":"NFL","fair":0.3716,"bid":0.36,"ask":0.37,"vol24":1471741}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30MTLUTA-UTA","league":"NHL","fair":0.4954,"bid":0.5,"ask":0.51,"vol24":1705}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30MTLUTA-MTL","league":"NHL","fair":0.5046,"bid":0.5,"ask":0.51,"vol24":3765}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30PHITOR-TOR","league":"NHL","fair":0.544,"bid":0.55,"ask":0.56,"vol24":1623}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30PHITOR-PHI","league":"NHL","fair":0.456,"bid":0.45,"ask":0.46,"vol24":7213}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CHIWPG-WPG","league":"NHL","fair":0.7113,"bid":0.71,"ask":0.72,"vol24":1442}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CHIWPG-CHI","league":"NHL","fair":0.2887,"bid":0.28,"ask":0.29,"vol24":5848}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CBJPIT-PIT","league":"NHL","fair":0.5218,"bid":0.51,"ask":0.52,"vol24":3477}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CBJPIT-CBJ","league":"NHL","fair":0.4782,"bid":0.48,"ask":0.49,"vol24":57089}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CARNYR-NYR","league":"NHL","fair":0.3505,"bid":0.34,"ask":0.35,"vol24":1829}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30CARNYR-CAR","league":"NHL","fair":0.6495,"bid":0.65,"ask":0.66,"vol24":24595}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30OTTNSH-OTT","league":"NHL","fair":0.5624,"bid":0.57,"ask":0.58,"vol24":18408}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNHLGAME-26NOV30OTTNSH-NSH","league":"NHL","fair":0.4376,"bid":0.42,"ask":0.43,"vol24":37239}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNLGAME-26NOV301345HAPEVZ-HAP","league":"Switzerland - Nationalliga A","fair":0.3391,"bid":0.3,"ask":0.34,"vol24":146}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXNLGAME-26NOV301345HAPEVZ-EVZ","league":"Switzerland - Nationalliga A","fair":0.6609,"bid":0.65,"ask":0.68,"vol24":85}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXROML1GAME-26NOV30CSUDIN-TIE","league":"Romania - Liga 1","fair":0.2585,"bid":0.26,"ask":0.27,"vol24":25}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXROML1GAME-26NOV30CSUDIN-DIN","league":"Romania - Liga 1","fair":0.2271,"bid":0.21,"ask":0.22,"vol24":638}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXROML1GAME-26NOV30CSUDIN-CSU","league":"Romania - Liga 1","fair":0.5143,"bid":0.51,"ask":0.53,"vol24":888}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30LECATA-TIE","league":"Italy - Serie A","fair":0.2423,"bid":0.24,"ask":0.25,"vol24":80731}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30LECATA-LEC","league":"Italy - Serie A","fair":0.2224,"bid":0.22,"ask":0.23,"vol24":15730}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30LECATA-ATA","league":"Italy - Serie A","fair":0.5353,"bid":0.53,"ask":0.54,"vol24":108293}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30CAGACM-TIE","league":"Italy - Serie A","fair":0.2652,"bid":0.25,"ask":0.26,"vol24":1879}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30CAGACM-CAG","league":"Italy - Serie A","fair":0.2019,"bid":0.19,"ask":0.2,"vol24":10310}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEAGAME-26NOV30CAGACM-ACM","league":"Italy - Serie A","fair":0.5329,"bid":0.54,"ask":0.55,"vol24":112894}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEBGAME-26NOV30USCUSA-USC","league":"Italy - Serie B","fair":0.3504,"bid":0.35,"ask":0.36,"vol24":580}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEBGAME-26NOV30USCUSA-USA","league":"Italy - Serie B","fair":0.3394,"bid":0.34,"ask":0.35,"vol24":525}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIEBGAME-26NOV30USCUSA-TIE","league":"Italy - Serie B","fair":0.3101,"bid":0.29,"ask":0.3,"vol24":249}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30LATGRO-TIE","league":"Italy - Serie C Group B","fair":0.2602,"bid":0.24,"ask":0.26,"vol24":22}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30LATGRO-LAT","league":"Italy - Serie C Group B","fair":0.5075,"bid":0.51,"ask":0.52,"vol24":265}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30LATGRO-GRO","league":"Italy - Serie C Group B","fair":0.2323,"bid":0.22,"ask":0.24,"vol24":158}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30REGOST-TIE","league":"Italy - Serie C Group B","fair":0.2311,"bid":0.21,"ask":0.22,"vol24":4}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30REGOST-REG","league":"Italy - Serie C Group B","fair":0.5891,"bid":0.6,"ask":0.61,"vol24":337}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSERIECGAME-26NOV30REGOST-OST","league":"Italy - Serie C Group B","fair":0.1799,"bid":0.16,"ask":0.17,"vol24":586}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSUPERLIGGAME-26NOV30BESGAL-TIE","league":"Turkey - Super League","fair":0.2553,"bid":0.25,"ask":0.26,"vol24":4393}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSUPERLIGGAME-26NOV30BESGAL-GAL","league":"Turkey - Super League","fair":0.3191,"bid":0.32,"ask":0.33,"vol24":98659}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXSUPERLIGGAME-26NOV30BESGAL-BES","league":"Turkey - Super League","fair":0.4255,"bid":0.42,"ask":0.43,"vol24":12292}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.3831,"bid":0.38,"ask":0.39,"vol24":4457}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-KOS","league":"WTA 125k Angers - R1","fair":0.6169,"bid":0.62,"ask":0.63,"vol24":7356}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KARPAL-PAL","league":"WTA 125k Angers - R1","fair":0.1045,"bid":0.08,"ask":0.09,"vol24":516}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KARPAL-KAR","league":"WTA 125k Angers - R1","fair":0.8955,"bid":0.91,"ask":0.92,"vol24":1239}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30TEIALV-TEI","league":"WTA 125k Quito - R1","fair":0.3978,"bid":0.4,"ask":0.41,"vol24":731}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30TEIALV-ALV","league":"WTA 125k Quito - R1","fair":0.6022,"bid":0.59,"ask":0.6,"vol24":82}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEAHER-LEA","league":"WTA 125k Quito - R1","fair":0.2754,"bid":0.21,"ask":0.22,"vol24":20832}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEAHER-HER","league":"WTA 125k Quito - R1","fair":0.7246,"bid":0.78,"ask":0.79,"vol24":3858}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KULCOL-KUL","league":"WTA 125k Quito - R1","fair":0.6947,"bid":0.7,"ask":0.71,"vol24":587}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KULCOL-COL","league":"WTA 125k Quito - R1","fair":0.3053,"bid":0.29,"ask":0.3,"vol24":722}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KHOPON-PON","league":"WTA 125k Angers - R1","fair":0.6192,"bid":0.63,"ask":0.64,"vol24":2095}
+{"ts":"2026-11-30T16:11:55+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30KHOPON-KHO","league":"WTA 125k Angers - R1","fair":0.3808,"bid":0.36,"ask":0.37,"vol24":2340}
+{"ts":"2026-11-30T16:15:27+00:00","ticker":"KXFIBAGAME-26NOV301430SWEFRA-SWE","league":"FIBA - World Cup Europe Qualification","fair":0.0932,"bid":0.05,"ask":0.06,"vol24":122}
+{"ts":"2026-11-30T16:15:27+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7439,"bid":0.79,"ask":0.8,"vol24":198}
+{"ts":"2026-11-30T16:15:27+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - Primeira Liga","fair":0.1118,"bid":0.1,"ask":0.11,"vol24":1992}
+{"ts":"2026-11-30T16:15:27+00:00","ticker":"KXVALORANTGAME-26NOV301230BJKPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3122,"bid":0.29,"ask":0.3,"vol24":573}
