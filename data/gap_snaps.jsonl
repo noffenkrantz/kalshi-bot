@@ -58614,3 +58614,8 @@
 {"ts":"2026-11-30T14:29:42+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.452,"bid":0.43,"ask":0.44,"vol24":1225}
 {"ts":"2026-11-30T14:30:46+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.4568,"bid":0.43,"ask":0.44,"vol24":1225}
 {"ts":"2026-11-30T14:31:24+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO","league":"WTA 125k Angers - R1","fair":0.4629,"bid":0.43,"ask":0.44,"vol24":1225}
+{"ts":"2026-11-30T14:34:28+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.2899,"bid":0.27,"ask":0.3,"vol24":326}
+{"ts":"2026-11-30T14:36:39+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - U23 Championship","fair":0.2555,"bid":0.11,"ask":0.12,"vol24":1647}
+{"ts":"2026-11-30T14:36:48+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - U23 Championship","fair":0.2554,"bid":0.11,"ask":0.12,"vol24":1647}
+{"ts":"2026-11-30T14:36:50+00:00","ticker":"KXLIGAPORTUGALGAME-26NOV30BENFAM-TIE","league":"Portugal - U23 Championship","fair":0.2556,"bid":0.11,"ask":0.12,"vol24":1647}
+{"ts":"2026-11-30T14:37:38+00:00","ticker":"KXVALORANTGAME-26NOV301230BJKPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3416,"bid":0.27,"ask":0.29,"vol24":221}
