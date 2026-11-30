@@ -60786,3 +60786,5 @@
 {"ts":"2026-11-30T22:25:48+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":470}
 {"ts":"2026-11-30T22:29:30+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1505,"bid":0.11,"ask":0.13,"vol24":2042}
 {"ts":"2026-11-30T22:30:01+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1505,"bid":0.12,"ask":0.13,"vol24":2042}
+{"ts":"2026-11-30T22:40:20+00:00","ticker":"KXFIBAGAME-26NOV301810MEXBRA-MEX","league":"FIBA - World Cup Americas Qualification","fair":0.1232,"bid":0.11,"ask":0.12,"vol24":2042}
+{"ts":"2026-11-30T22:42:44+00:00","ticker":"KXNBAGAME-26NOV30DENDET-DET","league":"NBA","fair":0.559,"bid":0.61,"ask":0.62,"vol24":65981}
