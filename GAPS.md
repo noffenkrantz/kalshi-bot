@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5103 snapshots from 2026-11-25 16:44 to 2026-11-30 14:59 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5124 snapshots from 2026-11-25 16:44 to 2026-11-30 15:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-58,644 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.4% could be bought at a 3¢+ edge after fees.
+58,675 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.4% could be bought at a 3¢+ edge after fees.
 
-98 simulated bets so far; 97 have a closing price. Average edge when placed +4.0¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 77 of them and Pinnacle moved toward Kalshi's after 58. 80 have settled: 37 won, simulated profit $+4.92 on $1,832 staked.
+98 simulated bets so far; 98 have a closing price. Average edge when placed +4.0¢; average closing value +4.3¢ per contract. Kalshi moved toward Pinnacle's price after 78 of them and Pinnacle moved toward Kalshi's after 58. 80 have settled: 37 won, simulated profit $+4.92 on $1,832 staked.
 
 ## By league
 
@@ -62,7 +62,7 @@
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
-| ATP Challenger Temuco - Qualifiers | 453 | 0% | +2.0¢ | 4% | 254 | 4 | +5.5¢ | $+0.00 |
+| ATP Challenger Temuco - Qualifiers | 464 | 0% | +2.0¢ | 5% | 260 | 4 | +5.5¢ | $+0.00 |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
 | Korea Republic - K League 1 | 441 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 777 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 778 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -99,9 +99,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | – | – |
+| 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | +6.3¢ | – |
 | 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +5.3¢ | – |
-| 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +4.4¢ | – |
+| 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.0¢ | – |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.5¢ | – |
 | 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +13.1¢ | – |
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.1¢ | – |
