@@ -57871,3 +57871,6 @@
 {"ts":"2026-11-30T11:13:50+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1003,"bid":0.05,"ask":0.06,"vol24":4545}
 {"ts":"2026-11-30T11:14:33+00:00","ticker":"KXVALORANTGAME-26NOV300930FIRETT-FIRE","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.5721,"bid":0.61,"ask":0.62,"vol24":366}
 {"ts":"2026-11-30T11:16:00+00:00","ticker":"KXFIBAGAME-26NOV301740DOMCHI-CHI","league":"FIBA - World Cup Americas Qualification","fair":0.1106,"bid":0.05,"ask":0.06,"vol24":301}
+{"ts":"2026-11-30T11:20:12+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.19,"ask":0.21,"vol24":705}
+{"ts":"2026-11-30T11:20:43+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.19,"ask":0.2,"vol24":705}
+{"ts":"2026-11-30T11:23:51+00:00","ticker":"KXBULFLGAME-26NOV29SESLEV-SES","league":"Bulgaria - First League","fair":0.1005,"bid":0.05,"ask":0.06,"vol24":27824}
