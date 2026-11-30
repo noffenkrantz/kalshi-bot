@@ -58131,3 +58131,13 @@
 {"ts":"2026-11-30T12:51:35+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.5065,"bid":0.47,"ask":0.48,"vol24":1912}
 {"ts":"2026-11-30T12:52:35+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.22,"vol24":705}
 {"ts":"2026-11-30T12:54:11+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.2,"vol24":705}
+{"ts":"2026-11-30T12:57:20+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30NEFOLI-OLI","league":"ATP Challenger Temuco - Qualifiers","fair":0.0951,"bid":0.06,"ask":0.08,"vol24":590}
+{"ts":"2026-11-30T12:59:28+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.5,"bid":0.47,"ask":0.48,"vol24":1912}
+{"ts":"2026-11-30T12:59:51+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.17,"ask":0.2,"vol24":705}
+{"ts":"2026-11-30T13:00:06+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4892,"bid":0.47,"ask":0.48,"vol24":1912}
+{"ts":"2026-11-30T13:01:25+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.17,"ask":0.21,"vol24":705}
+{"ts":"2026-11-30T13:02:57+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4804,"bid":0.47,"ask":0.49,"vol24":1912}
+{"ts":"2026-11-30T13:03:29+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4804,"bid":0.47,"ask":0.48,"vol24":1912}
+{"ts":"2026-11-30T13:03:29+00:00","ticker":"KXITFWMATCH-26NOV30DITLOM-DIT","league":"ITF Women Heraklion - R1","fair":0.2234,"bid":0.18,"ask":0.21,"vol24":705}
+{"ts":"2026-11-30T13:04:30+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4804,"bid":0.46,"ask":0.47,"vol24":1912}
+{"ts":"2026-11-30T13:05:01+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30COSDRE-DRE","league":"ATP Challenger Temuco - Qualifiers","fair":0.8691,"bid":0.9,"ask":0.91,"vol24":102}
