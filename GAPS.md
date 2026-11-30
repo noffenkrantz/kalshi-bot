@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5387 snapshots from 2026-11-25 16:44 to 2026-11-30 22:10 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5391 snapshots from 2026-11-25 16:44 to 2026-11-30 22:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-60,443 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+60,780 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 95 have settled: 45 won, simulated profit $+35.41 on $2,018 staked.
+106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 96 have settled: 45 won, simulated profit $+33.81 on $2,019 staked.
 
 ## By league
 
@@ -14,22 +14,22 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3676 | 26% | +1.8¢ | 3% | 383 | 3 | +7.6¢ | $-2.79 |
+| NCAA | 3678 | 26% | +1.8¢ | 3% | 384 | 3 | +7.6¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 1985 | 2% | +0.8¢ | 0% | 1 | 3 | +5.0¢ | $+2.48 |
-| NHL | 1948 | 0% | +0.8¢ | 1% | 2,272 | 1 | +4.1¢ | $+60.85 |
-| NBA | 1582 | 0% | +0.8¢ | 1% | 34,840 | 6 | +0.9¢ | $+297.10 |
+| NHL | 1958 | 0% | +0.8¢ | 1% | 2,290 | 1 | +4.1¢ | $+60.85 |
+| NBA | 1596 | 0% | +0.8¢ | 1% | 35,440 | 6 | +0.9¢ | $+297.10 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| Russia - Kontinental Hockey League | 925 | 1% | +0.8¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
-| England - League 2 | 903 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| England - League 2 | 936 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| Russia - Kontinental Hockey League | 931 | 1% | +0.8¢ | 0% | 0 | 1 | +4.2¢ | $+0.00 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
-| England - League 1 | 834 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
+| England - League 1 | 867 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| England - Premier League | 741 | 0% | +0.5¢ | 0% | 5,913 | 0 | – | – |
+| England - Premier League | 744 | 0% | +0.5¢ | 0% | 5,868 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Spain - La Liga | 714 | 0% | +0.7¢ | 0% | 7,540 | 0 | – | – |
-| France - Ligue Magnus | 692 | 35% | +2.9¢ | 11% | 0 | 4 | +5.4¢ | $-69.08 |
+| France - Ligue Magnus | 704 | 36% | +2.9¢ | 11% | 0 | 4 | +5.4¢ | $-69.08 |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
@@ -39,7 +39,7 @@
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
-| Finland - SM Liiga | 626 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
+| Finland - SM Liiga | 628 | 5% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Bolivia - Primera Division | 621 | 0% | +1.9¢ | 3% | 217 | 4 | +5.0¢ | $-171.22 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
@@ -108,9 +108,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 16:15 | Slovenia vs Netherlands (FIFA - World Cup Qualifiers Europe Women) | NO Netherlands | 0.21 | 0.26 | +3.5¢ | +3.4¢ | – |
 | 11-30 15:30 | Shakhtar Donetsk vs Bukovyna Chernivtsi (Ukraine - Premier League) | NO Shakhtar | 0.24 | 0.29 | +3.6¢ | +3.7¢ | won $+3.73 |
 | 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | +6.2¢ | won $+0.00 |
-| 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +4.9¢ | – |
+| 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +4.7¢ | – |
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.2¢ | won $+134.24 |
-| 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.4¢ | – |
+| 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.4¢ | lost $-1.60 |
 | 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +1.3¢ | lost $+0.00 |
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | lost $-106.22 |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +3.4¢ | won $+0.00 |
