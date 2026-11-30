@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5192 snapshots from 2026-11-25 16:44 to 2026-11-30 16:34 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5195 snapshots from 2026-11-25 16:44 to 2026-11-30 16:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-59,150 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+59,154 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-101 simulated bets so far; 100 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 80 of them and Pinnacle moved toward Kalshi's after 62. 83 have settled: 39 won, simulated profit $+8.96 on $1,846 staked.
+101 simulated bets so far; 100 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 80 of them and Pinnacle moved toward Kalshi's after 62. 84 have settled: 39 won, simulated profit $+8.96 on $1,846 staked.
 
 ## By league
 
@@ -117,7 +117,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 06:43 | Lukas Pokorny vs Milos Karol (ATP Challenger Trnava - R1) | NO Lukas Pokorny | 0.53 | 0.61 | +6.4¢ | -3.0¢ | won $+0.00 |
 | 11-30 06:17 | Gina Marie Dittmann vs Marta Lombardini (ITF Women Heraklion - R1) | YES Gina Marie Dittmann | 0.17 | 0.21 | +3.2¢ | +5.3¢ | won $+14.76 |
 | 11-30 04:46 | Woori Bank Woori Won vs Incheon Shinhan Bank S-Birds (Korea - WKBL) | YES Woori Bank Woori WON | 0.43 | 0.50 | +5.1¢ | +7.2¢ | won $+3.31 |
-| 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +3.1¢ | – |
+| 11-30 04:43 | Milledge Cossu vs Ivan Dreycopp (ATP Challenger Temuco - Qualifiers) | NO Ivan Dreycopp | 0.10 | 0.15 | +4.2¢ | +3.1¢ | lost $+0.00 |
 | 11-30 04:43 | Axel Nefve vs Matias Olivero Vidal (ATP Challenger Temuco - Qualifiers) | YES Matias Olivero Vidal | 0.05 | 0.09 | +3.9¢ | +4.5¢ | lost $-10.72 |
 | 11-30 02:47 | Nongshim RedForce vs For You (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.06 | 0.10 | +3.5¢ | +1.2¢ | lost $-0.77 |
 | 11-30 02:10 | Chile vs Dominican Republic (FIBA - World Cup Americas Qualification) | YES Chile | 0.08 | 0.12 | +3.3¢ | +2.8¢ | – |
