@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 4942 snapshots from 2026-11-25 16:44 to 2026-11-30 10:53 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 4948 snapshots from 2026-11-25 16:44 to 2026-11-30 10:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-57,634 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
+57,642 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.3% could be bought at a 3¢+ edge after fees.
 
-89 simulated bets so far; 88 have a closing price. Average edge when placed +3.9¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 70 of them and Pinnacle moved toward Kalshi's after 52. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
+89 simulated bets so far; 89 have a closing price. Average edge when placed +3.9¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 70 of them and Pinnacle moved toward Kalshi's after 53. 77 have settled: 36 won, simulated profit $+2.38 on $1,829 staked.
 
 ## By league
 
@@ -68,12 +68,12 @@
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Ecuador - Serie A | 420 | 0% | +0.4¢ | 0% | 116 | 0 | – | – |
 | Czech Republic - FNL | 414 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| ATP Challenger Temuco - Qualifiers | 400 | 0% | +2.0¢ | 5% | 242 | 4 | +5.5¢ | $+0.00 |
+| ATP Challenger Temuco - Qualifiers | 402 | 0% | +2.0¢ | 5% | 248 | 4 | +5.5¢ | $+0.00 |
 | Portugal - Liga 2 | 396 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | ATP Challenger Chisinau - Qualifiers | 375 | 0% | +1.9¢ | 5% | 468 | 2 | +6.3¢ | $-22.31 |
+| Bulgaria - First League | 370 | 0% | +0.7¢ | 2% | 0 | 1 | +3.3¢ | – |
 | Croatia - HNL | 366 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Austria - Bundesliga | 366 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
-| Bulgaria - First League | 364 | 0% | +0.7¢ | 0% | 0 | 1 | – | – |
 
 ## How fast Kalshi follows Pinnacle (live mode)
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 759 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 760 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 10:53 | Septemvri Sofia vs Levski Sofia (Bulgaria - First League) | YES Septemvri Sofia | 0.07 | 0.11 | +3.1¢ | – | – |
+| 11-30 10:53 | Septemvri Sofia vs Levski Sofia (Bulgaria - First League) | YES Septemvri Sofia | 0.07 | 0.11 | +3.1¢ | +3.3¢ | – |
 | 11-30 08:10 | Hapoel Afula vs Bnei Yehuda Tel Aviv (Israel - Ligat Leumit) | NO Bnei Yehuda | 0.41 | 0.46 | +3.6¢ | +4.6¢ | – |
 | 11-30 07:05 | Darya Astakhova vs Shuai Zhang (WTA 125k Angers - R1) | YES Darya Astakhova | 0.24 | 0.28 | +3.2¢ | +4.4¢ | – |
 | 11-30 06:43 | Lukas Pokorny vs Milos Karol (ATP Challenger Trnava - R1) | NO Lukas Pokorny | 0.53 | 0.61 | +6.4¢ | -0.2¢ | – |
