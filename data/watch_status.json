@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T07:34:46+00:00",
+ "updated": "2026-11-30T07:45:03+00:00",
  "markets_open": 42,
  "markets_in_play": 37,
  "stations_known": 37,
  "signals_today": 12,
  "bets_today": 0,
- "station_checks_since_start": 3312,
+ "station_checks_since_start": 3405,
  "recent_errors": [
   "2026-11-30T02:50:07+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
   "2026-11-30T05:52:42+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
@@ -18,6 +18,6 @@
  "last_research_error": null,
  "gap_tracker": true,
  "gap_mode": "live",
- "last_gap_snapshot": "2026-11-30T07:31:32+00:00",
+ "last_gap_snapshot": "2026-11-30T07:41:35+00:00",
  "last_gaps_error": null
 }
