@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5325 snapshots from 2026-11-25 16:44 to 2026-11-30 20:24 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5333 snapshots from 2026-11-25 16:44 to 2026-11-30 20:31 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-60,048 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+60,057 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-104 simulated bets so far; 104 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 82 of them and Pinnacle moved toward Kalshi's after 66. 91 have settled: 44 won, simulated profit $+146.11 on $1,907 staked.
+105 simulated bets so far; 104 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 82 of them and Pinnacle moved toward Kalshi's after 66. 91 have settled: 44 won, simulated profit $+146.11 on $1,907 staked.
 
 ## By league
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 805 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
+| All | 808 | 3.0 pts | 3.1¢ | 2.8¢ | 2.5¢ | 2.3¢ | 2.1¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -99,7 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 11-30 20:20 | Zangar Nurlanuly vs Semen Pankin (ITF Men Monastir - R1) | YES Zangar Nurlanuly | 0.17 | 0.21 | +3.3¢ | +11.0¢ | – |
+| 11-30 20:31 | Hugo Palacios Plaza vs Eudald Gonzalez (ITF Men Madrid - R1) | YES Hugo Palacios Plaza | 0.15 | 0.20 | +3.9¢ | – | – |
+| 11-30 20:20 | Zangar Nurlanuly vs Semen Pankin (ITF Men Monastir - R1) | YES Zangar Nurlanuly | 0.17 | 0.21 | +3.3¢ | +11.8¢ | – |
 | 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | +0.6¢ | – |
 | 11-30 18:23 | ZOTIX vs JUMBO (CS2 - ESEA Advanced Division Europe) | YES JUMBO TEAM | 0.43 | 0.50 | +5.3¢ | +5.0¢ | – |
 | 11-30 16:15 | CSKA Moscow vs Shanghai Dragons (Russia - Kontinental Hockey League) | YES Shanghai Dragons | 0.19 | 0.23 | +3.3¢ | +4.2¢ | won $+0.00 |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-29 18:06 | Lafayette vs Le Moyne (NCAA) | YES Lafayette | 0.65 | 0.71 | +4.2¢ | +4.9¢ | lost $-1.34 |
 | 11-29 16:35 | HC Amiens Somme vs Grenoble (France - Ligue Magnus) | YES HC Amiens Somme | 0.18 | 0.23 | +4.1¢ | +5.2¢ | lost $-0.58 |
 | 11-29 14:44 | Marseille vs Bordeaux GHC (France - Ligue Magnus) | YES Spartiates de Marseille | 0.40 | 0.45 | +3.7¢ | +2.9¢ | won $+0.00 |
-| 11-29 14:35 | Nurnberg Ice Tigers vs Lowen Frankfurt (Germany - DEL) | YES Lowen Frankfurt | 0.23 | 0.28 | +3.8¢ | +5.0¢ | won $+0.00 |
