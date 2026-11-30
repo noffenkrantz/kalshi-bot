@@ -58114,3 +58114,6 @@
 {"ts":"2026-11-30T12:11:49+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30FRIPIG-FRI","league":"WTA 125k Angers - R1","fair":0.5579,"bid":0.55,"ask":0.56,"vol24":6085}
 {"ts":"2026-11-30T12:15:52+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.486,"bid":0.47,"ask":0.48,"vol24":1760}
 {"ts":"2026-11-30T12:31:03+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","league":"ATP Challenger Bogota - Qualifiers","fair":0.839,"bid":0.9,"ask":0.91,"vol24":383}
+{"ts":"2026-11-30T12:31:17+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30GANHOL-GAN","league":"ATP Challenger Bogota - Qualifiers","fair":0.839,"bid":0.89,"ask":0.9,"vol24":383}
+{"ts":"2026-11-30T12:33:23+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30POKKAR-POK","league":"ATP Challenger Trnava - R1","fair":0.4795,"bid":0.47,"ask":0.48,"vol24":1760}
+{"ts":"2026-11-30T12:35:40+00:00","ticker":"KXFIBAGAME-26NOV301330POLDEU-POL","league":"FIBA - World Cup Europe Qualification","fair":0.3006,"bid":0.21,"ask":0.25,"vol24":286}
