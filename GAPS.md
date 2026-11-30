@@ -6,7 +6,7 @@
 
 60,437 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 93 have settled: 45 won, simulated profit $+141.63 on $1,911 staked.
+106 simulated bets so far; 106 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 84 of them and Pinnacle moved toward Kalshi's after 66. 94 have settled: 45 won, simulated profit $+141.63 on $1,911 staked.
 
 ## By league
 
@@ -111,7 +111,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 14:39 | Brazil vs Mexico (FIBA - World Cup Americas Qualification) | YES Mexico | 0.11 | 0.15 | +3.3¢ | +4.9¢ | – |
 | 11-30 14:37 | PCIFIC vs Besiktas (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.29 | 0.34 | +3.7¢ | +3.2¢ | won $+134.24 |
 | 11-30 13:42 | France vs Sweden (FIBA - World Cup Europe Qualification) | YES Sweden | 0.06 | 0.09 | +3.1¢ | +3.4¢ | – |
-| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +1.3¢ | – |
+| 11-30 13:22 | Manon Leonard vs Teodora Kostovic (WTA 125k Angers - R1) | YES Manon Leonard | 0.33 | 0.38 | +3.2¢ | +1.3¢ | lost $+0.00 |
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | – |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +3.4¢ | won $+0.00 |
 | 11-30 12:31 | Adhithya Ganesan vs Nicolas Hollender (ATP Challenger Bogota - Qualifiers) | NO Adhithya Ganesan | 0.10 | 0.16 | +5.5¢ | +5.3¢ | lost $+0.00 |
