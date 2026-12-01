@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5811 snapshots from 2026-11-25 16:44 to 2026-12-01 07:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5828 snapshots from 2026-11-25 16:44 to 2026-12-01 07:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-66,184 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+66,213 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-127 simulated bets so far; 125 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 98 of them and Pinnacle moved toward Kalshi's after 75. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+127 simulated bets so far; 126 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 99 of them and Pinnacle moved toward Kalshi's after 76. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3959 | 24% | +1.9¢ | 4% | 390 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 3961 | 24% | +1.9¢ | 4% | 391 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2082 | 0% | +0.8¢ | 1% | 2,196 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2025 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
@@ -23,7 +23,7 @@
 | England - League 1 | 1164 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Russia - Kontinental Hockey League | 985 | 1% | +0.8¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| France - Ligue Magnus | 924 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
+| France - Ligue Magnus | 942 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 771 | 0% | +0.5¢ | 0% | 5,766 | 0 | – | – |
@@ -99,11 +99,11 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | – | – |
+| 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | +5.7¢ | – |
 | 12-01 07:25 | Baotong Xu vs Gabriela Ce (ITF Women Punta Cana - R1) | YES Baotong Xu | 0.06 | 0.10 | +3.9¢ | – | – |
 | 12-01 07:12 | Agnese Gentili vs Lisa Zaar (ITF Women Selva Gardena - R1) | YES Agnese Gentili | 0.12 | 0.18 | +5.2¢ | +5.9¢ | – |
 | 12-01 07:11 | Ares Teixido Garcia vs Alba Maria Coromina Boluda (ITF Women Melilla - R1) | YES Ares Teixido Garcia | 0.30 | 0.35 | +3.1¢ | +4.6¢ | – |
-| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +4.9¢ | – |
+| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +2.2¢ | – |
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | – |
 | 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +5.0¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +4.4¢ | – |

@@ -66182,3 +66182,32 @@
 {"ts":"2026-12-01T07:45:18+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.52,"ask":0.54,"vol24":1083}
 {"ts":"2026-12-01T07:45:18+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.31,"vol24":120}
 {"ts":"2026-12-01T07:45:18+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.75,"vol24":2030}
+{"ts":"2026-12-01T07:45:35+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T07:45:35+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.19,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T07:45:35+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.74,"vol24":2030}
+{"ts":"2026-12-01T07:46:06+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.16,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T07:46:06+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.6,"ask":0.66,"vol24":962}
+{"ts":"2026-12-01T07:46:34+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6275,"bid":0.62,"ask":0.63,"vol24":455}
+{"ts":"2026-12-01T07:46:37+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6202,"bid":0.62,"ask":0.63,"vol24":455}
+{"ts":"2026-12-01T07:46:37+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.2,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T07:46:37+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.17,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T07:46:37+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6202,"bid":0.63,"ask":0.64,"vol24":455}
+{"ts":"2026-12-01T07:47:08+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T07:47:08+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.17,"ask":0.28,"vol24":0}
+{"ts":"2026-12-01T07:47:08+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6202,"bid":0.63,"ask":0.65,"vol24":455}
+{"ts":"2026-12-01T07:47:38+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.17,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T07:48:10+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T07:48:40+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T07:48:40+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.17,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T07:49:11+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T07:49:11+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.15,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T07:49:11+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.75,"vol24":2030}
+{"ts":"2026-12-01T07:49:44+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T07:50:15+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.16,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T07:50:46+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.61,"ask":0.66,"vol24":962}
+{"ts":"2026-12-01T07:51:17+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.32,"vol24":120}
+{"ts":"2026-12-01T07:51:17+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.62,"ask":0.66,"vol24":962}
+{"ts":"2026-12-01T07:51:47+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.17,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T07:52:18+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.18,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T07:52:24+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6375,"bid":0.63,"ask":0.65,"vol24":455}
+{"ts":"2026-12-01T07:52:31+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6375,"bid":0.65,"ask":0.66,"vol24":455}
