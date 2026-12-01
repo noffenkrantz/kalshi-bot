@@ -1,24 +1,26 @@
 {
- "ts": "2026-12-01T18:16:57+00:00",
+ "ts": "2026-12-01T18:27:01+00:00",
  "mode": "live",
  "running_since": "2026-11-30T02:06:17+00:00",
- "paired_games": 223,
- "paired_prices": 520,
- "polls_ok": 386417,
- "last_poll_ok": "2026-12-01T18:16:57+00:00",
- "pinnacle_changes_seen": 625862,
- "moves_logged": 285,
- "moves_waiting": 1,
+ "paired_games": 212,
+ "paired_prices": 495,
+ "polls_ok": 387886,
+ "last_poll_ok": "2026-12-01T18:27:01+00:00",
+ "pinnacle_changes_seen": 628826,
+ "moves_logged": 286,
+ "moves_waiting": 0,
  "bets_placed": 62,
- "pinnapi_requests": 387234,
- "slowed_sports": [],
+ "pinnapi_requests": 388704,
+ "slowed_sports": [
+  "soccer"
+ ],
  "kalshi_batch_reads": true,
- "last_error": "2026-12-01T18:03:56+00:00 pinnapi: GET /kit/v1/markets: ConnectionError",
+ "last_error": "2026-12-01T18:21:03+00:00 pinnapi: GET /kit/v1/markets: HTTP 503: <!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<meta name=\"robots\" content=\"noindex,n",
  "last_pairing": {
   "leagues": 434,
-  "seconds": 482
+  "seconds": 493
  },
- "pairing_now": "432 of 434 leagues",
+ "pairing_now": null,
  "settings": {
   "poll_seconds": 2,
   "kalshi_sweep_seconds": 30,
