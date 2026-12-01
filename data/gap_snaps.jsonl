@@ -61783,3 +61783,9 @@
 {"ts":"2026-12-01T00:50:58+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.26,"vol24":634}
 {"ts":"2026-12-01T00:51:29+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.27,"vol24":634}
 {"ts":"2026-12-01T00:52:01+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":634}
+{"ts":"2026-12-01T00:52:38+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.6,"ask":0.61,"vol24":569}
+{"ts":"2026-12-01T00:53:09+00:00","ticker":"KXITFWMATCH-26DEC01GANCER-CER","league":"ITF Women Selva Gardena - R1","fair":0.7022,"bid":0.69,"ask":0.7,"vol24":1201}
+{"ts":"2026-12-01T00:53:09+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.59,"ask":0.61,"vol24":569}
+{"ts":"2026-12-01T00:53:40+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.26,"ask":0.27,"vol24":634}
+{"ts":"2026-12-01T00:55:45+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.53,"vol24":909}
+{"ts":"2026-12-01T00:57:13+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7744,"bid":0.82,"ask":0.84,"vol24":205}
