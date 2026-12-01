@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5651 snapshots from 2026-11-25 16:44 to 2026-12-01 03:59 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5663 snapshots from 2026-11-25 16:44 to 2026-12-01 04:07 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-63,541 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+63,554 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-119 simulated bets so far; 119 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 93 of them and Pinnacle moved toward Kalshi's after 71. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+120 simulated bets so far; 119 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 93 of them and Pinnacle moved toward Kalshi's after 71. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -24,8 +24,8 @@
 | Russia - Kontinental Hockey League | 961 | 1% | +0.8¢ | 0% | 0 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
+| France - Ligue Magnus | 831 | 41% | +2.9¢ | 11% | 0 | 7 | +6.6¢ | $-69.08 |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| France - Ligue Magnus | 822 | 40% | +2.9¢ | 11% | 0 | 7 | +6.6¢ | $-69.08 |
 | England - Premier League | 759 | 0% | +0.5¢ | 0% | 5,710 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 847 | 3.0 pts | 3.1¢ | 2.9¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.2¢ | 21% |
+| All | 848 | 3.0 pts | 3.1¢ | 2.9¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.2¢ | 22% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -99,13 +99,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | – | – |
 | 12-01 03:49 | Numancia vs Athletic Bilbao (Spain - Copa del Rey) | NO Bilbao | 0.25 | 0.29 | +3.0¢ | +4.3¢ | – |
 | 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | +5.1¢ | – |
 | 12-01 02:10 | Angers vs HC Amiens Somme (France - Ligue Magnus) | NO Angers Ducs | 0.22 | 0.28 | +4.7¢ | +5.9¢ | – |
 | 12-01 02:09 | Rouen Dragons vs Marseille (France - Ligue Magnus) | YES Spartiates de Marseille | 0.16 | 0.25 | +8.4¢ | +9.3¢ | – |
 | 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.5¢ | – |
 | 12-01 01:45 | Philip Henning vs Petros Tsitsipas (ATP Challenger Hersonissos - R1) | YES Petros Tsitsipas | 0.05 | 0.09 | +3.3¢ | +3.7¢ | – |
-| 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +4.2¢ | – |
+| 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +3.9¢ | – |
 | 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +6.4¢ | – |
 | 12-01 00:01 | Francesca Gandolfi vs Celia Cervino Ruiz (ITF Women Selva Gardena - R1) | YES Celia Cervino Ruiz | 0.70 | 0.75 | +3.3¢ | +0.2¢ | – |
 | 11-30 23:43 | Nongshim RedForce vs Not Outdone Anywhere (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.12 | 0.17 | +4.6¢ | +5.3¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 12:45 | Benfica vs Famalicao (Portugal - U23 Championship) | YES Tie | 0.11 | 0.26 | +14.1¢ | +14.2¢ | lost $-106.22 |
 | 11-30 12:35 | Germany vs Poland (FIBA - World Cup Europe Qualification) | YES Poland | 0.25 | 0.30 | +3.8¢ | +3.4¢ | won $+0.00 |
 | 11-30 12:31 | Adhithya Ganesan vs Nicolas Hollender (ATP Challenger Bogota - Qualifiers) | NO Adhithya Ganesan | 0.10 | 0.16 | +5.5¢ | +5.3¢ | lost $+0.00 |
-| 11-30 11:09 | Trigon Titans vs Fire Flux (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Fire Flux Esports | 0.39 | 0.46 | +5.2¢ | +2.4¢ | lost $-0.82 |

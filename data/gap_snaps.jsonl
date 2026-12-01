@@ -63539,3 +63539,16 @@
 {"ts":"2026-12-01T03:58:17+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.18,"ask":0.29,"vol24":0}
 {"ts":"2026-12-01T03:58:17+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8269,"bid":0.84,"ask":0.86,"vol24":75}
 {"ts":"2026-12-01T03:59:19+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.18,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T03:59:56+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.16,"ask":0.31,"vol24":0}
+{"ts":"2026-12-01T04:00:29+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.17,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T04:01:00+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.17,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T04:01:32+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.17,"ask":0.31,"vol24":0}
+{"ts":"2026-12-01T04:02:02+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7784,"bid":0.83,"ask":0.85,"vol24":205}
+{"ts":"2026-12-01T04:02:32+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.17,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T04:03:35+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.18,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T04:03:35+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8269,"bid":0.85,"ask":0.86,"vol24":75}
+{"ts":"2026-12-01T04:04:08+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.18,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T04:05:13+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7815,"bid":0.82,"ask":0.85,"vol24":205}
+{"ts":"2026-12-01T04:05:43+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.19,"ask":0.3,"vol24":0}
+{"ts":"2026-12-01T04:06:13+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2533,"bid":0.18,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T04:07:16+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8663,"bid":0.91,"ask":0.92,"vol24":830}
