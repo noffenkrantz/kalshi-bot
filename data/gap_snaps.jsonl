@@ -65446,3 +65446,11 @@
 {"ts":"2026-12-01T06:12:20+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DENFAL-DEN","league":"WTA 125k Angers - R1","fair":0.5291,"bid":0.53,"ask":0.54,"vol24":394}
 {"ts":"2026-12-01T06:12:20+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DEHOD-HOD","league":"WTA 125k Angers - R1","fair":0.2337,"bid":0.21,"ask":0.22,"vol24":92}
 {"ts":"2026-12-01T06:12:20+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DEHOD-DE","league":"WTA 125k Angers - R1","fair":0.7663,"bid":0.78,"ask":0.79,"vol24":143}
+{"ts":"2026-12-01T06:15:07+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.5,"ask":0.52,"vol24":960}
+{"ts":"2026-12-01T06:15:44+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.73,"ask":0.75,"vol24":2144}
+{"ts":"2026-12-01T06:15:44+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.52,"vol24":960}
+{"ts":"2026-12-01T06:15:49+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.74,"ask":0.75,"vol24":2154}
+{"ts":"2026-12-01T06:16:16+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.73,"ask":0.75,"vol24":2154}
+{"ts":"2026-12-01T06:19:27+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7559,"bid":0.79,"ask":0.81,"vol24":2545}
+{"ts":"2026-12-01T06:19:57+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7559,"bid":0.8,"ask":0.81,"vol24":2545}
+{"ts":"2026-12-01T06:22:49+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.5,"ask":0.52,"vol24":46}
