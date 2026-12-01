@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5748 snapshots from 2026-11-25 16:44 to 2026-12-01 06:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5757 snapshots from 2026-11-25 16:44 to 2026-12-01 06:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-65,471 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+65,481 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-123 simulated bets so far; 122 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 95 of them and Pinnacle moved toward Kalshi's after 74. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+123 simulated bets so far; 123 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 96 of them and Pinnacle moved toward Kalshi's after 74. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3896 | 25% | +1.9¢ | 4% | 386 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 3898 | 25% | +1.9¢ | 4% | 386 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2064 | 0% | +0.8¢ | 1% | 2,210 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2017 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | – | – |
+| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +6.7¢ | – |
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.7¢ | – |
 | 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +5.0¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +4.4¢ | – |

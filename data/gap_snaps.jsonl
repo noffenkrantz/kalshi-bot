@@ -65469,3 +65469,13 @@
 {"ts":"2026-12-01T06:45:14+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6102,"bid":0.6,"ask":0.61,"vol24":586}
 {"ts":"2026-12-01T06:45:35+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.54,"ask":0.57,"vol24":214}
 {"ts":"2026-12-01T06:45:56+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6127,"bid":0.66,"ask":0.67,"vol24":425}
+{"ts":"2026-12-01T06:46:06+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6127,"bid":0.65,"ask":0.66,"vol24":425}
+{"ts":"2026-12-01T06:46:19+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6061,"bid":0.65,"ask":0.66,"vol24":425}
+{"ts":"2026-12-01T06:46:29+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.5997,"bid":0.65,"ask":0.66,"vol24":425}
+{"ts":"2026-12-01T06:46:38+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.5997,"bid":0.62,"ask":0.63,"vol24":425}
+{"ts":"2026-12-01T06:46:38+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T06:47:01+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.5931,"bid":0.62,"ask":0.63,"vol24":425}
+{"ts":"2026-12-01T06:49:47+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.74,"ask":0.75,"vol24":1786}
+{"ts":"2026-12-01T06:50:17+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.75,"ask":0.76,"vol24":1786}
+{"ts":"2026-12-01T06:53:23+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5228,"bid":0.55,"ask":0.56,"vol24":4365}
+{"ts":"2026-12-01T06:55:33+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.55,"ask":0.57,"vol24":214}
