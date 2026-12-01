@@ -75632,3 +75632,12 @@
 {"ts":"2026-12-01T21:13:12+00:00","ticker":"KXWKBLGAME-26DEC020500BNKHAN-BNK","league":"Korea - WKBL","fair":0.5921,"bid":0.08,"ask":0.81,"vol24":0}
 {"ts":"2026-12-01T21:13:22+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.25,"vol24":92}
 {"ts":"2026-12-01T21:14:56+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.23,"vol24":92}
+{"ts":"2026-12-01T21:16:01+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.22,"vol24":92}
+{"ts":"2026-12-01T21:16:32+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.24,"ask":0.26,"vol24":122}
+{"ts":"2026-12-01T21:16:32+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.21,"vol24":92}
+{"ts":"2026-12-01T21:17:14+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.24,"ask":0.25,"vol24":122}
+{"ts":"2026-12-01T21:17:14+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.23,"vol24":156}
+{"ts":"2026-12-01T21:17:35+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.24,"ask":0.26,"vol24":122}
+{"ts":"2026-12-01T21:17:35+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.21,"vol24":156}
+{"ts":"2026-12-01T21:18:37+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","league":"ITF Men Madrid - R1","fair":0.6575,"bid":0.58,"ask":0.62,"vol24":398}
+{"ts":"2026-12-01T21:19:09+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","league":"ITF Men Madrid - R1","fair":0.6575,"bid":0.6,"ask":0.62,"vol24":398}
