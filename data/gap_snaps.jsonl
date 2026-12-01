@@ -74356,3 +74356,5 @@
 {"ts":"2026-12-01T19:18:56+00:00","ticker":"KXCOPADELREYGAME-26DEC01EXTRBB-RBB","league":"Spain - Copa del Rey","fair":0.6975,"bid":0.73,"ask":0.74,"vol24":15658}
 {"ts":"2026-12-01T19:20:11+00:00","ticker":"KXITFMATCH-26DEC02BARSAH-BAR","league":"ITF Men Monastir - R1","fair":0.4288,"bid":0.35,"ask":0.38,"vol24":0}
 {"ts":"2026-12-01T19:23:24+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4687,"bid":0.38,"ask":0.42,"vol24":362}
+{"ts":"2026-12-01T19:25:12+00:00","ticker":"KXITFMATCH-26DEC02BARSAH-BAR","league":"ITF Men Monastir - R1","fair":0.3816,"bid":0.35,"ask":0.38,"vol24":0}
+{"ts":"2026-12-01T19:25:30+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO","league":"ATP Challenger Bogota - R1","fair":0.193,"bid":0.14,"ask":0.15,"vol24":752}
