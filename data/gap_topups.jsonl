@@ -28,3 +28,4 @@
 {"ts":"2026-12-01T01:37:33+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","side":"no","fair":0.2444,"n":248,"spent":49.6,"cost":52.38,"avg":0.2,"levels":[[0.2,248]]}
 {"ts":"2026-12-01T05:31:45+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","side":"yes","fair":0.7898,"n":19,"spent":14.06,"cost":14.32,"avg":0.74,"levels":[[0.74,19]]}
 {"ts":"2026-12-01T05:32:50+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","side":"yes","fair":0.7898,"n":54,"spent":38.88,"cost":39.65,"avg":0.72,"levels":[[0.72,54]]}
+{"ts":"2026-12-01T05:38:06+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","side":"yes","fair":0.7898,"n":27,"spent":19.98,"cost":20.35,"avg":0.74,"levels":[[0.74,27]]}
