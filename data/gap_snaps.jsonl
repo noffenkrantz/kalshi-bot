@@ -64806,3 +64806,24 @@
 {"ts":"2026-12-01T05:41:18+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.72,"ask":0.74,"vol24":986}
 {"ts":"2026-12-01T05:41:49+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.28,"vol24":0}
 {"ts":"2026-12-01T05:42:23+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8269,"bid":0.85,"ask":0.87,"vol24":75}
+{"ts":"2026-12-01T05:44:00+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:44:34+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.73,"ask":0.74,"vol24":1962}
+{"ts":"2026-12-01T05:44:34+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:45:04+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:45:54+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.74,"ask":0.75,"vol24":2144}
+{"ts":"2026-12-01T05:45:54+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:45:54+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.28,"vol24":0}
+{"ts":"2026-12-01T05:46:06+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.73,"ask":0.74,"vol24":2144}
+{"ts":"2026-12-01T05:46:06+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:46:06+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:46:44+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30HENTSI-TSI","league":"ATP Challenger Hersonissos - R1","fair":0.0926,"bid":0.06,"ask":0.07,"vol24":1769}
+{"ts":"2026-12-01T05:47:06+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:48:10+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T05:48:41+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.25,"vol24":0}
+{"ts":"2026-12-01T05:49:14+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:49:46+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T05:50:18+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.27,"vol24":0}
+{"ts":"2026-12-01T05:50:49+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:51:22+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T05:51:22+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:52:27+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.26,"vol24":0}
