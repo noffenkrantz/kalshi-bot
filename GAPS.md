@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5743 snapshots from 2026-11-25 16:44 to 2026-12-01 06:32 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5745 snapshots from 2026-11-25 16:44 to 2026-12-01 06:39 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-65,466 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+65,468 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
 122 simulated bets so far; 122 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 95 of them and Pinnacle moved toward Kalshi's after 74. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 3895 | 25% | +1.9¢ | 4% | 386 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 3896 | 25% | +1.9¢ | 4% | 386 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2064 | 0% | +0.8¢ | 1% | 2,210 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2017 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
@@ -109,7 +109,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.5¢ | – |
 | 12-01 01:45 | Philip Henning vs Petros Tsitsipas (ATP Challenger Hersonissos - R1) | YES Petros Tsitsipas | 0.05 | 0.09 | +3.3¢ | +4.3¢ | – |
 | 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +3.9¢ | – |
-| 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +6.4¢ | – |
+| 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +6.2¢ | – |
 | 12-01 00:01 | Francesca Gandolfi vs Celia Cervino Ruiz (ITF Women Selva Gardena - R1) | YES Celia Cervino Ruiz | 0.70 | 0.75 | +3.3¢ | +0.2¢ | – |
 | 11-30 23:43 | Nongshim RedForce vs Not Outdone Anywhere (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.12 | 0.17 | +4.6¢ | +2.9¢ | – |
 | 11-30 23:18 | Mia Chudejova vs Noa Krznaric (ITF Women Heraklion - R1) | YES Mia Chudejova | 0.58 | 0.64 | +4.1¢ | +3.4¢ | – |

@@ -65464,3 +65464,5 @@
 {"ts":"2026-12-01T06:31:00+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.53,"ask":0.58,"vol24":46}
 {"ts":"2026-12-01T06:31:34+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.53,"ask":0.57,"vol24":46}
 {"ts":"2026-12-01T06:32:38+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.74,"ask":0.76,"vol24":1236}
+{"ts":"2026-12-01T06:33:42+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL","league":"ATP Challenger Chisinau - R1","fair":0.2224,"bid":0.19,"ask":0.2,"vol24":284}
+{"ts":"2026-12-01T06:39:04+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.75,"ask":0.76,"vol24":1236}
