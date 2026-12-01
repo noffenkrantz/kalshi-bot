@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6872 snapshots from 2026-11-25 16:44 to 2026-12-01 18:27 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6886 snapshots from 2026-11-25 16:44 to 2026-12-01 18:37 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-73,821 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+73,837 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
 141 simulated bets so far; 141 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 107 of them and Pinnacle moved toward Kalshi's after 88. 115 have settled: 50 won, simulated profit $-293.95 on $2,447 staked.
 
@@ -21,14 +21,14 @@
 | NBA | 1902 | 0% | +0.8¢ | 1% | 35,212 | 8 | -0.1¢ | $+91.75 |
 | England - League 2 | 1596 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1527 | 0% | +0.6¢ | 0% | 12 | 0 | – | – |
-| France - Ligue Magnus | 1443 | 54% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1451 | 54% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1059 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - Copa del Rey | 851 | 0% | +1.7¢ | 0% | 1,014 | 3 | +8.3¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 804 | 0% | +0.5¢ | 0% | 6,252 | 0 | – | – |
-| Bolivia - Primera Division | 784 | 0% | +1.8¢ | 3% | 246 | 5 | +4.5¢ | $-171.22 |
+| Bolivia - Primera Division | 787 | 0% | +1.9¢ | 3% | 252 | 5 | +4.5¢ | $-171.22 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Spain - La Liga | 714 | 0% | +0.7¢ | 0% | 7,540 | 0 | – | – |
@@ -49,14 +49,14 @@
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
 | Norway - Eliteserien | 570 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
-| FIFA - World Cup Qualifiers Europe Women | 567 | 0% | +1.7¢ | 6% | 488 | 2 | +2.8¢ | $-0.23 |
+| FIFA - World Cup Qualifiers Europe Women | 569 | 0% | +1.7¢ | 6% | 500 | 2 | +1.2¢ | $-0.23 |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Czech Republic - Extraliga | 548 | 9% | +1.5¢ | 0% | 0 | 0 | – | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
+| Netherlands - Cup | 539 | 0% | +2.6¢ | 16% | 24 | 3 | +0.4¢ | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
-| Netherlands - Cup | 536 | 0% | +2.6¢ | 16% | 24 | 3 | +0.5¢ | – |
 | France - Ligue 1 | 528 | 0% | +0.4¢ | 0% | 431 | 0 | – | – |
 | Netherlands - Eredivisie | 516 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1020 | 3.0 pts | 3.2¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1023 | 3.0 pts | 3.2¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 75 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 59 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.1¢ | 2.1¢ | 2.0¢ | 19% |
@@ -92,8 +92,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | Israel - National League | 23 | 3.5 pts | 15.5¢ | 15.5¢ | 16.2¢ | 16.0¢ | 14.9¢ | 15.2¢ | 9% |
 | AFC - Champions League 2 | 18 | 3.5 pts | 3.2¢ | 3.3¢ | 4.8¢ | 4.9¢ | 5.1¢ | 5.0¢ | 11% |
 | Serbia - Super Liga | 17 | 3.1 pts | 2.1¢ | 2.0¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.5¢ | 24% |
+| England - League 2 | 17 | 2.4 pts | 1.8¢ | 1.4¢ | 1.1¢ | 1.0¢ | 0.9¢ | 1.0¢ | 29% |
 | FIFA - World Cup Qualifiers Europe Women | 17 | 2.9 pts | 2.3¢ | 1.6¢ | 1.4¢ | 1.4¢ | 1.5¢ | 1.6¢ | 47% |
-| Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
 
 ## Latest simulated bets
 
@@ -106,18 +106,18 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
 | 12-01 11:28 | Pohronie vs Slovan Bratislava (Slovakia - Cup) | NO Slovan Bratislava | 0.23 | 0.27 | +3.1¢ | +14.8¢ | – |
 | 12-01 11:07 | Reus Reddis vs Racing Santander (Spain - Copa del Rey) | NO Santander | 0.31 | 0.36 | +3.4¢ | +8.7¢ | – |
-| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | +2.8¢ | – |
+| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | +2.6¢ | – |
 | 12-01 10:03 | Marie Vogt vs Camila Romero (WTA 125k Quito - R1) | YES Camila Romero | 0.09 | 0.13 | +3.2¢ | +3.7¢ | – |
 | 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | +4.3¢ | lost $+0.00 |
 | 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | +3.5¢ | – |
-| 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | -4.2¢ | – |
+| 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | -4.4¢ | – |
 | 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +3.0¢ | won $+0.00 |
 | 12-01 08:10 | Beatris Spasova vs Krystyna Pochtovyk (ITF Women Heraklion - R1) | NO Beatris Spasova | 0.40 | 0.46 | +4.7¢ | +6.4¢ | won $+58.32 |
 | 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | +7.2¢ | – |
 | 12-01 07:25 | Baotong Xu vs Gabriela Ce (ITF Women Punta Cana - R1) | YES Baotong Xu | 0.06 | 0.10 | +3.9¢ | +3.2¢ | lost $-1.67 |
 | 12-01 07:12 | Agnese Gentili vs Lisa Zaar (ITF Women Selva Gardena - R1) | YES Agnese Gentili | 0.12 | 0.18 | +5.2¢ | +5.3¢ | – |
 | 12-01 07:11 | Ares Teixido Garcia vs Alba Maria Coromina Boluda (ITF Women Melilla - R1) | YES Ares Teixido Garcia | 0.30 | 0.35 | +3.1¢ | +4.6¢ | won $+0.00 |
-| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +1.7¢ | – |
+| 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | -1.4¢ | – |
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | won $+0.00 |
 | 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +5.0¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +3.8¢ | – |

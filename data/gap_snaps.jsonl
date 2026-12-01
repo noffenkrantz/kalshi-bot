@@ -73819,3 +73819,19 @@
 {"ts":"2026-12-01T18:25:54+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.21,"ask":0.3,"vol24":120}
 {"ts":"2026-12-01T18:26:57+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6425,"bid":0.66,"ask":0.68,"vol24":846}
 {"ts":"2026-12-01T18:27:58+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.22,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T18:28:42+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.23,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T18:30:16+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.82,"vol24":8}
+{"ts":"2026-12-01T18:30:49+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6425,"bid":0.67,"ask":0.68,"vol24":846}
+{"ts":"2026-12-01T18:31:21+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.81,"vol24":8}
+{"ts":"2026-12-01T18:31:54+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.79,"vol24":8}
+{"ts":"2026-12-01T18:32:26+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.7,"ask":0.78,"vol24":8}
+{"ts":"2026-12-01T18:32:26+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.21,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T18:32:58+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.21,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T18:33:29+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7242,"bid":0.73,"ask":0.75,"vol24":14}
+{"ts":"2026-12-01T18:34:01+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8723,"bid":0.89,"ask":0.91,"vol24":565}
+{"ts":"2026-12-01T18:35:09+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2771,"bid":0.21,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T18:35:40+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8724,"bid":0.9,"ask":0.91,"vol24":565}
+{"ts":"2026-12-01T18:36:26+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6735,"bid":0.66,"ask":0.67,"vol24":5803}
+{"ts":"2026-12-01T18:37:14+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6425,"bid":0.66,"ask":0.68,"vol24":846}
+{"ts":"2026-12-01T18:37:14+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6735,"bid":0.67,"ask":0.68,"vol24":5803}
+{"ts":"2026-12-01T18:37:46+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6443,"bid":0.67,"ask":0.68,"vol24":846}
