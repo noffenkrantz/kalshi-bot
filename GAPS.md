@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6399 snapshots from 2026-11-25 16:44 to 2026-12-01 14:25 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6416 snapshots from 2026-11-25 16:44 to 2026-12-01 14:34 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-71,148 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.8% could be bought at a 3¢+ edge after fees.
+71,171 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.8% could be bought at a 3¢+ edge after fees.
 
-137 simulated bets so far; 137 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 86. 108 have settled: 49 won, simulated profit $-270.86 on $2,424 staked.
+137 simulated bets so far; 137 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 111 of them and Pinnacle moved toward Kalshi's after 86. 108 have settled: 49 won, simulated profit $-270.86 on $2,424 staked.
 
 ## By league
 
@@ -14,21 +14,21 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4394 | 22% | +2.1¢ | 5% | 481 | 4 | +6.9¢ | $-2.79 |
+| NCAA | 4409 | 22% | +2.2¢ | 6% | 487 | 4 | +6.9¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2208 | 0% | +0.8¢ | 1% | 2,118 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2081 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1825 | 0% | +0.7¢ | 1% | 34,571 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1464 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1395 | 0% | +0.5¢ | 0% | 6 | 0 | – | – |
-| France - Ligue Magnus | 1260 | 51% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1261 | 51% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1027 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 792 | 0% | +0.5¢ | 0% | 6,104 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Bolivia - Primera Division | 742 | 0% | +1.8¢ | 3% | 212 | 5 | +4.7¢ | $-171.22 |
+| Bolivia - Primera Division | 744 | 0% | +1.8¢ | 3% | 217 | 5 | +4.7¢ | $-171.22 |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Spain - La Liga | 714 | 0% | +0.7¢ | 0% | 7,540 | 0 | – | – |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
@@ -46,7 +46,7 @@
 | Korea Republic - K League 2 | 618 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 612 | 1% | +1.9¢ | 3% | 1,082 | 2 | +3.2¢ | $+24.16 |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
-| ITF Women Heraklion - R1 | 592 | 0% | +3.7¢ | 10% | 533 | 4 | +4.5¢ | $+73.08 |
+| ITF Women Heraklion - R1 | 595 | 0% | +3.7¢ | 10% | 533 | 4 | +4.5¢ | $+73.08 |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
 | Norway - Eliteserien | 570 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
@@ -65,14 +65,14 @@
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
-| FIFA - World Cup Qualifiers Europe Women | 470 | 0% | +1.5¢ | 4% | 393 | 2 | +4.2¢ | – |
+| FIFA - World Cup Qualifiers Europe Women | 471 | 0% | +1.5¢ | 5% | 393 | 2 | +4.2¢ | – |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
 | Korea Republic - K League 1 | 441 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Netherlands - Cup | 432 | 0% | +2.8¢ | 18% | 28 | 3 | +3.4¢ | – |
 | AFC - Champions League Elite | 432 | 0% | +1.0¢ | 0% | 658 | 0 | – | – |
-| Netherlands - Cup | 431 | 0% | +2.8¢ | 18% | 28 | 3 | +3.4¢ | – |
 | ATP Challenger Hersonissos - R1 | 422 | 0% | +1.2¢ | 0% | 1,376 | 1 | +4.1¢ | – |
 
 ## How fast Kalshi follows Pinnacle (live mode)
@@ -81,8 +81,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 958 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
-| NCAA | 72 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 14% |
+| All | 960 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| NCAA | 74 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 14% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 58 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.2¢ | 2.1¢ | 2.0¢ | 19% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
