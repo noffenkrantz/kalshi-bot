@@ -64783,3 +64783,10 @@
 {"ts":"2026-12-01T05:16:03+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.74,"ask":0.76,"vol24":986}
 {"ts":"2026-12-01T05:16:35+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.74,"ask":0.77,"vol24":986}
 {"ts":"2026-12-01T05:21:48+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.74,"ask":0.76,"vol24":986}
+{"ts":"2026-12-01T05:30:40+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7211,"bid":0.66,"ask":0.76,"vol24":3}
+{"ts":"2026-12-01T05:31:45+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7211,"bid":0.66,"ask":0.75,"vol24":3}
+{"ts":"2026-12-01T05:31:45+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.68,"ask":0.74,"vol24":986}
+{"ts":"2026-12-01T05:31:45+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:32:18+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.67,"ask":0.72,"vol24":986}
+{"ts":"2026-12-01T05:33:22+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T05:33:27+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5228,"bid":0.56,"ask":0.57,"vol24":2703}
