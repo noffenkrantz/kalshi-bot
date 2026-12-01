@@ -61752,3 +61752,13 @@
 {"ts":"2026-12-01T00:12:13+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DENFAL-DEN","league":"WTA 125k Angers - R1","fair":0.5383,"bid":0.54,"ask":0.55,"vol24":13}
 {"ts":"2026-12-01T00:12:13+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DEHOD-HOD","league":"WTA 125k Angers - R1","fair":0.2098,"bid":0.17,"ask":0.18,"vol24":0}
 {"ts":"2026-12-01T00:12:13+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DEHOD-DE","league":"WTA 125k Angers - R1","fair":0.7902,"bid":0.8,"ask":0.82,"vol24":17}
+{"ts":"2026-12-01T00:12:32+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.57,"ask":0.61,"vol24":533}
+{"ts":"2026-12-01T00:13:03+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.58,"ask":0.61,"vol24":533}
+{"ts":"2026-12-01T00:13:36+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.59,"ask":0.61,"vol24":533}
+{"ts":"2026-12-01T00:15:22+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.58,"ask":0.61,"vol24":553}
+{"ts":"2026-12-01T00:15:22+00:00","ticker":"KXNBAGAME-26NOV30SASMIL-SAS","league":"NBA","fair":0.7505,"bid":0.75,"ask":0.76,"vol24":466729}
+{"ts":"2026-12-01T00:15:44+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.27,"vol24":634}
+{"ts":"2026-12-01T00:15:44+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6448,"bid":0.59,"ask":0.61,"vol24":553}
+{"ts":"2026-12-01T00:16:49+00:00","ticker":"KXITFWMATCH-26DEC01GANCER-CER","league":"ITF Women Selva Gardena - R1","fair":0.7249,"bid":0.69,"ask":0.71,"vol24":1139}
+{"ts":"2026-12-01T00:21:02+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.53,"vol24":891}
+{"ts":"2026-12-01T00:21:33+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.24,"ask":0.26,"vol24":634}
