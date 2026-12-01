@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5962 snapshots from 2026-11-25 16:44 to 2026-12-01 09:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5969 snapshots from 2026-11-25 16:44 to 2026-12-01 09:20 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-67,624 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.6% could be bought at a 3¢+ edge after fees.
+67,638 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.6% could be bought at a 3¢+ edge after fees.
 
-131 simulated bets so far; 130 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 100 of them and Pinnacle moved toward Kalshi's after 82. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+132 simulated bets so far; 130 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 101 of them and Pinnacle moved toward Kalshi's after 82. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -21,7 +21,7 @@
 | NBA | 1749 | 0% | +0.8¢ | 1% | 35,594 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1299 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1230 | 0% | +0.5¢ | 0% | 3 | 0 | – | – |
-| France - Ligue Magnus | 1010 | 43% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
+| France - Ligue Magnus | 1015 | 44% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 997 | 1% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -58,8 +58,8 @@
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Serbia - Super Liga | 511 | 0% | +1.6¢ | 1% | 3 | 2 | +4.6¢ | $-93.23 |
 | USA - Major League Soccer | 510 | 0% | +0.6¢ | 0% | 1,336 | 0 | – | – |
+| ITF Women Heraklion - R1 | 510 | 0% | +3.9¢ | 12% | 453 | 4 | +4.1¢ | $+14.76 |
 | Czech Republic - First Liga | 510 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| ITF Women Heraklion - R1 | 509 | 0% | +3.9¢ | 12% | 453 | 4 | +4.1¢ | $+14.76 |
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 896 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 897 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
 | NCAA | 68 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 56 | 3.7 pts | 3.4¢ | 2.7¢ | 2.2¢ | 2.1¢ | 2.1¢ | 1.9¢ | 20% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | – | – |
 | 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | – | – |
 | 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | +2.0¢ | – |
 | 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +1.4¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 20:31 | Hugo Palacios Plaza vs Eudald Gonzalez (ITF Men Madrid - R1) | YES Hugo Palacios Plaza | 0.15 | 0.20 | +3.9¢ | +2.5¢ | – |
 | 11-30 20:20 | Zangar Nurlanuly vs Semen Pankin (ITF Men Monastir - R1) | YES Zangar Nurlanuly | 0.17 | 0.21 | +3.3¢ | +11.3¢ | – |
 | 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | -1.2¢ | lost $-101.24 |
-| 11-30 18:23 | ZOTIX vs JUMBO (CS2 - ESEA Advanced Division Europe) | YES JUMBO TEAM | 0.43 | 0.50 | +5.3¢ | +5.0¢ | lost $-4.48 |
