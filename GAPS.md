@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5626 snapshots from 2026-11-25 16:44 to 2026-12-01 03:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5627 snapshots from 2026-11-25 16:44 to 2026-12-01 03:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-63,505 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+63,507 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-118 simulated bets so far; 117 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 91 of them and Pinnacle moved toward Kalshi's after 71. 99 have settled: 45 won, simulated profit $-119.82 on $2,173 staked.
+118 simulated bets so far; 118 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 92 of them and Pinnacle moved toward Kalshi's after 71. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -18,7 +18,7 @@
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2010 | 0% | +0.8¢ | 1% | 2,275 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 1993 | 2% | +0.8¢ | 0% | 1 | 3 | +5.0¢ | $+2.48 |
-| NBA | 1677 | 0% | +0.8¢ | 1% | 38,273 | 7 | +0.2¢ | $+192.99 |
+| NBA | 1677 | 0% | +0.8¢ | 1% | 38,273 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1101 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1032 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Russia - Kontinental Hockey League | 961 | 1% | +0.8¢ | 0% | 0 | 1 | +4.2¢ | $+0.00 |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | – | – |
+| 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | +4.8¢ | – |
 | 12-01 02:10 | Angers vs HC Amiens Somme (France - Ligue Magnus) | NO Angers Ducs | 0.22 | 0.28 | +4.7¢ | +5.9¢ | – |
 | 12-01 02:09 | Rouen Dragons vs Marseille (France - Ligue Magnus) | YES Spartiates de Marseille | 0.16 | 0.25 | +8.4¢ | +9.3¢ | – |
 | 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.5¢ | – |
@@ -114,7 +114,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 20:36 | Antequera vs Levante (Spain - Copa del Rey) | NO Levante | 0.41 | 0.46 | +3.1¢ | +5.6¢ | – |
 | 11-30 20:31 | Hugo Palacios Plaza vs Eudald Gonzalez (ITF Men Madrid - R1) | YES Hugo Palacios Plaza | 0.15 | 0.20 | +3.9¢ | +4.8¢ | – |
 | 11-30 20:20 | Zangar Nurlanuly vs Semen Pankin (ITF Men Monastir - R1) | YES Zangar Nurlanuly | 0.17 | 0.21 | +3.3¢ | +11.8¢ | – |
-| 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | -1.2¢ | – |
+| 11-30 19:12 | Milwaukee Bucks vs San Antonio Spurs (NBA) | YES San Antonio | 0.76 | 0.82 | +4.3¢ | -1.2¢ | lost $-101.24 |
 | 11-30 18:23 | ZOTIX vs JUMBO (CS2 - ESEA Advanced Division Europe) | YES JUMBO TEAM | 0.43 | 0.50 | +5.3¢ | +5.0¢ | lost $-4.48 |
 | 11-30 16:15 | CSKA Moscow vs Shanghai Dragons (Russia - Kontinental Hockey League) | YES Shanghai Dragons | 0.19 | 0.23 | +3.3¢ | +4.2¢ | won $+0.00 |
 | 11-30 16:15 | Slovenia vs Netherlands (FIFA - World Cup Qualifiers Europe Women) | NO Netherlands | 0.21 | 0.26 | +3.5¢ | +3.4¢ | – |
