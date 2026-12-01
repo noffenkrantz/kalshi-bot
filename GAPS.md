@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6633 snapshots from 2026-11-25 16:44 to 2026-12-01 16:26 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6649 snapshots from 2026-11-25 16:44 to 2026-12-01 16:36 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-72,500 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.9% could be bought at a 3¢+ edge after fees.
+72,524 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.9% could be bought at a 3¢+ edge after fees.
 
 138 simulated bets so far; 138 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 84. 111 have settled: 50 won, simulated profit $-272.92 on $2,426 staked.
 
@@ -14,14 +14,14 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4612 | 21% | +2.3¢ | 7% | 558 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 4627 | 21% | +2.3¢ | 7% | 565 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2244 | 0% | +0.8¢ | 1% | 2,162 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2097 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1857 | 0% | +0.7¢ | 1% | 34,375 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1530 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1461 | 0% | +0.5¢ | 0% | 10 | 0 | – | – |
-| France - Ligue Magnus | 1347 | 53% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1353 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1035 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -65,7 +65,7 @@
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
-| Netherlands - Cup | 471 | 0% | +2.7¢ | 16% | 27 | 3 | +3.4¢ | – |
+| Netherlands - Cup | 473 | 0% | +2.7¢ | 16% | 26 | 3 | +3.4¢ | – |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
@@ -122,7 +122,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | -0.9¢ | – |
 | 12-01 02:10 | Angers vs HC Amiens Somme (France - Ligue Magnus) | NO Angers Ducs | 0.22 | 0.28 | +4.7¢ | +5.9¢ | – |
 | 12-01 02:09 | Rouen Dragons vs Marseille (France - Ligue Magnus) | YES Spartiates de Marseille | 0.16 | 0.25 | +8.4¢ | +9.4¢ | – |
-| 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.3¢ | – |
+| 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.1¢ | – |
 | 12-01 01:45 | Philip Henning vs Petros Tsitsipas (ATP Challenger Hersonissos - R1) | YES Petros Tsitsipas | 0.05 | 0.09 | +3.3¢ | +4.1¢ | – |
 | 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +3.6¢ | – |
 | 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +5.5¢ | won $+0.00 |
