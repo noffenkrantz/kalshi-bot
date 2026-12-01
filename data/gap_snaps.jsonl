@@ -67716,3 +67716,9 @@
 {"ts":"2026-12-01T09:59:19+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6574,"bid":0.62,"ask":0.63,"vol24":2649}
 {"ts":"2026-12-01T10:00:22+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6355,"bid":0.6,"ask":0.62,"vol24":668}
 {"ts":"2026-12-01T10:00:22+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8458,"bid":0.87,"ask":0.88,"vol24":1856}
+{"ts":"2026-12-01T10:02:02+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0958,"bid":0.06,"ask":0.07,"vol24":409}
+{"ts":"2026-12-01T10:02:02+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T10:02:35+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:02:35+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6355,"bid":0.59,"ask":0.62,"vol24":668}
+{"ts":"2026-12-01T10:03:40+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T10:03:40+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30VOGROM-ROM","league":"WTA 125k Quito - R1","fair":0.1279,"bid":0.08,"ask":0.09,"vol24":16}
