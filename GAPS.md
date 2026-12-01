@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7221 snapshots from 2026-11-25 16:44 to 2026-12-01 22:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7236 snapshots from 2026-11-25 16:44 to 2026-12-01 23:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-76,396 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+76,419 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-156 simulated bets so far; 154 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 115 of them and Pinnacle moved toward Kalshi's after 94. 131 have settled: 53 won, simulated profit $-491.69 on $2,867 staked.
+156 simulated bets so far; 155 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 116 of them and Pinnacle moved toward Kalshi's after 94. 132 have settled: 53 won, simulated profit $-494.42 on $2,869 staked.
 
 ## By league
 
@@ -18,14 +18,14 @@
 | NHL | 2352 | 0% | +0.8¢ | 1% | 2,314 | 1 | +4.1¢ | $+60.85 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 2145 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
-| NBA | 1995 | 0% | +0.7¢ | 1% | 37,820 | 8 | +0.4¢ | $+91.75 |
+| NBA | 2002 | 0% | +0.7¢ | 1% | 37,990 | 8 | +0.3¢ | $+91.75 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-70.23 |
 | Russia - Kontinental Hockey League | 1107 | 0% | +0.8¢ | 0% | 0 | 1 | +4.2¢ | $+0.00 |
 | Spain - Copa del Rey | 995 | 0% | +1.6¢ | 1% | 723 | 4 | +6.6¢ | $+6.87 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| Bolivia - Primera Division | 873 | 0% | +1.9¢ | 2% | 339 | 5 | +3.9¢ | $-171.22 |
+| Bolivia - Primera Division | 876 | 0% | +1.9¢ | 2% | 339 | 5 | +3.8¢ | $-171.22 |
 | England - Premier League | 867 | 0% | +0.5¢ | 0% | 5,776 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | – | – |
+| 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +5.1¢ | – |
 | 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +3.5¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | – | – |
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.6¢ | – |
@@ -114,17 +114,17 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 19:20 | Bozo Barun vs Toufik Sahtali (ITF Men Monastir - R1) | YES Bozo Barun | 0.38 | 0.43 | +3.2¢ | +3.4¢ | – |
 | 12-01 18:49 | Extremadura vs Real Betis (Spain - Copa del Rey) | NO Real Betis | 0.24 | 0.29 | +3.3¢ | +4.8¢ | lost $+0.00 |
 | 12-01 18:49 | Claudia Ferrer Perez vs Nicole Gadient (ITF Women Lousada - R1) | YES Nicole Gadient | 0.28 | 0.36 | +6.1¢ | -1.4¢ | – |
-| 12-01 18:01 | Miami Heat vs Atlanta Hawks (NBA) | NO Miami | 0.42 | 0.47 | +3.0¢ | +1.5¢ | – |
+| 12-01 18:01 | Miami Heat vs Atlanta Hawks (NBA) | NO Miami | 0.42 | 0.47 | +3.0¢ | +0.6¢ | – |
 | 12-01 17:13 | Yandex vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.06 | 0.10 | +3.5¢ | +4.2¢ | – |
 | 12-01 17:01 | BAKS vs Spectre (CS2 - CCT European Series 15) | NO Spectre Esports | 0.73 | 0.77 | +3.0¢ | +2.4¢ | lost $-98.19 |
 | 12-01 15:08 | Julia Riera vs Justina Gonzalez Daniele (WTA 125k Quito - R1) | YES Justina Maria Gonzalez Daniele | 0.05 | 0.09 | +3.2¢ | +3.5¢ | lost $-20.80 |
 | 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
 | 12-01 11:28 | Pohronie vs Slovan Bratislava (Slovakia - Cup) | NO Slovan Bratislava | 0.23 | 0.27 | +3.1¢ | +14.8¢ | – |
 | 12-01 11:07 | Reus Reddis vs Racing Santander (Spain - Copa del Rey) | NO Santander | 0.31 | 0.36 | +3.4¢ | +8.7¢ | won $+0.00 |
-| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | -0.4¢ | – |
+| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | -0.7¢ | – |
 | 12-01 10:03 | Marie Vogt vs Camila Romero (WTA 125k Quito - R1) | YES Camila Romero | 0.09 | 0.13 | +3.2¢ | +3.7¢ | lost $-2.59 |
 | 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | +4.3¢ | lost $+0.00 |
-| 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | +3.2¢ | – |
+| 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | +3.2¢ | lost $-2.73 |
 | 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | -1.4¢ | won $+139.60 |
 | 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +3.0¢ | won $+0.00 |
 | 12-01 08:10 | Beatris Spasova vs Krystyna Pochtovyk (ITF Women Heraklion - R1) | NO Beatris Spasova | 0.40 | 0.46 | +4.7¢ | +6.4¢ | won $+58.32 |
