@@ -71822,3 +71822,44 @@
 {"ts":"2026-12-01T15:26:18+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.76,"ask":0.77,"vol24":11604}
 {"ts":"2026-12-01T15:27:52+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7421,"bid":0.78,"ask":0.8,"vol24":14320}
 {"ts":"2026-12-01T15:27:52+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.73,"ask":0.76,"vol24":11604}
+{"ts":"2026-12-01T15:28:29+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7421,"bid":0.78,"ask":0.79,"vol24":14320}
+{"ts":"2026-12-01T15:28:29+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.73,"ask":0.75,"vol24":11604}
+{"ts":"2026-12-01T15:29:00+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.1728,"bid":0.15,"ask":0.16,"vol24":336}
+{"ts":"2026-12-01T15:29:33+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7421,"bid":0.79,"ask":0.8,"vol24":14320}
+{"ts":"2026-12-01T15:29:52+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6168,"bid":0.71,"ask":0.72,"vol24":788}
+{"ts":"2026-12-01T15:29:55+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.628,"bid":0.68,"ask":0.69,"vol24":788}
+{"ts":"2026-12-01T15:30:07+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.628,"bid":0.67,"ask":0.68,"vol24":788}
+{"ts":"2026-12-01T15:30:38+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.72,"ask":0.74,"vol24":11604}
+{"ts":"2026-12-01T15:31:09+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.71,"ask":0.74,"vol24":11604}
+{"ts":"2026-12-01T15:31:40+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.71,"ask":0.73,"vol24":11604}
+{"ts":"2026-12-01T15:31:44+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6034,"bid":0.67,"ask":0.68,"vol24":788}
+{"ts":"2026-12-01T15:31:50+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6034,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:32:09+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5898,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:32:42+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.69,"ask":0.73,"vol24":11604}
+{"ts":"2026-12-01T15:32:42+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5931,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:33:13+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.7,"ask":0.72,"vol24":11604}
+{"ts":"2026-12-01T15:33:13+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6591,"bid":0.62,"ask":0.63,"vol24":3010}
+{"ts":"2026-12-01T15:33:36+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6226,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:33:36+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7604,"bid":0.79,"ask":0.8,"vol24":14320}
+{"ts":"2026-12-01T15:33:43+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6226,"bid":0.65,"ask":0.67,"vol24":788}
+{"ts":"2026-12-01T15:33:46+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6226,"bid":0.65,"ask":0.66,"vol24":788}
+{"ts":"2026-12-01T15:33:54+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6226,"bid":0.65,"ask":0.67,"vol24":788}
+{"ts":"2026-12-01T15:34:19+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.788,"bid":0.7,"ask":0.71,"vol24":11604}
+{"ts":"2026-12-01T15:34:50+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.254,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T15:34:50+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7604,"bid":0.8,"ask":0.81,"vol24":14320}
+{"ts":"2026-12-01T15:34:50+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.788,"bid":0.7,"ask":0.73,"vol24":11604}
+{"ts":"2026-12-01T15:35:23+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.254,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T15:35:23+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.788,"bid":0.69,"ask":0.71,"vol24":11604}
+{"ts":"2026-12-01T15:35:26+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5921,"bid":0.65,"ask":0.67,"vol24":788}
+{"ts":"2026-12-01T15:35:33+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5921,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:36:21+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6083,"bid":0.63,"ask":0.64,"vol24":788}
+{"ts":"2026-12-01T15:36:28+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6083,"bid":0.63,"ask":0.65,"vol24":788}
+{"ts":"2026-12-01T15:36:28+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6591,"bid":0.61,"ask":0.62,"vol24":3010}
+{"ts":"2026-12-01T15:36:58+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.254,"bid":0.16,"ask":0.27,"vol24":120}
+{"ts":"2026-12-01T15:36:58+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.788,"bid":0.69,"ask":0.72,"vol24":11604}
+{"ts":"2026-12-01T15:36:58+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6083,"bid":0.64,"ask":0.65,"vol24":788}
+{"ts":"2026-12-01T15:37:13+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5803,"bid":0.64,"ask":0.65,"vol24":788}
+{"ts":"2026-12-01T15:37:20+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.5803,"bid":0.61,"ask":0.62,"vol24":788}
+{"ts":"2026-12-01T15:37:29+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.254,"bid":0.17,"ask":0.32,"vol24":120}
+{"ts":"2026-12-01T15:37:29+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.788,"bid":0.69,"ask":0.71,"vol24":11604}
+{"ts":"2026-12-01T15:38:00+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.69,"vol24":0}
