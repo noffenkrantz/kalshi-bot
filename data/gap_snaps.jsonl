@@ -64155,3 +64155,6 @@
 {"ts":"2026-12-01T04:12:19+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC01DEHOD-DE","league":"WTA 125k Angers - R1","fair":0.7651,"bid":0.78,"ask":0.79,"vol24":18}
 {"ts":"2026-12-01T04:23:18+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
 {"ts":"2026-12-01T04:30:38+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T04:44:02+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.5,"ask":0.52,"vol24":914}
+{"ts":"2026-12-01T04:44:33+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.52,"vol24":914}
+{"ts":"2026-12-01T04:45:18+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":0}
