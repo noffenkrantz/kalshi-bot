@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6625 snapshots from 2026-11-25 16:44 to 2026-12-01 16:21 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6633 snapshots from 2026-11-25 16:44 to 2026-12-01 16:26 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-72,481 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.9% could be bought at a 3¢+ edge after fees.
+72,500 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.9% could be bought at a 3¢+ edge after fees.
 
-138 simulated bets so far; 138 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 85. 110 have settled: 49 won, simulated profit $-272.92 on $2,426 staked.
+138 simulated bets so far; 138 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 84. 111 have settled: 50 won, simulated profit $-272.92 on $2,426 staked.
 
 ## By league
 
@@ -14,14 +14,14 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4610 | 21% | +2.3¢ | 7% | 556 | 4 | +6.9¢ | $-2.79 |
+| NCAA | 4612 | 21% | +2.3¢ | 7% | 558 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2244 | 0% | +0.8¢ | 1% | 2,162 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2097 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1857 | 0% | +0.7¢ | 1% | 34,375 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1530 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1461 | 0% | +0.5¢ | 0% | 10 | 0 | – | – |
-| France - Ligue Magnus | 1335 | 53% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1347 | 53% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1035 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -29,8 +29,8 @@
 | England - Premier League | 798 | 0% | +0.5¢ | 0% | 6,197 | 0 | – | – |
 | Bolivia - Primera Division | 766 | 0% | +1.8¢ | 3% | 232 | 5 | +4.7¢ | $-171.22 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
+| Spain - Copa del Rey | 738 | 0% | +1.6¢ | 0% | 692 | 3 | +5.1¢ | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Spain - Copa del Rey | 734 | 0% | +1.6¢ | 0% | 686 | 3 | +5.1¢ | – |
 | Spain - La Liga | 714 | 0% | +0.7¢ | 0% | 7,540 | 0 | – | – |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
@@ -108,7 +108,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | +4.3¢ | – |
 | 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | +4.2¢ | – |
 | 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | +2.0¢ | – |
-| 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +3.0¢ | – |
+| 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +3.0¢ | won $+0.00 |
 | 12-01 08:10 | Beatris Spasova vs Krystyna Pochtovyk (ITF Women Heraklion - R1) | NO Beatris Spasova | 0.40 | 0.46 | +4.7¢ | +6.4¢ | won $+58.32 |
 | 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | +7.2¢ | – |
 | 12-01 07:25 | Baotong Xu vs Gabriela Ce (ITF Women Punta Cana - R1) | YES Baotong Xu | 0.06 | 0.10 | +3.9¢ | +3.2¢ | lost $-1.67 |
@@ -116,7 +116,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 07:11 | Ares Teixido Garcia vs Alba Maria Coromina Boluda (ITF Women Melilla - R1) | YES Ares Teixido Garcia | 0.30 | 0.35 | +3.1¢ | +4.6¢ | won $+0.00 |
 | 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +1.7¢ | – |
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | won $+0.00 |
-| 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +4.8¢ | – |
+| 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +5.0¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +4.6¢ | – |
 | 12-01 03:49 | Numancia vs Athletic Bilbao (Spain - Copa del Rey) | NO Bilbao | 0.25 | 0.29 | +3.0¢ | +4.8¢ | – |
 | 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | -0.9¢ | – |
