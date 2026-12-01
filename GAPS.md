@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7254 snapshots from 2026-11-25 16:44 to 2026-12-01 23:24 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7260 snapshots from 2026-11-25 16:44 to 2026-12-01 23:36 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-77,040 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+77,046 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-156 simulated bets so far; 156 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 116 of them and Pinnacle moved toward Kalshi's after 94. 132 have settled: 53 won, simulated profit $-494.42 on $2,869 staked.
+156 simulated bets so far; 156 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 115 of them and Pinnacle moved toward Kalshi's after 94. 132 have settled: 53 won, simulated profit $-494.42 on $2,869 staked.
 
 ## By league
 
@@ -81,8 +81,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1076 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
-| NCAA | 75 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
+| All | 1081 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| NCAA | 76 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Spain - Copa del Rey | 34 | 2.8 pts | 2.3¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.5¢ | 1.4¢ | 35% |
