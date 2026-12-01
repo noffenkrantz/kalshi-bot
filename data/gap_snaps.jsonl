@@ -70491,3 +70491,32 @@
 {"ts":"2026-12-01T13:12:36+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30VOGROM-VOG","league":"WTA 125k Quito - R1","fair":0.8763,"bid":0.9,"ask":0.91,"vol24":775}
 {"ts":"2026-12-01T13:12:36+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30VOGROM-ROM","league":"WTA 125k Quito - R1","fair":0.1237,"bid":0.09,"ask":0.1,"vol24":356}
 {"ts":"2026-12-01T13:14:01+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.43,"ask":0.44,"vol24":931}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6818,"bid":0.67,"ask":0.68,"vol24":2868}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0924,"bid":0.07,"ask":0.08,"vol24":961}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.44,"ask":0.45,"vol24":931}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8641,"bid":0.9,"ask":0.91,"vol24":586}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6956,"bid":0.74,"ask":0.75,"vol24":256}
+{"ts":"2026-12-01T13:16:10+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30REAOSB-OSB","league":"WTA 125k Quito - R1","fair":0.1216,"bid":0.09,"ask":0.1,"vol24":112}
+{"ts":"2026-12-01T13:16:17+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T13:16:17+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.43,"ask":0.44,"vol24":931}
+{"ts":"2026-12-01T13:16:17+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0924,"bid":0.06,"ask":0.08,"vol24":961}
+{"ts":"2026-12-01T13:16:48+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0924,"bid":0.06,"ask":0.07,"vol24":961}
+{"ts":"2026-12-01T13:16:48+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T13:17:19+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7889,"bid":0.73,"ask":0.75,"vol24":2399}
+{"ts":"2026-12-01T13:17:51+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T13:18:22+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:18:53+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T13:19:25+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:19:52+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7618,"bid":0.82,"ask":0.83,"vol24":205}
+{"ts":"2026-12-01T13:20:28+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T13:20:28+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7642,"bid":0.82,"ask":0.83,"vol24":205}
+{"ts":"2026-12-01T13:20:59+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:21:31+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T13:22:02+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0924,"bid":0.07,"ask":0.08,"vol24":961}
+{"ts":"2026-12-01T13:22:02+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:22:30+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.6781,"bid":0.72,"ask":0.73,"vol24":1889}
+{"ts":"2026-12-01T13:22:33+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:22:33+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7889,"bid":0.72,"ask":0.74,"vol24":2399}
+{"ts":"2026-12-01T13:23:04+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T13:23:37+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T13:24:39+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
