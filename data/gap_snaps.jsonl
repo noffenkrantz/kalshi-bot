@@ -74385,3 +74385,10 @@
 {"ts":"2026-12-01T19:32:19+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5988,"bid":0.6,"ask":0.61,"vol24":208682}
 {"ts":"2026-12-01T19:33:38+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO","league":"ATP Challenger Bogota - R1","fair":0.193,"bid":0.12,"ask":0.13,"vol24":752}
 {"ts":"2026-12-01T19:34:11+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO","league":"ATP Challenger Bogota - R1","fair":0.193,"bid":0.11,"ask":0.12,"vol24":752}
+{"ts":"2026-12-01T19:34:41+00:00","ticker":"KXITFMATCH-26DEC02BARSAH-BAR","league":"ITF Men Monastir - R1","fair":0.4138,"bid":0.35,"ask":0.4,"vol24":0}
+{"ts":"2026-12-01T19:34:41+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO","league":"ATP Challenger Bogota - R1","fair":0.193,"bid":0.1,"ask":0.11,"vol24":752}
+{"ts":"2026-12-01T19:34:49+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.75,"bid":0.74,"ask":0.75,"vol24":10912}
+{"ts":"2026-12-01T19:35:04+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7494,"bid":0.75,"ask":0.76,"vol24":10912}
+{"ts":"2026-12-01T19:35:11+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7494,"bid":0.76,"ask":0.77,"vol24":10912}
+{"ts":"2026-12-01T19:36:22+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO","league":"ATP Challenger Bogota - R1","fair":0.193,"bid":0.11,"ask":0.12,"vol24":752}
+{"ts":"2026-12-01T19:36:39+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.4,"ask":0.41,"vol24":870}
