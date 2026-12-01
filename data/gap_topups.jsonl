@@ -46,3 +46,5 @@
 {"ts":"2026-12-01T18:17:01+00:00","ticker":"KXDOTA2GAME-26DEC020600HULTY-HUL","side":"yes","fair":0.1015,"n":124,"spent":7.44,"cost":7.93,"avg":0.06,"levels":[[0.06,124]]}
 {"ts":"2026-12-01T18:51:54+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","side":"yes","fair":0.3551,"n":111,"spent":32.56,"cost":34.18,"avg":0.2933,"levels":[[0.29,74],[0.3,37]]}
 {"ts":"2026-12-01T19:13:29+00:00","ticker":"KXCOPADELREYGAME-26DEC01EXTRBB-RBB","side":"no","fair":0.3145,"n":370,"spent":99.9,"cost":105.01,"avg":0.27,"levels":[[0.27,370]]}
+{"ts":"2026-12-01T19:36:49+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","side":"yes","fair":0.4821,"n":138,"spent":58.1,"cost":60.47,"avg":0.421,"levels":[[0.42,124],[0.43,14]]}
+{"ts":"2026-12-01T19:41:31+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","side":"yes","fair":0.4821,"n":50,"spent":21.5,"cost":22.36,"avg":0.43,"levels":[[0.43,50]]}
