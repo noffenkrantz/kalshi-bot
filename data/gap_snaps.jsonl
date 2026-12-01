@@ -74422,3 +74422,22 @@
 {"ts":"2026-12-01T19:46:30+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5988,"bid":0.59,"ask":0.6,"vol24":211141}
 {"ts":"2026-12-01T19:46:30+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.42,"ask":0.43,"vol24":870}
 {"ts":"2026-12-01T19:46:30+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.2,"vol24":0}
+{"ts":"2026-12-01T19:46:46+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.25,"vol24":0}
+{"ts":"2026-12-01T19:46:46+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.44,"ask":0.46,"vol24":870}
+{"ts":"2026-12-01T19:46:46+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5988,"bid":0.59,"ask":0.61,"vol24":211141}
+{"ts":"2026-12-01T19:47:16+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.22,"vol24":0}
+{"ts":"2026-12-01T19:47:48+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.19,"vol24":0}
+{"ts":"2026-12-01T19:48:20+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.2,"vol24":0}
+{"ts":"2026-12-01T19:48:50+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.18,"vol24":0}
+{"ts":"2026-12-01T19:49:22+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.19,"vol24":0}
+{"ts":"2026-12-01T19:49:54+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5988,"bid":0.6,"ask":0.61,"vol24":211141}
+{"ts":"2026-12-01T19:50:25+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.2,"vol24":0}
+{"ts":"2026-12-01T19:50:55+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.19,"vol24":0}
+{"ts":"2026-12-01T19:51:27+00:00","ticker":"KXITFMATCH-26DEC02BARSAH-BAR","league":"ITF Men Monastir - R1","fair":0.4138,"bid":0.38,"ask":0.4,"vol24":200}
+{"ts":"2026-12-01T19:51:27+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.18,"vol24":0}
+{"ts":"2026-12-01T19:51:59+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.19,"vol24":0}
+{"ts":"2026-12-01T19:52:30+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.18,"vol24":0}
+{"ts":"2026-12-01T19:53:02+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.2,"vol24":0}
+{"ts":"2026-12-01T19:54:34+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2466,"bid":0.17,"ask":0.18,"vol24":0}
+{"ts":"2026-12-01T19:55:07+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30REAOSB-OSB","league":"WTA 125k Quito - R1","fair":0.112,"bid":0.09,"ask":0.1,"vol24":2556}
+{"ts":"2026-12-01T19:56:10+00:00","ticker":"KXWTACHALLENGERMATCH-26NOV30REAOSB-OSB","league":"WTA 125k Quito - R1","fair":0.112,"bid":0.11,"ask":0.12,"vol24":2556}
