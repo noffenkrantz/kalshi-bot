@@ -69858,3 +69858,22 @@
 {"ts":"2026-12-01T12:23:53+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6397,"bid":0.65,"ask":0.66,"vol24":5045}
 {"ts":"2026-12-01T12:23:59+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6498,"bid":0.65,"ask":0.66,"vol24":5045}
 {"ts":"2026-12-01T12:24:08+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.27,"vol24":120}
+{"ts":"2026-12-01T12:24:45+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T12:24:45+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6543,"bid":0.65,"ask":0.66,"vol24":5045}
+{"ts":"2026-12-01T12:25:02+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6489,"bid":0.65,"ask":0.66,"vol24":5045}
+{"ts":"2026-12-01T12:25:17+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7889,"bid":0.73,"ask":0.75,"vol24":2297}
+{"ts":"2026-12-01T12:26:50+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T12:27:21+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T12:28:54+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6164,"bid":0.64,"ask":0.65,"vol24":339}
+{"ts":"2026-12-01T12:29:58+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5047,"bid":0.51,"ask":0.52,"vol24":10583}
+{"ts":"2026-12-01T12:30:29+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T12:30:29+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7889,"bid":0.73,"ask":0.74,"vol24":2297}
+{"ts":"2026-12-01T12:31:00+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T12:31:43+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5154,"bid":0.51,"ask":0.52,"vol24":10583}
+{"ts":"2026-12-01T12:31:43+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T12:31:43+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.43,"ask":0.45,"vol24":920}
+{"ts":"2026-12-01T12:32:13+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T12:32:44+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.27,"vol24":120}
+{"ts":"2026-12-01T12:32:44+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6161,"bid":0.64,"ask":0.65,"vol24":339}
+{"ts":"2026-12-01T12:33:14+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T12:33:14+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7889,"bid":0.73,"ask":0.75,"vol24":2297}
