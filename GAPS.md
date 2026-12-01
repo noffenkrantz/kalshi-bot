@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6365 snapshots from 2026-11-25 16:44 to 2026-12-01 13:54 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6379 snapshots from 2026-11-25 16:44 to 2026-12-01 14:03 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-70,580 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.7% could be bought at a 3¢+ edge after fees.
+70,602 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.7% could be bought at a 3¢+ edge after fees.
 
-137 simulated bets so far; 137 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 85. 106 have settled: 48 won, simulated profit $-167.38 on $2,320 staked.
+137 simulated bets so far; 137 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 85. 107 have settled: 49 won, simulated profit $-167.38 on $2,320 staked.
 
 ## By league
 
@@ -14,14 +14,14 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4318 | 22% | +2.0¢ | 5% | 464 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 4330 | 22% | +2.1¢ | 5% | 472 | 4 | +7.0¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2190 | 0% | +0.8¢ | 1% | 2,113 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2073 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1809 | 0% | +0.7¢ | 1% | 34,770 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1431 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1362 | 0% | +0.5¢ | 0% | 6 | 0 | – | – |
-| France - Ligue Magnus | 1236 | 51% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
+| France - Ligue Magnus | 1241 | 51% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1021 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -42,7 +42,7 @@
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
-| Spain - Copa del Rey | 613 | 0% | +1.6¢ | 0% | 485 | 3 | +6.6¢ | – |
+| Spain - Copa del Rey | 615 | 0% | +1.7¢ | 0% | 498 | 3 | +6.5¢ | – |
 | Korea Republic - K League 2 | 612 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 606 | 1% | +1.9¢ | 3% | 1,086 | 2 | +3.2¢ | $+24.16 |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
@@ -66,8 +66,8 @@
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
+| FIFA - World Cup Qualifiers Europe Women | 446 | 0% | +1.5¢ | 4% | 368 | 2 | +3.4¢ | – |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
-| FIFA - World Cup Qualifiers Europe Women | 445 | 0% | +1.5¢ | 4% | 368 | 2 | +3.7¢ | – |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
 | Korea Republic - K League 1 | 441 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
@@ -114,7 +114,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 07:12 | Agnese Gentili vs Lisa Zaar (ITF Women Selva Gardena - R1) | YES Agnese Gentili | 0.12 | 0.18 | +5.2¢ | +5.3¢ | – |
 | 12-01 07:11 | Ares Teixido Garcia vs Alba Maria Coromina Boluda (ITF Women Melilla - R1) | YES Ares Teixido Garcia | 0.30 | 0.35 | +3.1¢ | +4.6¢ | won $+0.00 |
 | 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +3.8¢ | – |
-| 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | – |
+| 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | won $+0.00 |
 | 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +4.9¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +4.6¢ | – |
 | 12-01 03:49 | Numancia vs Athletic Bilbao (Spain - Copa del Rey) | NO Bilbao | 0.25 | 0.29 | +3.0¢ | +7.2¢ | – |
