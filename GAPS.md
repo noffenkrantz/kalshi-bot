@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7071 snapshots from 2026-11-25 16:44 to 2026-12-01 20:53 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7072 snapshots from 2026-11-25 16:44 to 2026-12-01 20:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-75,036 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+75,037 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
-150 simulated bets so far; 150 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 112 of them and Pinnacle moved toward Kalshi's after 92. 120 have settled: 52 won, simulated profit $-411.25 on $2,576 staked.
+150 simulated bets so far; 150 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 112 of them and Pinnacle moved toward Kalshi's after 92. 121 have settled: 52 won, simulated profit $-426.10 on $2,591 staked.
 
 ## By league
 
@@ -18,7 +18,7 @@
 | NHL | 2316 | 0% | +0.8¢ | 1% | 2,246 | 1 | +4.1¢ | $+60.85 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 2129 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
-| NBA | 1947 | 0% | +0.7¢ | 1% | 36,300 | 8 | -0.1¢ | $+91.75 |
+| NBA | 1948 | 0% | +0.7¢ | 1% | 36,382 | 8 | -0.1¢ | $+91.75 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-69.08 |
@@ -51,7 +51,7 @@
 | FIFA - World Cup Qualifiers Europe Women | 574 | 0% | +1.7¢ | 6% | 504 | 2 | -0.3¢ | $-0.23 |
 | Norway - Eliteserien | 570 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| Netherlands - Cup | 554 | 0% | +2.6¢ | 15% | 24 | 3 | +1.2¢ | $-26.52 |
+| Netherlands - Cup | 554 | 0% | +2.6¢ | 15% | 24 | 3 | +1.2¢ | $-41.37 |
 | Czech Republic - Extraliga | 552 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |

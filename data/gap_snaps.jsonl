@@ -75034,3 +75034,4 @@
 {"ts":"2026-12-01T20:52:29+00:00","ticker":"KXITFMATCH-26DEC02BARSAH-BAR","league":"ITF Men Monastir - R1","fair":0.4138,"bid":0.39,"ask":0.4,"vol24":200}
 {"ts":"2026-12-01T20:52:29+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4637,"bid":0.41,"ask":0.46,"vol24":670}
 {"ts":"2026-12-01T20:53:31+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.22,"vol24":92}
+{"ts":"2026-12-01T20:55:37+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.6019,"bid":0.6,"ask":0.61,"vol24":220363}
