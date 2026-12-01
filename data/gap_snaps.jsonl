@@ -66171,3 +66171,14 @@
 {"ts":"2026-12-01T07:30:32+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.52,"ask":0.54,"vol24":983}
 {"ts":"2026-12-01T07:31:04+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6441,"bid":0.61,"ask":0.62,"vol24":2487}
 {"ts":"2026-12-01T07:34:40+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.595,"bid":0.58,"ask":0.59,"vol24":588}
+{"ts":"2026-12-01T07:36:18+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8512,"bid":0.86,"ask":0.87,"vol24":1815}
+{"ts":"2026-12-01T07:41:06+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.22,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T07:41:39+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T07:43:18+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.54,"vol24":983}
+{"ts":"2026-12-01T07:43:51+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.74,"vol24":1791}
+{"ts":"2026-12-01T07:44:55+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T07:45:18+00:00","ticker":"KXATPCHALLENGERMATCH-26NOV30HENTSI-TSI","league":"ATP Challenger Hersonissos - R1","fair":0.0943,"bid":0.06,"ask":0.07,"vol24":1913}
+{"ts":"2026-12-01T07:45:18+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.6,"ask":0.61,"vol24":962}
+{"ts":"2026-12-01T07:45:18+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.52,"ask":0.54,"vol24":1083}
+{"ts":"2026-12-01T07:45:18+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T07:45:18+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.75,"vol24":2030}
