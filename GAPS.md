@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5517 snapshots from 2026-11-25 16:44 to 2026-12-01 00:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5525 snapshots from 2026-11-25 16:44 to 2026-12-01 01:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-61,791 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+61,801 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-113 simulated bets so far; 112 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 87 of them and Pinnacle moved toward Kalshi's after 69. 97 have settled: 45 won, simulated profit $+18.65 on $2,034 staked.
+113 simulated bets so far; 113 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 88 of them and Pinnacle moved toward Kalshi's after 69. 97 have settled: 45 won, simulated profit $+18.65 on $2,034 staked.
 
 ## By league
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 840 | 3.0 pts | 3.1¢ | 2.9¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.2¢ | 21% |
+| All | 842 | 3.0 pts | 3.1¢ | 2.9¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.2¢ | 21% |
 | NCAA | 66 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 53 | 3.7 pts | 3.4¢ | 2.8¢ | 2.3¢ | 2.2¢ | 2.1¢ | 1.9¢ | 21% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | – | – |
+| 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +5.1¢ | – |
 | 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +6.4¢ | – |
 | 12-01 00:01 | Francesca Gandolfi vs Celia Cervino Ruiz (ITF Women Selva Gardena - R1) | YES Celia Cervino Ruiz | 0.70 | 0.75 | +3.3¢ | +0.2¢ | – |
 | 11-30 23:43 | Nongshim RedForce vs Not Outdone Anywhere (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.12 | 0.17 | +4.6¢ | +5.3¢ | – |
