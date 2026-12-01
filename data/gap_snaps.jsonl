@@ -66990,3 +66990,5 @@
 {"ts":"2026-12-01T08:54:55+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.6117,"bid":0.59,"ask":0.6,"vol24":592}
 {"ts":"2026-12-01T08:55:58+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5479,"bid":0.55,"ask":0.57,"vol24":5591}
 {"ts":"2026-12-01T08:55:58+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T08:57:05+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T08:58:08+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.623,"bid":0.68,"ask":0.7,"vol24":0}
