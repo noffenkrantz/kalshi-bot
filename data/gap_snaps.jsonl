@@ -73245,3 +73245,14 @@
 {"ts":"2026-12-01T17:56:29+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.86,"ask":0.89,"vol24":137330}
 {"ts":"2026-12-01T17:57:30+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.7,"ask":0.71,"vol24":137330}
 {"ts":"2026-12-01T17:57:30+00:00","ticker":"KXCS2GAME-26DEC011300SPEBAKS-SPE","league":"CS2 - CCT European Series 15","fair":0.249,"bid":0.23,"ask":0.25,"vol24":241}
+{"ts":"2026-12-01T17:58:37+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.67,"ask":0.68,"vol24":137330}
+{"ts":"2026-12-01T17:58:37+00:00","ticker":"KXCS2GAME-26DEC011300SPEBAKS-SPE","league":"CS2 - CCT European Series 15","fair":0.2463,"bid":0.23,"ask":0.24,"vol24":241}
+{"ts":"2026-12-01T17:59:09+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.62,"ask":0.64,"vol24":137330}
+{"ts":"2026-12-01T17:59:41+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.48,"ask":0.51,"vol24":137330}
+{"ts":"2026-12-01T17:59:41+00:00","ticker":"KXCS2GAME-26DEC011300SPEBAKS-SPE","league":"CS2 - CCT European Series 15","fair":0.2463,"bid":0.22,"ask":0.24,"vol24":241}
+{"ts":"2026-12-01T18:00:11+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.39,"ask":0.44,"vol24":137330}
+{"ts":"2026-12-01T18:00:44+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.19,"ask":0.25,"vol24":137330}
+{"ts":"2026-12-01T18:01:15+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.28,"ask":0.31,"vol24":137330}
+{"ts":"2026-12-01T18:01:15+00:00","ticker":"KXCS2GAME-26DEC011300SPEBAKS-SPE","league":"CS2 - CCT European Series 15","fair":0.2463,"bid":0.22,"ask":0.26,"vol24":241}
+{"ts":"2026-12-01T18:01:46+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.33,"ask":0.35,"vol24":137330}
+{"ts":"2026-12-01T18:01:46+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5325,"bid":0.58,"ask":0.59,"vol24":115169}
