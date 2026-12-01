@@ -69128,3 +69128,5 @@
 {"ts":"2026-12-01T11:25:17+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.31,"vol24":120}
 {"ts":"2026-12-01T11:25:47+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.31,"vol24":120}
 {"ts":"2026-12-01T11:25:47+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8253,"bid":0.83,"ask":0.88,"vol24":2012}
+{"ts":"2026-12-01T11:28:25+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.7265,"bid":0.77,"ask":0.78,"vol24":136}
+{"ts":"2026-12-01T11:28:25+00:00","ticker":"KXVALORANTGAME-26DEC010500NOTNS-NS","league":"Valorant - Pacific Kickoff: Korea Qualifier","fair":0.8253,"bid":0.84,"ask":0.88,"vol24":2012}
