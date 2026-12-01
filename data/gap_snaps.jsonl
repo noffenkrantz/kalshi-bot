@@ -71201,3 +71201,30 @@
 {"ts":"2026-12-01T14:50:07+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.73,"ask":0.75,"vol24":10019}
 {"ts":"2026-12-01T14:50:37+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.58,"ask":0.59,"vol24":1153}
 {"ts":"2026-12-01T14:50:37+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.73,"ask":0.76,"vol24":10019}
+{"ts":"2026-12-01T14:51:12+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.6793,"bid":0.72,"ask":0.73,"vol24":3907}
+{"ts":"2026-12-01T14:51:12+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.55,"ask":0.56,"vol24":1153}
+{"ts":"2026-12-01T14:51:12+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7883,"bid":0.73,"ask":0.75,"vol24":10019}
+{"ts":"2026-12-01T14:51:44+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.56,"ask":0.57,"vol24":1153}
+{"ts":"2026-12-01T14:52:14+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.58,"ask":0.59,"vol24":1153}
+{"ts":"2026-12-01T14:52:46+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.55,"ask":0.56,"vol24":1153}
+{"ts":"2026-12-01T14:53:07+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.692,"bid":0.72,"ask":0.73,"vol24":3907}
+{"ts":"2026-12-01T14:53:17+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.52,"ask":0.53,"vol24":1153}
+{"ts":"2026-12-01T14:53:50+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.48,"ask":0.53,"vol24":1153}
+{"ts":"2026-12-01T14:54:09+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.6997,"bid":0.72,"ask":0.73,"vol24":3907}
+{"ts":"2026-12-01T14:54:21+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.6997,"bid":0.73,"ask":0.74,"vol24":3907}
+{"ts":"2026-12-01T14:54:21+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.46,"ask":0.47,"vol24":1153}
+{"ts":"2026-12-01T14:54:52+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.49,"ask":0.5,"vol24":1153}
+{"ts":"2026-12-01T14:54:58+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7071,"bid":0.73,"ask":0.74,"vol24":3907}
+{"ts":"2026-12-01T14:55:24+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.53,"ask":0.54,"vol24":1153}
+{"ts":"2026-12-01T14:55:56+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.5,"ask":0.51,"vol24":1153}
+{"ts":"2026-12-01T14:56:27+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.47,"ask":0.48,"vol24":1153}
+{"ts":"2026-12-01T14:56:58+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.43,"ask":0.44,"vol24":1153}
+{"ts":"2026-12-01T14:56:58+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01MENCOV-MEN","league":"ATP Challenger Bogota - R1","fair":0.8766,"bid":0.88,"ask":0.89,"vol24":377}
+{"ts":"2026-12-01T14:57:30+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.39,"ask":0.4,"vol24":1153}
+{"ts":"2026-12-01T14:58:02+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6983,"bid":0.74,"ask":0.76,"vol24":715}
+{"ts":"2026-12-01T14:59:05+00:00","ticker":"KXFIFAWGAME-26DEC01SVNNLD-NLD","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.7507,"bid":0.8,"ask":0.81,"vol24":13496}
+{"ts":"2026-12-01T14:59:36+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7071,"bid":0.74,"ask":0.75,"vol24":3907}
+{"ts":"2026-12-01T14:59:36+00:00","ticker":"KXSVKCUPGAME-26DEC01POHSLO-SLO","league":"Slovakia - Cup","fair":0.6983,"bid":0.74,"ask":0.75,"vol24":715}
+{"ts":"2026-12-01T14:59:36+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.37,"ask":0.4,"vol24":1153}
+{"ts":"2026-12-01T15:00:07+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.35,"ask":0.36,"vol24":1153}
+{"ts":"2026-12-01T15:00:38+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4679,"bid":0.32,"ask":0.33,"vol24":1153}
