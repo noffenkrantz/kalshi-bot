@@ -69170,3 +69170,13 @@
 {"ts":"2026-12-01T11:46:33+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.45,"ask":0.47,"vol24":897}
 {"ts":"2026-12-01T11:47:03+00:00","ticker":"KXITFWMATCH-26DEC01XUXCEX-XUX","league":"ITF Women Punta Cana - R1","fair":0.0958,"bid":0.06,"ask":0.08,"vol24":772}
 {"ts":"2026-12-01T11:48:06+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.45,"ask":0.46,"vol24":897}
+{"ts":"2026-12-01T11:49:43+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5324,"bid":0.55,"ask":0.56,"vol24":10395}
+{"ts":"2026-12-01T11:50:14+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T11:50:46+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6228,"bid":0.65,"ask":0.66,"vol24":179}
+{"ts":"2026-12-01T11:51:18+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6228,"bid":0.64,"ask":0.66,"vol24":179}
+{"ts":"2026-12-01T11:51:18+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.45,"ask":0.47,"vol24":897}
+{"ts":"2026-12-01T11:53:26+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6408,"bid":0.66,"ask":0.67,"vol24":4911}
+{"ts":"2026-12-01T11:53:26+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.45,"ask":0.46,"vol24":897}
+{"ts":"2026-12-01T11:57:38+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T11:58:09+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T11:58:09+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC01MENCOV-MEN","league":"ATP Challenger Bogota - R1","fair":0.8834,"bid":0.9,"ask":0.91,"vol24":221}
