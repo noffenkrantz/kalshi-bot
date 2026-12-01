@@ -6,7 +6,7 @@
 
 61,791 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
-113 simulated bets so far; 112 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 87 of them and Pinnacle moved toward Kalshi's after 69. 96 have settled: 45 won, simulated profit $+33.81 on $2,019 staked.
+113 simulated bets so far; 112 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 87 of them and Pinnacle moved toward Kalshi's after 69. 97 have settled: 45 won, simulated profit $+18.65 on $2,034 staked.
 
 ## By league
 
