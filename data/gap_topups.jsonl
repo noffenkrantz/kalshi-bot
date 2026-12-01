@@ -53,3 +53,4 @@
 {"ts":"2026-12-01T19:49:54+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","side":"yes","fair":0.2466,"n":68,"spent":13.26,"cost":14.02,"avg":0.195,"levels":[[0.19,34],[0.2,34]]}
 {"ts":"2026-12-01T19:54:34+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","side":"yes","fair":0.2466,"n":128,"spent":25.56,"cost":27.01,"avg":0.1997,"levels":[[0.18,2],[0.2,126]]}
 {"ts":"2026-12-01T21:21:47+00:00","ticker":"KXITFWMATCH-26DEC02DEKSED-SED","side":"yes","fair":0.5223,"n":44,"spent":19.36,"cost":20.12,"avg":0.44,"levels":[[0.44,44]]}
+{"ts":"2026-12-01T21:27:06+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","side":"yes","fair":0.6575,"n":64,"spent":39.04,"cost":40.11,"avg":0.61,"levels":[[0.61,64]]}
