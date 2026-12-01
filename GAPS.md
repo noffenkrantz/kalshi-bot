@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6037 snapshots from 2026-11-25 16:44 to 2026-12-01 10:12 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6045 snapshots from 2026-11-25 16:44 to 2026-12-01 10:22 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-68,349 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.7% could be bought at a 3¢+ edge after fees.
+68,364 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.7% could be bought at a 3¢+ edge after fees.
 
-133 simulated bets so far; 133 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 103 of them and Pinnacle moved toward Kalshi's after 80. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+133 simulated bets so far; 133 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 102 of them and Pinnacle moved toward Kalshi's after 80. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -21,7 +21,7 @@
 | NBA | 1761 | 0% | +0.8¢ | 1% | 35,230 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1332 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1263 | 0% | +0.5¢ | 0% | 3 | 0 | – | – |
-| France - Ligue Magnus | 1039 | 44% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
+| France - Ligue Magnus | 1045 | 44% | +2.8¢ | 9% | 0 | 7 | +6.7¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1003 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -64,7 +64,7 @@
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
 | Mexico - Liga MX | 471 | 0% | +0.6¢ | 0% | 9,081 | 0 | – | – |
-| Spain - Copa del Rey | 458 | 0% | +1.8¢ | 0% | 230 | 2 | +5.6¢ | – |
+| Spain - Copa del Rey | 459 | 0% | +1.8¢ | 0% | 230 | 2 | +5.6¢ | – |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
@@ -81,16 +81,16 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 915 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.3¢ | 2.3¢ | 21% |
+| All | 917 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 68 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 56 | 3.7 pts | 3.4¢ | 2.7¢ | 2.2¢ | 2.1¢ | 2.1¢ | 1.9¢ | 20% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 30 | 3.0 pts | 3.4¢ | 3.1¢ | 3.0¢ | 2.6¢ | 2.1¢ | 1.7¢ | 13% |
 | NBA | 26 | 3.0 pts | 1.5¢ | 1.5¢ | 1.3¢ | 1.0¢ | 1.0¢ | 0.8¢ | 35% |
+| Israel - National League | 17 | 3.8 pts | 18.3¢ | 18.3¢ | 19.2¢ | 19.1¢ | 17.5¢ | 17.8¢ | 6% |
 | Serbia - Super Liga | 17 | 3.1 pts | 2.1¢ | 2.0¢ | 2.1¢ | 2.1¢ | 2.2¢ | 5.5¢ | 24% |
 | Germany - DEL | 16 | 3.1 pts | 3.4¢ | 3.2¢ | 2.4¢ | 2.4¢ | 2.3¢ | 1.7¢ | 19% |
-| Israel - National League | 16 | 3.8 pts | 17.9¢ | 17.9¢ | 18.9¢ | 18.7¢ | 17.1¢ | 17.4¢ | 6% |
 | Czech Republic - Extraliga | 16 | 3.2 pts | 3.3¢ | 3.3¢ | 2.9¢ | 2.6¢ | 2.1¢ | 1.6¢ | 6% |
 | Thailand - League 1 | 15 | 3.2 pts | 2.8¢ | 2.6¢ | 1.6¢ | 1.3¢ | 1.2¢ | 1.1¢ | 20% |
 | England - League 2 | 15 | 2.4 pts | 1.9¢ | 1.5¢ | 1.2¢ | 1.1¢ | 1.0¢ | 1.0¢ | 27% |
