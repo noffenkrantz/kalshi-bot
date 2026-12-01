@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7040 snapshots from 2026-11-25 16:44 to 2026-12-01 20:29 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7042 snapshots from 2026-11-25 16:44 to 2026-12-01 20:30 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-74,987 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+74,989 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
-148 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 119 have settled: 52 won, simulated profit $-384.73 on $2,550 staked.
+149 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 119 have settled: 52 won, simulated profit $-384.73 on $2,550 staked.
 
 ## By league
 
@@ -27,7 +27,7 @@
 | Spain - Copa del Rey | 923 | 0% | +1.7¢ | 1% | 982 | 4 | +6.6¢ | $+6.87 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Bolivia - Primera Division | 830 | 0% | +1.9¢ | 2% | 302 | 5 | +3.3¢ | $-171.22 |
+| Bolivia - Primera Division | 831 | 0% | +1.9¢ | 2% | 307 | 5 | +3.3¢ | $-171.22 |
 | England - Premier League | 819 | 0% | +0.5¢ | 0% | 6,206 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | – | – |
 | 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +4.7¢ | – |
 | 12-01 19:36 | BC Prievidza vs BC Slovan Bratislava (Slovakia - Extraliga) | YES BC Slovan Bratislava | 0.41 | 0.48 | +5.5¢ | +7.2¢ | – |
 | 12-01 19:25 | Juan Sebastian Osorio vs Miguel Tobon (ATP Challenger Bogota - R1) | YES Juan Sebastian Osorio | 0.15 | 0.19 | +3.4¢ | +4.3¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | won $+0.00 |
 | 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +5.0¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +3.7¢ | – |
-| 12-01 03:49 | Numancia vs Athletic Bilbao (Spain - Copa del Rey) | NO Bilbao | 0.25 | 0.29 | +3.0¢ | +0.1¢ | – |
