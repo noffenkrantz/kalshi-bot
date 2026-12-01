@@ -65479,3 +65479,19 @@
 {"ts":"2026-12-01T06:50:17+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.75,"ask":0.76,"vol24":1786}
 {"ts":"2026-12-01T06:53:23+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5228,"bid":0.55,"ask":0.56,"vol24":4365}
 {"ts":"2026-12-01T06:55:33+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5772,"bid":0.55,"ask":0.57,"vol24":214}
+{"ts":"2026-12-01T06:56:19+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.595,"bid":0.6,"ask":0.61,"vol24":586}
+{"ts":"2026-12-01T06:56:39+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.595,"bid":0.59,"ask":0.6,"vol24":586}
+{"ts":"2026-12-01T06:57:10+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7062,"bid":0.73,"ask":0.74,"vol24":2154}
+{"ts":"2026-12-01T07:00:20+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.25,"vol24":120}
+{"ts":"2026-12-01T07:00:20+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T07:01:24+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.23,"vol24":120}
+{"ts":"2026-12-01T07:01:24+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5775,"bid":0.55,"ask":0.58,"vol24":214}
+{"ts":"2026-12-01T07:02:25+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7062,"bid":0.73,"ask":0.75,"vol24":2154}
+{"ts":"2026-12-01T07:02:25+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T07:02:25+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.5,"ask":0.52,"vol24":965}
+{"ts":"2026-12-01T07:02:58+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T07:02:58+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.51,"ask":0.52,"vol24":965}
+{"ts":"2026-12-01T07:02:58+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5775,"bid":0.56,"ask":0.58,"vol24":214}
+{"ts":"2026-12-01T07:03:30+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5463,"bid":0.5,"ask":0.52,"vol24":965}
+{"ts":"2026-12-01T07:05:04+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5993,"bid":0.61,"ask":0.62,"vol24":2487}
+{"ts":"2026-12-01T07:05:35+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2831,"bid":0.25,"ask":0.26,"vol24":634}

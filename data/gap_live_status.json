@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-01T06:54:15+00:00",
+ "ts": "2026-12-01T07:04:15+00:00",
  "mode": "live",
  "running_since": "2026-11-30T02:06:17+00:00",
  "paired_games": 272,
  "paired_prices": 611,
- "polls_ok": 280683,
- "last_poll_ok": "2026-12-01T06:54:15+00:00",
- "pinnacle_changes_seen": 411843,
- "moves_logged": 129,
- "moves_waiting": 0,
+ "polls_ok": 282490,
+ "last_poll_ok": "2026-12-01T07:04:15+00:00",
+ "pinnacle_changes_seen": 414473,
+ "moves_logged": 130,
+ "moves_waiting": 2,
  "bets_placed": 44,
- "pinnapi_requests": 281266,
+ "pinnapi_requests": 283073,
  "slowed_sports": [
   "soccer"
  ],
