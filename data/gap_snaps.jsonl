@@ -64827,3 +64827,8 @@
 {"ts":"2026-12-01T05:51:22+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.26,"vol24":0}
 {"ts":"2026-12-01T05:51:22+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.5987,"bid":0.6,"ask":0.62,"vol24":2487}
 {"ts":"2026-12-01T05:52:27+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.26,"vol24":0}
+{"ts":"2026-12-01T05:55:07+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7096,"bid":0.74,"ask":0.75,"vol24":2144}
+{"ts":"2026-12-01T05:59:52+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.77,"vol24":1100}
+{"ts":"2026-12-01T06:00:23+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.73,"ask":0.76,"vol24":1100}
+{"ts":"2026-12-01T06:02:29+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8663,"bid":0.9,"ask":0.92,"vol24":830}
+{"ts":"2026-12-01T06:02:59+00:00","ticker":"KXKNVBCUPGAME-26DEC01ALMVVS-ALM","league":"Netherlands - Cup","fair":0.8663,"bid":0.91,"ask":0.92,"vol24":830}
