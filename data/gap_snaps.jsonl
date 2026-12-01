@@ -73091,3 +73091,47 @@
 {"ts":"2026-12-01T17:16:35+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.76,"vol24":8}
 {"ts":"2026-12-01T17:16:35+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.92,"ask":0.93,"vol24":64139}
 {"ts":"2026-12-01T17:17:07+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6867,"bid":0.69,"ask":0.71,"vol24":3}
+{"ts":"2026-12-01T17:18:12+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.92,"ask":0.94,"vol24":64139}
+{"ts":"2026-12-01T17:18:45+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.93,"ask":0.95,"vol24":64139}
+{"ts":"2026-12-01T17:19:19+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7048,"bid":0.74,"ask":0.75,"vol24":7535}
+{"ts":"2026-12-01T17:19:19+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.94,"ask":0.95,"vol24":64139}
+{"ts":"2026-12-01T17:19:50+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6476,"bid":0.67,"ask":0.68,"vol24":5104}
+{"ts":"2026-12-01T17:20:22+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.93,"ask":0.95,"vol24":64139}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.6348,"bid":0.66,"ask":0.67,"vol24":699}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.4616,"bid":0.46,"ask":0.47,"vol24":29585}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXCOPADELREYGAME-26DEC01REUSAN-SAN","league":"Spain - Copa del Rey","fair":0.6179,"bid":0.64,"ask":0.65,"vol24":23790}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7048,"bid":0.73,"ask":0.74,"vol24":8145}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXDOTA2GAME-26DEC020600HULTY-HUL","league":"Dota 2 - DreamLeague","fair":0.0987,"bid":0.05,"ask":0.06,"vol24":0}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.1728,"bid":0.15,"ask":0.17,"vol24":345}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6867,"bid":0.67,"ask":0.69,"vol24":3}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.74,"vol24":8}
+{"ts":"2026-12-01T17:20:30+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.92,"ask":0.93,"vol24":106085}
+{"ts":"2026-12-01T17:20:42+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6867,"bid":0.69,"ask":0.71,"vol24":3}
+{"ts":"2026-12-01T17:20:54+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.4616,"bid":0.47,"ask":0.48,"vol24":29585}
+{"ts":"2026-12-01T17:20:54+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.76,"vol24":8}
+{"ts":"2026-12-01T17:20:54+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7048,"bid":0.74,"ask":0.75,"vol24":8145}
+{"ts":"2026-12-01T17:20:54+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.1728,"bid":0.16,"ask":0.17,"vol24":345}
+{"ts":"2026-12-01T17:20:54+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.92,"ask":0.94,"vol24":106085}
+{"ts":"2026-12-01T17:21:27+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.94,"ask":0.95,"vol24":106085}
+{"ts":"2026-12-01T17:21:58+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.95,"ask":0.96,"vol24":106085}
+{"ts":"2026-12-01T17:22:57+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.4511,"bid":0.47,"ask":0.48,"vol24":29585}
+{"ts":"2026-12-01T17:23:00+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.94,"ask":0.95,"vol24":106085}
+{"ts":"2026-12-01T17:23:32+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.4511,"bid":0.46,"ask":0.47,"vol24":29585}
+{"ts":"2026-12-01T17:23:32+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.93,"ask":0.94,"vol24":106085}
+{"ts":"2026-12-01T17:24:03+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7443,"bid":0.69,"ask":0.75,"vol24":8}
+{"ts":"2026-12-01T17:25:03+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.93,"ask":0.95,"vol24":106085}
+{"ts":"2026-12-01T17:25:34+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.9,"ask":0.92,"vol24":106085}
+{"ts":"2026-12-01T17:26:05+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.9,"ask":0.91,"vol24":106085}
+{"ts":"2026-12-01T17:26:13+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7074,"bid":0.69,"ask":0.71,"vol24":3}
+{"ts":"2026-12-01T17:26:19+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7074,"bid":0.71,"ask":0.72,"vol24":3}
+{"ts":"2026-12-01T17:26:37+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7048,"bid":0.73,"ask":0.74,"vol24":8145}
+{"ts":"2026-12-01T17:26:37+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.88,"ask":0.89,"vol24":106085}
+{"ts":"2026-12-01T17:26:44+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7292,"bid":0.71,"ask":0.72,"vol24":3}
+{"ts":"2026-12-01T17:26:51+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7274,"bid":0.71,"ask":0.72,"vol24":3}
+{"ts":"2026-12-01T17:27:02+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7274,"bid":0.74,"ask":0.77,"vol24":3}
+{"ts":"2026-12-01T17:27:09+00:00","ticker":"KXCOPADELREYGAME-26DEC01NUMATH-ATH","league":"Spain - Copa del Rey","fair":0.7072,"bid":0.73,"ask":0.74,"vol24":8145}
+{"ts":"2026-12-01T17:27:09+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7274,"bid":0.74,"ask":0.76,"vol24":3}
+{"ts":"2026-12-01T17:27:09+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.88,"ask":0.9,"vol24":106085}
+{"ts":"2026-12-01T17:27:13+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7356,"bid":0.74,"ask":0.77,"vol24":3}
+{"ts":"2026-12-01T17:27:41+00:00","ticker":"KXNCAAWBGAME-26DEC01VILLTEM-VILL","league":"NCAA","fair":0.7898,"bid":0.91,"ask":0.92,"vol24":106085}
+{"ts":"2026-12-01T17:27:49+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.7293,"bid":0.74,"ask":0.77,"vol24":3}
