@@ -76333,3 +76333,23 @@
 {"ts":"2026-12-01T22:18:29+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2665,"bid":0.24,"ask":0.27,"vol24":44}
 {"ts":"2026-12-01T22:18:29+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.2,"vol24":156}
 {"ts":"2026-12-01T22:18:56+00:00","ticker":"KXITFWMATCH-26DEC02RODCAB-CAB","league":"ITF Women Melilla - R1","fair":0.1795,"bid":0.13,"ask":0.14,"vol24":37}
+{"ts":"2026-12-01T22:19:11+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2413,"bid":0.17,"ask":0.21,"vol24":156}
+{"ts":"2026-12-01T22:20:49+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7233,"bid":0.66,"ask":0.7,"vol24":41}
+{"ts":"2026-12-01T22:21:43+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7233,"bid":0.66,"ask":0.67,"vol24":694}
+{"ts":"2026-12-01T22:21:43+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","league":"ITF Men Madrid - R1","fair":0.6575,"bid":0.62,"ask":0.65,"vol24":550}
+{"ts":"2026-12-01T22:21:43+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.24,"ask":0.26,"vol24":132}
+{"ts":"2026-12-01T22:21:43+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.43,"ask":0.46,"vol24":692}
+{"ts":"2026-12-01T22:21:55+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7233,"bid":0.66,"ask":0.7,"vol24":694}
+{"ts":"2026-12-01T22:21:55+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.44,"ask":0.46,"vol24":692}
+{"ts":"2026-12-01T22:21:55+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","league":"ITF Men Madrid - R1","fair":0.6575,"bid":0.62,"ask":0.63,"vol24":550}
+{"ts":"2026-12-01T22:21:55+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.23,"ask":0.26,"vol24":132}
+{"ts":"2026-12-01T22:21:55+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.17,"ask":0.21,"vol24":156}
+{"ts":"2026-12-01T22:23:31+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.23,"ask":0.25,"vol24":132}
+{"ts":"2026-12-01T22:23:31+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.17,"ask":0.2,"vol24":156}
+{"ts":"2026-12-01T22:24:03+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.17,"ask":0.21,"vol24":156}
+{"ts":"2026-12-01T22:24:33+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7233,"bid":0.66,"ask":0.67,"vol24":694}
+{"ts":"2026-12-01T22:25:04+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.17,"ask":0.2,"vol24":156}
+{"ts":"2026-12-01T22:25:35+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.17,"ask":0.21,"vol24":156}
+{"ts":"2026-12-01T22:26:09+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7168,"bid":0.66,"ask":0.7,"vol24":694}
+{"ts":"2026-12-01T22:26:41+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7168,"bid":0.68,"ask":0.7,"vol24":694}
+{"ts":"2026-12-01T22:28:47+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.22,"ask":0.27,"vol24":132}
