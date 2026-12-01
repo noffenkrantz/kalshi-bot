@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5828 snapshots from 2026-11-25 16:44 to 2026-12-01 07:52 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5838 snapshots from 2026-11-25 16:44 to 2026-12-01 08:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-66,213 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+66,225 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
 
 127 simulated bets so far; 126 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 99 of them and Pinnacle moved toward Kalshi's after 76. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
@@ -23,7 +23,7 @@
 | England - League 1 | 1164 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Russia - Kontinental Hockey League | 985 | 1% | +0.8¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| France - Ligue Magnus | 942 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
+| France - Ligue Magnus | 948 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 771 | 0% | +0.5¢ | 0% | 5,766 | 0 | – | – |
@@ -70,7 +70,7 @@
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Portugal - Liga 2 | 414 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Czech Republic - FNL | 414 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| ITF Women Heraklion - R1 | 396 | 0% | +1.6¢ | 1% | 491 | 2 | +3.4¢ | $+14.76 |
+| ITF Women Heraklion - R1 | 397 | 0% | +1.6¢ | 1% | 491 | 2 | +3.4¢ | $+14.76 |
 | Bulgaria - First League | 382 | 0% | +0.8¢ | 3% | 0 | 1 | +3.0¢ | – |
 | ATP Challenger Chisinau - Qualifiers | 379 | 0% | +1.9¢ | 5% | 468 | 2 | +6.3¢ | $-22.31 |
 | Croatia - HNL | 366 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 881 | 3.0 pts | 3.1¢ | 2.9¢ | 2.6¢ | 2.4¢ | 2.2¢ | 2.3¢ | 21% |
+| All | 883 | 3.0 pts | 3.1¢ | 2.9¢ | 2.5¢ | 2.4¢ | 2.2¢ | 2.3¢ | 22% |
 | NCAA | 68 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.2¢ | 15% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 54 | 3.7 pts | 3.4¢ | 2.7¢ | 2.2¢ | 2.2¢ | 2.1¢ | 1.9¢ | 20% |

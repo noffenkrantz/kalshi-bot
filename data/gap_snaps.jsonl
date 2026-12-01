@@ -66211,3 +66211,15 @@
 {"ts":"2026-12-01T07:52:18+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.18,"ask":0.29,"vol24":0}
 {"ts":"2026-12-01T07:52:24+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6375,"bid":0.63,"ask":0.65,"vol24":455}
 {"ts":"2026-12-01T07:52:31+00:00","ticker":"KXFIFAWGAME-26DEC01WALNOR-NOR","league":"FIFA - World Cup Qualifiers Europe Women","fair":0.6375,"bid":0.65,"ask":0.66,"vol24":455}
+{"ts":"2026-12-01T07:55:56+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.62,"ask":0.63,"vol24":962}
+{"ts":"2026-12-01T07:56:32+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.62,"ask":0.66,"vol24":962}
+{"ts":"2026-12-01T07:58:39+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5775,"bid":0.56,"ask":0.58,"vol24":214}
+{"ts":"2026-12-01T08:00:13+00:00","ticker":"KXITFWMATCH-26DEC01CHUKRZ-CHU","league":"ITF Women Heraklion - R1","fair":0.595,"bid":0.57,"ask":0.58,"vol24":588}
+{"ts":"2026-12-01T08:00:13+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:00:46+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.2,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:02:22+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.31,"vol24":120}
+{"ts":"2026-12-01T08:03:25+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:03:25+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.179,"bid":0.13,"ask":0.15,"vol24":321}
+{"ts":"2026-12-01T08:03:57+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6441,"bid":0.6,"ask":0.62,"vol24":2558}
+{"ts":"2026-12-01T08:04:29+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.19,"ask":0.28,"vol24":0}
+{"ts":"2026-12-01T08:05:01+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7211,"bid":0.67,"ask":0.75,"vol24":3}
