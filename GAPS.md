@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7042 snapshots from 2026-11-25 16:44 to 2026-12-01 20:30 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7054 snapshots from 2026-11-25 16:44 to 2026-12-01 20:40 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-74,989 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+75,007 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
-149 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 119 have settled: 52 won, simulated profit $-384.73 on $2,550 staked.
+149 simulated bets so far; 149 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 111 of them and Pinnacle moved toward Kalshi's after 92. 119 have settled: 52 won, simulated profit $-384.73 on $2,550 staked.
 
 ## By league
 
@@ -26,8 +26,8 @@
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | Spain - Copa del Rey | 923 | 0% | +1.7¢ | 1% | 982 | 4 | +6.6¢ | $+6.87 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
+| Bolivia - Primera Division | 840 | 0% | +1.9¢ | 2% | 318 | 5 | +3.3¢ | $-171.22 |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Bolivia - Primera Division | 831 | 0% | +1.9¢ | 2% | 307 | 5 | +3.3¢ | $-171.22 |
 | England - Premier League | 819 | 0% | +0.5¢ | 0% | 6,206 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1057 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1060 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 75 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 59 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.1¢ | 2.1¢ | 2.0¢ | 19% |
@@ -99,8 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | – | – |
-| 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +4.7¢ | – |
+| 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | +5.6¢ | – |
+| 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +4.1¢ | – |
 | 12-01 19:36 | BC Prievidza vs BC Slovan Bratislava (Slovakia - Extraliga) | YES BC Slovan Bratislava | 0.41 | 0.48 | +5.5¢ | +7.2¢ | – |
 | 12-01 19:25 | Juan Sebastian Osorio vs Miguel Tobon (ATP Challenger Bogota - R1) | YES Juan Sebastian Osorio | 0.15 | 0.19 | +3.4¢ | +4.3¢ | – |
 | 12-01 19:23 | Olga Bienzobas Fernandez vs Ginevra Parentini Vallega Montebruno (ITF Women Melilla - R1) | YES Ginevra Parentini Vallega Montebruno | 0.42 | 0.47 | +3.2¢ | +4.4¢ | – |
