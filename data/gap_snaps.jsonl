@@ -62318,3 +62318,7 @@
 {"ts":"2026-12-01T01:25:31+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7655,"bid":0.82,"ask":0.83,"vol24":205}
 {"ts":"2026-12-01T01:27:03+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7606,"bid":0.82,"ask":0.83,"vol24":205}
 {"ts":"2026-12-01T01:27:34+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.26,"vol24":634}
+{"ts":"2026-12-01T01:36:55+00:00","ticker":"KXITFMATCH-26DEC01NURPAN-NUR","league":"ITF Men Monastir - R1","fair":0.2885,"bid":0.25,"ask":0.27,"vol24":634}
+{"ts":"2026-12-01T01:37:33+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7556,"bid":0.82,"ask":0.83,"vol24":205}
+{"ts":"2026-12-01T01:37:57+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7556,"bid":0.8,"ask":0.84,"vol24":205}
+{"ts":"2026-12-01T01:38:28+00:00","ticker":"KXKNVBCUPGAME-26DEC01BREGEN-BRE","league":"Netherlands - Cup","fair":0.7556,"bid":0.79,"ask":0.83,"vol24":205}
