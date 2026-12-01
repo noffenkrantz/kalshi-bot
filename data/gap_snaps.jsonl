@@ -68373,3 +68373,25 @@
 {"ts":"2026-12-01T10:27:36+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.31,"vol24":120}
 {"ts":"2026-12-01T10:27:36+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.68,"ask":0.7,"vol24":0}
 {"ts":"2026-12-01T10:28:08+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T10:28:54+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.32,"vol24":120}
+{"ts":"2026-12-01T10:28:54+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:29:25+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.32,"vol24":120}
+{"ts":"2026-12-01T10:29:55+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.68,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:30:56+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:31:32+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.16,"ask":0.33,"vol24":120}
+{"ts":"2026-12-01T10:32:04+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.68,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:33:08+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:33:27+00:00","ticker":"KXCOPADELREYGAME-26DEC01ANTLEV-LEV","league":"Spain - Copa del Rey","fair":0.5342,"bid":0.55,"ask":0.56,"vol24":9760}
+{"ts":"2026-12-01T10:33:41+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6788,"bid":0.64,"ask":0.68,"vol24":1397}
+{"ts":"2026-12-01T10:33:41+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.68,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:33:56+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4463,"bid":0.45,"ask":0.46,"vol24":823}
+{"ts":"2026-12-01T10:34:00+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4568,"bid":0.45,"ask":0.46,"vol24":823}
+{"ts":"2026-12-01T10:34:03+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.45,"ask":0.46,"vol24":823}
+{"ts":"2026-12-01T10:34:09+00:00","ticker":"KXITFWMATCH-26DEC01PANNEP-NEP","league":"ITF Women Heraklion - R1","fair":0.4804,"bid":0.43,"ask":0.44,"vol24":823}
+{"ts":"2026-12-01T10:35:13+00:00","ticker":"KXITFMATCH-26DEC01PALGON-PAL","league":"ITF Men Madrid - R1","fair":0.1753,"bid":0.14,"ask":0.16,"vol24":7}
+{"ts":"2026-12-01T10:35:13+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:35:43+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.68,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:36:15+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.33,"vol24":120}
+{"ts":"2026-12-01T10:36:46+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6788,"bid":0.65,"ask":0.68,"vol24":1397}
+{"ts":"2026-12-01T10:36:46+00:00","ticker":"KXKNVBCUPGAME-26DEC01AMSVPV-AMS","league":"Netherlands - Cup","fair":0.6599,"bid":0.67,"ask":0.7,"vol24":0}
+{"ts":"2026-12-01T10:37:09+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.5927,"bid":0.67,"ask":0.69,"vol24":42}
