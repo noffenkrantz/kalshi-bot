@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7214 snapshots from 2026-11-25 16:44 to 2026-12-01 22:53 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7221 snapshots from 2026-11-25 16:44 to 2026-12-01 22:57 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-76,389 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+76,396 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-155 simulated bets so far; 154 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 115 of them and Pinnacle moved toward Kalshi's after 94. 131 have settled: 53 won, simulated profit $-491.69 on $2,867 staked.
+156 simulated bets so far; 154 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 115 of them and Pinnacle moved toward Kalshi's after 94. 131 have settled: 53 won, simulated profit $-491.69 on $2,867 staked.
 
 ## By league
 
@@ -18,7 +18,7 @@
 | NHL | 2352 | 0% | +0.8¢ | 1% | 2,314 | 1 | +4.1¢ | $+60.85 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 2145 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
-| NBA | 1992 | 0% | +0.7¢ | 1% | 37,720 | 8 | +0.4¢ | $+91.75 |
+| NBA | 1995 | 0% | +0.7¢ | 1% | 37,820 | 8 | +0.4¢ | $+91.75 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-70.23 |
@@ -81,14 +81,14 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1074 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1075 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 75 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Spain - Copa del Rey | 34 | 2.8 pts | 2.3¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.5¢ | 1.4¢ | 35% |
+| NBA | 32 | 3.1 pts | 1.8¢ | 1.7¢ | 1.4¢ | 1.3¢ | 1.1¢ | 0.8¢ | 31% |
 | Finland - SM Liiga | 32 | 2.9 pts | 2.4¢ | 2.2¢ | 1.9¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
-| NBA | 31 | 3.1 pts | 1.6¢ | 1.6¢ | 1.4¢ | 1.2¢ | 1.2¢ | 0.8¢ | 32% |
 | Israel - National League | 23 | 3.5 pts | 15.5¢ | 15.5¢ | 16.2¢ | 16.0¢ | 14.9¢ | 15.2¢ | 9% |
 | England - League 2 | 21 | 2.4 pts | 1.7¢ | 1.3¢ | 1.0¢ | 1.0¢ | 0.9¢ | 1.0¢ | 33% |
 | AFC - Champions League 2 | 19 | 3.4 pts | 3.0¢ | 3.1¢ | 4.5¢ | 4.7¢ | 4.9¢ | 4.8¢ | 16% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | – | – |
 | 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +3.5¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | – | – |
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.6¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 08:46 | Lydia Panagiotidou vs Elina Nepliy (ITF Women Heraklion - R1) | YES Elina Nepliy | 0.45 | 0.50 | +3.0¢ | +3.0¢ | won $+0.00 |
 | 12-01 08:10 | Beatris Spasova vs Krystyna Pochtovyk (ITF Women Heraklion - R1) | NO Beatris Spasova | 0.40 | 0.46 | +4.7¢ | +6.4¢ | won $+58.32 |
 | 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | +7.2¢ | – |
-| 12-01 07:25 | Baotong Xu vs Gabriela Ce (ITF Women Punta Cana - R1) | YES Baotong Xu | 0.06 | 0.10 | +3.9¢ | +3.2¢ | lost $-1.67 |
