@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7000 snapshots from 2026-11-25 16:44 to 2026-12-01 19:56 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7003 snapshots from 2026-11-25 16:44 to 2026-12-01 19:59 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-74,443 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+74,449 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
-148 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 109 of them and Pinnacle moved toward Kalshi's after 91. 116 have settled: 50 won, simulated profit $-389.01 on $2,542 staked.
+148 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 118 have settled: 52 won, simulated profit $-382.14 on $2,547 staked.
 
 ## By league
 
@@ -24,7 +24,7 @@
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1071 | 0% | +0.8¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| Spain - Copa del Rey | 895 | 0% | +1.7¢ | 1% | 1,090 | 4 | +6.6¢ | – |
+| Spain - Copa del Rey | 895 | 0% | +1.7¢ | 1% | 1,090 | 4 | +6.6¢ | $+6.87 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 807 | 0% | +0.5¢ | 0% | 6,311 | 0 | – | – |
@@ -112,7 +112,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 15:08 | Julia Riera vs Justina Gonzalez Daniele (WTA 125k Quito - R1) | YES Justina Maria Gonzalez Daniele | 0.05 | 0.09 | +3.2¢ | +3.5¢ | lost $-20.80 |
 | 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
 | 12-01 11:28 | Pohronie vs Slovan Bratislava (Slovakia - Cup) | NO Slovan Bratislava | 0.23 | 0.27 | +3.1¢ | +14.8¢ | – |
-| 12-01 11:07 | Reus Reddis vs Racing Santander (Spain - Copa del Rey) | NO Santander | 0.31 | 0.36 | +3.4¢ | +8.7¢ | – |
+| 12-01 11:07 | Reus Reddis vs Racing Santander (Spain - Copa del Rey) | NO Santander | 0.31 | 0.36 | +3.4¢ | +8.7¢ | won $+0.00 |
 | 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | +1.3¢ | – |
 | 12-01 10:03 | Marie Vogt vs Camila Romero (WTA 125k Quito - R1) | YES Camila Romero | 0.09 | 0.13 | +3.2¢ | +3.7¢ | – |
 | 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | +4.3¢ | lost $+0.00 |
