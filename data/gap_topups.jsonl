@@ -58,3 +58,4 @@
 {"ts":"2026-12-01T21:29:46+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","side":"yes","fair":0.7337,"n":9,"spent":6.03,"cost":6.17,"avg":0.67,"levels":[[0.67,9]]}
 {"ts":"2026-12-01T21:30:49+00:00","ticker":"KXITFWMATCH-26DEC02DEKSED-SED","side":"yes","fair":0.5223,"n":5,"spent":2.15,"cost":2.24,"avg":0.43,"levels":[[0.43,5]]}
 {"ts":"2026-12-01T21:39:22+00:00","ticker":"KXITFWMATCH-26DEC02DEKSED-SED","side":"yes","fair":0.5223,"n":1,"spent":0.45,"cost":0.47,"avg":0.45,"levels":[[0.45,1]]}
+{"ts":"2026-12-01T21:45:22+00:00","ticker":"KXITFWMATCH-26DEC02DEKSED-SED","side":"yes","fair":0.5223,"n":4,"spent":1.88,"cost":1.95,"avg":0.47,"levels":[[0.47,4]]}
