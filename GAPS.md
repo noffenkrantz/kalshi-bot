@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6389 snapshots from 2026-11-25 16:44 to 2026-12-01 14:13 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6399 snapshots from 2026-11-25 16:44 to 2026-12-01 14:25 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-71,135 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.7% could be bought at a 3¢+ edge after fees.
+71,148 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.8% could be bought at a 3¢+ edge after fees.
 
 137 simulated bets so far; 137 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 86. 108 have settled: 49 won, simulated profit $-270.86 on $2,424 staked.
 
@@ -14,14 +14,14 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4390 | 22% | +2.1¢ | 5% | 480 | 4 | +7.0¢ | $-2.79 |
+| NCAA | 4394 | 22% | +2.1¢ | 5% | 481 | 4 | +6.9¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2208 | 0% | +0.8¢ | 1% | 2,118 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2081 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1825 | 0% | +0.7¢ | 1% | 34,571 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1464 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1395 | 0% | +0.5¢ | 0% | 6 | 0 | – | – |
-| France - Ligue Magnus | 1254 | 51% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1260 | 51% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1027 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -39,7 +39,7 @@
 | Brazil - Serie A | 657 | 0% | +0.4¢ | 0% | 309 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Spain - Copa del Rey | 646 | 0% | +1.6¢ | 0% | 518 | 3 | +6.3¢ | – |
+| Spain - Copa del Rey | 648 | 0% | +1.6¢ | 0% | 530 | 3 | +6.3¢ | – |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
@@ -81,8 +81,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 954 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
-| NCAA | 69 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.2¢ | 14% |
+| All | 958 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| NCAA | 72 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.2¢ | 14% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 58 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.2¢ | 2.1¢ | 2.0¢ | 19% |
 | Finland - SM Liiga | 31 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.1¢ | 1.3¢ | 19% |
@@ -115,13 +115,13 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 07:11 | Ares Teixido Garcia vs Alba Maria Coromina Boluda (ITF Women Melilla - R1) | YES Ares Teixido Garcia | 0.30 | 0.35 | +3.1¢ | +4.6¢ | won $+0.00 |
 | 12-01 06:45 | Wales vs Norway (FIFA - World Cup Qualifiers Europe Women) | NO Norway | 0.34 | 0.39 | +3.2¢ | +3.8¢ | – |
 | 12-01 06:22 | Georgina Hays vs Klara Blazkova (ITF Women Lousada - R1) | YES Klara Blazkova | 0.52 | 0.58 | +4.0¢ | +5.8¢ | won $+0.00 |
-| 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +4.9¢ | – |
+| 12-01 05:03 | Temple vs Villanova (NCAA) | YES Villanova | 0.74 | 0.79 | +3.6¢ | +4.8¢ | – |
 | 12-01 04:07 | Almere City vs VVSB Noordwijkerhout (Netherlands - Cup) | NO Reg Time: Almere | 0.09 | 0.13 | +3.8¢ | +4.6¢ | – |
 | 12-01 03:49 | Numancia vs Athletic Bilbao (Spain - Copa del Rey) | NO Bilbao | 0.25 | 0.29 | +3.0¢ | +7.1¢ | – |
 | 12-01 03:15 | Leonardo Borrelli vs Jordan Hasson (ITF Men Heraklion - R1) | NO Jordan Hasson | 0.35 | 0.40 | +3.2¢ | -0.9¢ | – |
 | 12-01 02:10 | Angers vs HC Amiens Somme (France - Ligue Magnus) | NO Angers Ducs | 0.22 | 0.28 | +4.7¢ | +5.9¢ | – |
 | 12-01 02:09 | Rouen Dragons vs Marseille (France - Ligue Magnus) | YES Spartiates de Marseille | 0.16 | 0.25 | +8.4¢ | +9.4¢ | – |
-| 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.1¢ | – |
+| 12-01 02:09 | Bordeaux GHC vs HC Briancon (France - Ligue Magnus) | YES HC Briancon | 0.16 | 0.25 | +8.6¢ | +9.3¢ | – |
 | 12-01 01:45 | Philip Henning vs Petros Tsitsipas (ATP Challenger Hersonissos - R1) | YES Petros Tsitsipas | 0.05 | 0.09 | +3.3¢ | +4.1¢ | – |
 | 12-01 00:57 | NAC Breda vs Genemuiden (Netherlands - Cup) | NO Reg Time: Breda | 0.18 | 0.23 | +3.5¢ | +3.7¢ | – |
 | 12-01 00:02 | Patrick Schoen vs Luka Talan Lopatic (ATP Challenger Chisinau - R1) | YES Luka Talan Lopatic | 0.16 | 0.21 | +4.2¢ | +5.5¢ | won $+0.00 |
