@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 5838 snapshots from 2026-11-25 16:44 to 2026-12-01 08:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 5846 snapshots from 2026-11-25 16:44 to 2026-12-01 08:10 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-66,225 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.5% could be bought at a 3¢+ edge after fees.
+66,241 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.1¢ from Pinnacle's fair price on average, and 1.6% could be bought at a 3¢+ edge after fees.
 
-127 simulated bets so far; 126 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 99 of them and Pinnacle moved toward Kalshi's after 76. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
+128 simulated bets so far; 126 have a closing price. Average edge when placed +4.1¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 99 of them and Pinnacle moved toward Kalshi's after 76. 100 have settled: 45 won, simulated profit $-221.06 on $2,274 staked.
 
 ## By league
 
@@ -22,8 +22,8 @@
 | England - League 2 | 1233 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1164 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Russia - Kontinental Hockey League | 985 | 1% | +0.8¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
+| France - Ligue Magnus | 957 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| France - Ligue Magnus | 948 | 42% | +2.9¢ | 10% | 0 | 7 | +6.7¢ | $-69.08 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | England - Premier League | 771 | 0% | +0.5¢ | 0% | 5,766 | 0 | – | – |
@@ -70,7 +70,7 @@
 | Hungary - NB 1 | 435 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Portugal - Liga 2 | 414 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Czech Republic - FNL | 414 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
-| ITF Women Heraklion - R1 | 397 | 0% | +1.6¢ | 1% | 491 | 2 | +3.4¢ | $+14.76 |
+| ITF Women Heraklion - R1 | 398 | 0% | +1.7¢ | 2% | 491 | 3 | +3.4¢ | $+14.76 |
 | Bulgaria - First League | 382 | 0% | +0.8¢ | 3% | 0 | 1 | +3.0¢ | – |
 | ATP Challenger Chisinau - Qualifiers | 379 | 0% | +1.9¢ | 5% | 468 | 2 | +6.3¢ | $-22.31 |
 | Croatia - HNL | 366 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-01 08:10 | Beatris Spasova vs Krystyna Pochtovyk (ITF Women Heraklion - R1) | NO Beatris Spasova | 0.40 | 0.46 | +4.7¢ | – | – |
 | 12-01 07:45 | Tristan Mccormick vs Mitchell Sheldon (ITF Men Port St. Lucie - R1) | YES Tristan McCormick | 0.61 | 0.67 | +4.1¢ | +5.7¢ | – |
 | 12-01 07:25 | Baotong Xu vs Gabriela Ce (ITF Women Punta Cana - R1) | YES Baotong Xu | 0.06 | 0.10 | +3.9¢ | – | – |
 | 12-01 07:12 | Agnese Gentili vs Lisa Zaar (ITF Women Selva Gardena - R1) | YES Agnese Gentili | 0.12 | 0.18 | +5.2¢ | +5.9¢ | – |
@@ -118,7 +119,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 00:01 | Francesca Gandolfi vs Celia Cervino Ruiz (ITF Women Selva Gardena - R1) | YES Celia Cervino Ruiz | 0.70 | 0.75 | +3.3¢ | +0.2¢ | – |
 | 11-30 23:43 | Nongshim RedForce vs Not Outdone Anywhere (Valorant - Pacific Kickoff: Korea Qualifier) | NO Nongshim RedForce | 0.12 | 0.17 | +4.6¢ | +2.9¢ | – |
 | 11-30 23:18 | Mia Chudejova vs Noa Krznaric (ITF Women Heraklion - R1) | YES Mia Chudejova | 0.58 | 0.64 | +4.1¢ | +1.5¢ | – |
-| 11-30 22:59 | Vincent Dullinger vs Thomas Kostka (ITF Men Heraklion - R1) | YES Vincent Dullinger | 0.49 | 0.55 | +3.9¢ | +5.6¢ | – |
+| 11-30 22:59 | Vincent Dullinger vs Thomas Kostka (ITF Men Heraklion - R1) | YES Vincent Dullinger | 0.49 | 0.55 | +3.9¢ | +5.7¢ | – |
 | 11-30 22:42 | Detroit Pistons vs Denver Nuggets (NBA) | NO Detroit | 0.39 | 0.44 | +3.4¢ | -3.6¢ | lost $-104.11 |
 | 11-30 20:36 | Antequera vs Levante (Spain - Copa del Rey) | NO Levante | 0.41 | 0.46 | +3.1¢ | +6.8¢ | – |
 | 11-30 20:31 | Hugo Palacios Plaza vs Eudald Gonzalez (ITF Men Madrid - R1) | YES Hugo Palacios Plaza | 0.15 | 0.20 | +3.9¢ | +2.8¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 11-30 16:15 | CSKA Moscow vs Shanghai Dragons (Russia - Kontinental Hockey League) | YES Shanghai Dragons | 0.19 | 0.23 | +3.3¢ | +4.2¢ | won $+0.00 |
 | 11-30 16:15 | Slovenia vs Netherlands (FIFA - World Cup Qualifiers Europe Women) | NO Netherlands | 0.21 | 0.26 | +3.5¢ | +3.4¢ | – |
 | 11-30 15:30 | Shakhtar Donetsk vs Bukovyna Chernivtsi (Ukraine - Premier League) | NO Shakhtar | 0.24 | 0.29 | +3.6¢ | +3.7¢ | won $+3.73 |
-| 11-30 14:59 | Hungary vs Slovenia (FIBA - World Cup Europe Qualification) | YES Slovenia | 0.42 | 0.48 | +4.6¢ | +6.2¢ | won $+0.00 |

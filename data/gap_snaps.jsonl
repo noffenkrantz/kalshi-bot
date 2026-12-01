@@ -66223,3 +66223,19 @@
 {"ts":"2026-12-01T08:03:57+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6441,"bid":0.6,"ask":0.62,"vol24":2558}
 {"ts":"2026-12-01T08:04:29+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.19,"ask":0.28,"vol24":0}
 {"ts":"2026-12-01T08:05:01+00:00","ticker":"KXLIGMAGGAME-26DEC011430AMIANG-ANG","league":"France - Ligue Magnus","fair":0.7211,"bid":0.67,"ask":0.75,"vol24":3}
+{"ts":"2026-12-01T08:05:38+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.2,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:05:38+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.15,"ask":0.29,"vol24":0}
+{"ts":"2026-12-01T08:06:10+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:06:10+00:00","ticker":"KXLIGMAGGAME-26DEC011415BRIBOR-BRI","league":"France - Ligue Magnus","fair":0.2549,"bid":0.16,"ask":0.28,"vol24":0}
+{"ts":"2026-12-01T08:06:10+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.62,"ask":0.63,"vol24":962}
+{"ts":"2026-12-01T08:06:40+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T08:08:13+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.19,"ask":0.28,"vol24":120}
+{"ts":"2026-12-01T08:08:13+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.179,"bid":0.13,"ask":0.16,"vol24":321}
+{"ts":"2026-12-01T08:08:45+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T08:08:45+00:00","ticker":"KXITFMATCH-26DEC01MCCSHE-MCC","league":"ITF Men Port St. Lucie - R1","fair":0.6672,"bid":0.61,"ask":0.62,"vol24":962}
+{"ts":"2026-12-01T08:09:47+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.18,"ask":0.3,"vol24":120}
+{"ts":"2026-12-01T08:09:47+00:00","ticker":"KXITFWMATCH-26DEC01GENZAA-GEN","league":"ITF Women Selva Gardena - R1","fair":0.179,"bid":0.14,"ask":0.16,"vol24":321}
+{"ts":"2026-12-01T08:10:20+00:00","ticker":"KXLIGMAGGAME-26DEC011400MARROU-MAR","league":"France - Ligue Magnus","fair":0.2564,"bid":0.17,"ask":0.29,"vol24":120}
+{"ts":"2026-12-01T08:10:58+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5471,"bid":0.53,"ask":0.54,"vol24":1083}
+{"ts":"2026-12-01T08:10:58+00:00","ticker":"KXITFWMATCH-26DEC01SPAPOC-SPA","league":"ITF Women Heraklion - R1","fair":0.5363,"bid":0.6,"ask":0.61,"vol24":423}
+{"ts":"2026-12-01T08:10:58+00:00","ticker":"KXITFWMATCH-26DEC01HAYBLA-BLA","league":"ITF Women Lousada - R1","fair":0.5775,"bid":0.57,"ask":0.58,"vol24":214}
