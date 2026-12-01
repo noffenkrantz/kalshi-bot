@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 6497 snapshots from 2026-11-25 16:44 to 2026-12-01 15:17 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 6509 snapshots from 2026-11-25 16:44 to 2026-12-01 15:27 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-71,804 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.8% could be bought at a 3¢+ edge after fees.
+71,824 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 1.8% could be bought at a 3¢+ edge after fees.
 
-138 simulated bets so far; 138 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 85. 109 have settled: 49 won, simulated profit $-271.25 on $2,424 staked.
+138 simulated bets so far; 138 have a closing price. Average edge when placed +4.0¢; average closing value +4.2¢ per contract. Kalshi moved toward Pinnacle's price after 112 of them and Pinnacle moved toward Kalshi's after 85. 109 have settled: 49 won, simulated profit $-271.25 on $2,424 staked.
 
 ## By league
 
@@ -14,14 +14,14 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 4485 | 21% | +2.2¢ | 6% | 515 | 4 | +6.9¢ | $-2.79 |
+| NCAA | 4491 | 21% | +2.2¢ | 6% | 517 | 4 | +6.9¢ | $-2.79 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | NHL | 2226 | 0% | +0.8¢ | 1% | 2,139 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2089 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | NBA | 1841 | 0% | +0.7¢ | 1% | 34,375 | 7 | +0.2¢ | $+91.75 |
 | England - League 2 | 1497 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1428 | 0% | +0.5¢ | 0% | 7 | 0 | – | – |
-| France - Ligue Magnus | 1280 | 52% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
+| France - Ligue Magnus | 1285 | 52% | +2.8¢ | 9% | 0 | 7 | +6.6¢ | $-69.08 |
 | Russia - Kontinental Hockey League | 1033 | 0% | +0.8¢ | 0% | 3 | 1 | +4.2¢ | $+0.00 |
 | Australia - WNBL | 957 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -61,7 +61,7 @@
 | Serbia - Super Liga | 511 | 0% | +1.6¢ | 1% | 3 | 2 | +4.6¢ | $-93.23 |
 | USA - Major League Soccer | 510 | 0% | +0.6¢ | 0% | 1,336 | 0 | – | – |
 | Czech Republic - First Liga | 510 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| FIFA - World Cup Qualifiers Europe Women | 504 | 0% | +1.6¢ | 6% | 425 | 2 | +4.3¢ | – |
+| FIFA - World Cup Qualifiers Europe Women | 509 | 0% | +1.6¢ | 6% | 425 | 2 | +4.3¢ | – |
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Paraguay - Division Profesional | 474 | 0% | +1.4¢ | 8% | 49 | 1 | +4.6¢ | $+0.00 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 969 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 970 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 74 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 14% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 58 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.2¢ | 2.1¢ | 2.0¢ | 19% |
