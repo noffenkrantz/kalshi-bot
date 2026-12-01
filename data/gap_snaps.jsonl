@@ -76363,3 +76363,5 @@
 {"ts":"2026-12-01T22:36:37+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7168,"bid":0.68,"ask":0.69,"vol24":694}
 {"ts":"2026-12-01T22:37:25+00:00","ticker":"KXDOTA2GAME-26DEC020600HULTY-HUL","league":"Dota 2 - DreamLeague","fair":0.1019,"bid":0.05,"ask":0.06,"vol24":340}
 {"ts":"2026-12-01T22:38:13+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.43,"ask":0.46,"vol24":692}
+{"ts":"2026-12-01T22:41:55+00:00","ticker":"KXITFMATCH-26DEC02NOCFON-NOC","league":"ITF Men Madrid - R1","fair":0.6575,"bid":0.62,"ask":0.65,"vol24":550}
+{"ts":"2026-12-01T22:43:21+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0952,"bid":0.05,"ask":0.06,"vol24":124}
