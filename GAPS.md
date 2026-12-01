@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7032 snapshots from 2026-11-25 16:44 to 2026-12-01 20:19 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7033 snapshots from 2026-11-25 16:44 to 2026-12-01 20:19 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-74,979 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
+74,980 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.1% could be bought at a 3¢+ edge after fees.
 
-148 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 118 have settled: 52 won, simulated profit $-382.14 on $2,547 staked.
+148 simulated bets so far; 148 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 110 of them and Pinnacle moved toward Kalshi's after 91. 119 have settled: 52 won, simulated profit $-384.73 on $2,550 staked.
 
 ## By league
 
@@ -27,7 +27,7 @@
 | Spain - Copa del Rey | 923 | 0% | +1.7¢ | 1% | 982 | 4 | +6.6¢ | $+6.87 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Bolivia - Primera Division | 829 | 0% | +1.9¢ | 2% | 297 | 5 | +3.5¢ | $-171.22 |
+| Bolivia - Primera Division | 830 | 0% | +1.9¢ | 2% | 302 | 5 | +3.3¢ | $-171.22 |
 | England - Premier League | 819 | 0% | +0.5¢ | 0% | 6,206 | 0 | – | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1056 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1057 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 75 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Bolivia - Primera Division | 59 | 3.7 pts | 3.5¢ | 2.8¢ | 2.2¢ | 2.1¢ | 2.1¢ | 2.0¢ | 19% |
@@ -91,8 +91,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | NBA | 30 | 3.0 pts | 1.5¢ | 1.5¢ | 1.5¢ | 1.3¢ | 1.2¢ | 0.8¢ | 33% |
 | Israel - National League | 23 | 3.5 pts | 15.5¢ | 15.5¢ | 16.2¢ | 16.0¢ | 14.9¢ | 15.2¢ | 9% |
 | England - League 2 | 21 | 2.4 pts | 1.7¢ | 1.3¢ | 1.0¢ | 1.0¢ | 0.9¢ | 1.0¢ | 33% |
+| AFC - Champions League 2 | 19 | 3.4 pts | 3.0¢ | 3.1¢ | 4.5¢ | 4.7¢ | 4.9¢ | 4.8¢ | 16% |
 | France - Ligue Magnus | 19 | 3.5 pts | 4.5¢ | 4.5¢ | 4.2¢ | 4.0¢ | 3.5¢ | 4.9¢ | 11% |
-| AFC - Champions League 2 | 18 | 3.5 pts | 3.2¢ | 3.3¢ | 4.8¢ | 4.9¢ | 5.1¢ | 5.0¢ | 11% |
 | FIFA - World Cup Qualifiers Europe Women | 18 | 2.9 pts | 2.3¢ | 1.6¢ | 1.3¢ | 1.4¢ | 1.4¢ | 1.5¢ | 50% |
 
 ## Latest simulated bets
@@ -113,8 +113,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
 | 12-01 11:28 | Pohronie vs Slovan Bratislava (Slovakia - Cup) | NO Slovan Bratislava | 0.23 | 0.27 | +3.1¢ | +14.8¢ | – |
 | 12-01 11:07 | Reus Reddis vs Racing Santander (Spain - Copa del Rey) | NO Santander | 0.31 | 0.36 | +3.4¢ | +8.7¢ | won $+0.00 |
-| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | -2.3¢ | – |
-| 12-01 10:03 | Marie Vogt vs Camila Romero (WTA 125k Quito - R1) | YES Camila Romero | 0.09 | 0.13 | +3.2¢ | +3.7¢ | – |
+| 12-01 10:37 | Real Potosi vs Universitario de Vinto (Bolivia - Primera Division) | NO Real Potosi | 0.33 | 0.41 | +6.2¢ | -3.3¢ | – |
+| 12-01 10:03 | Marie Vogt vs Camila Romero (WTA 125k Quito - R1) | YES Camila Romero | 0.09 | 0.13 | +3.2¢ | +3.7¢ | lost $-2.59 |
 | 12-01 09:20 | Facundo Mena vs Matteo Covato (ATP Challenger Bogota - R1) | NO Facundo Mena | 0.08 | 0.12 | +3.3¢ | +4.3¢ | lost $+0.00 |
 | 12-01 09:15 | Mell Elizabeth Reasco Gonzalez vs Alexandra Osborne (WTA 125k Quito - R1) | YES Alexandra Osborne | 0.08 | 0.12 | +3.8¢ | +3.2¢ | – |
 | 12-01 08:58 | Amsterdamsche vs Purmersteijn (Netherlands - Cup) | NO Reg Time: Amsterdamsche FC | 0.32 | 0.38 | +4.2¢ | -1.4¢ | – |
