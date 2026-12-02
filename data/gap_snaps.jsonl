@@ -87471,3 +87471,16 @@
 {"ts":"2026-12-02T11:39:11+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0884,"bid":0.05,"ask":0.07,"vol24":533}
 {"ts":"2026-12-02T11:39:11+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2325,"bid":0.14,"ask":0.19,"vol24":385}
 {"ts":"2026-12-02T11:39:11+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.5207,"bid":0.49,"ask":0.55,"vol24":1179}
+{"ts":"2026-12-02T11:39:44+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T11:40:15+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2325,"bid":0.12,"ask":0.19,"vol24":385}
+{"ts":"2026-12-02T11:40:48+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0884,"bid":0.05,"ask":0.08,"vol24":533}
+{"ts":"2026-12-02T11:40:48+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2325,"bid":0.13,"ask":0.19,"vol24":385}
+{"ts":"2026-12-02T11:40:54+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.5123,"bid":0.49,"ask":0.55,"vol24":1179}
+{"ts":"2026-12-02T11:41:21+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.2,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T11:41:21+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2325,"bid":0.14,"ask":0.19,"vol24":385}
+{"ts":"2026-12-02T11:41:21+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.5123,"bid":0.49,"ask":0.52,"vol24":1179}
+{"ts":"2026-12-02T11:41:54+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0899,"bid":0.06,"ask":0.08,"vol24":533}
+{"ts":"2026-12-02T11:41:54+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.5123,"bid":0.49,"ask":0.51,"vol24":1179}
+{"ts":"2026-12-02T11:42:54+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2325,"bid":0.15,"ask":0.19,"vol24":385}
+{"ts":"2026-12-02T11:42:54+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.5123,"bid":0.48,"ask":0.51,"vol24":1179}
+{"ts":"2026-12-02T11:43:27+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.19,"ask":0.22,"vol24":0}
