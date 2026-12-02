@@ -90946,3 +90946,14 @@
 {"ts":"2026-12-02T16:31:35+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2528,"bid":0.18,"ask":0.22,"vol24":0}
 {"ts":"2026-12-02T16:32:39+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.2104,"bid":0.18,"ask":0.2,"vol24":151}
 {"ts":"2026-12-02T16:33:08+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.2079,"bid":0.18,"ask":0.2,"vol24":151}
+{"ts":"2026-12-02T16:33:51+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6851,"bid":0.57,"ask":0.63,"vol24":5}
+{"ts":"2026-12-02T16:33:51+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2528,"bid":0.2,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T16:34:40+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0853,"bid":0.04,"ask":0.06,"vol24":842}
+{"ts":"2026-12-02T16:35:27+00:00","ticker":"KXITFMATCH-26DEC02DUSRAK-DUS","league":"ITF Men Tallahassee - R1","fair":0.7766,"bid":0.77,"ask":0.79,"vol24":1992}
+{"ts":"2026-12-02T16:36:02+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0859,"bid":0.04,"ask":0.06,"vol24":842}
+{"ts":"2026-12-02T16:40:13+00:00","ticker":"KXITFMATCH-26DEC02DUSRAK-DUS","league":"ITF Men Tallahassee - R1","fair":0.7766,"bid":0.77,"ask":0.78,"vol24":1992}
+{"ts":"2026-12-02T16:41:18+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0891,"bid":0.04,"ask":0.06,"vol24":842}
+{"ts":"2026-12-02T16:41:18+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4878,"bid":0.46,"ask":0.48,"vol24":1425}
+{"ts":"2026-12-02T16:41:34+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.1906,"bid":0.18,"ask":0.2,"vol24":151}
+{"ts":"2026-12-02T16:41:53+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.1906,"bid":0.18,"ask":0.19,"vol24":151}
+{"ts":"2026-12-02T16:41:53+00:00","ticker":"KXWEUROLEAGUEGAME-26DEC021400LUBBOU-LUB","league":"Europe - Euroleague Women","fair":0.0875,"bid":0.04,"ask":0.05,"vol24":0}
