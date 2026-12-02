@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8254 snapshots from 2026-11-25 16:44 to 2026-12-02 11:47 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8270 snapshots from 2026-11-25 16:44 to 2026-12-02 11:58 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-87,501 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
+87,523 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
 178 simulated bets so far; 177 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 126 of them and Pinnacle moved toward Kalshi's after 116. 139 have settled: 56 won, simulated profit $-539.13 on $3,182 staked.
 
@@ -32,7 +32,7 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | Spain - La Liga | 810 | 0% | +0.7¢ | 0% | 10,079 | 0 | – | – |
-| ITF Men Heraklion - R1 | 773 | 1% | +1.4¢ | 0% | 824 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 774 | 1% | +1.4¢ | 0% | 825 | 2 | +2.6¢ | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
@@ -58,10 +58,10 @@
 | USA - Major League Soccer | 567 | 0% | +0.6¢ | 0% | 1,009 | 0 | – | – |
 | Czech Republic - First Liga | 564 | 0% | +0.6¢ | 0% | 1 | 0 | – | – |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| ITF Women Heraklion - R2 | 553 | 0% | +1.7¢ | 2% | 52 | 3 | +2.5¢ | $-33.64 |
 | AFC - Champions League Elite | 552 | 0% | +1.0¢ | 0% | 568 | 0 | – | – |
+| ITF Men Madrid - R1 | 549 | 0% | +1.8¢ | 2% | 102 | 3 | +2.1¢ | $-3.02 |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
-| ITF Women Heraklion - R2 | 548 | 0% | +1.7¢ | 2% | 52 | 3 | +2.5¢ | $-33.64 |
-| ITF Men Madrid - R1 | 547 | 0% | +1.8¢ | 2% | 102 | 3 | +2.7¢ | $-3.02 |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
@@ -127,5 +127,5 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +2.8¢ | – |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +5.4¢ | – |
 | 12-01 21:21 | Rikke De Koning vs Anna Sedysheva (ITF Women Sharm El Sheikh - R1) | YES Anna Sedysheva | 0.44 | 0.52 | +6.5¢ | +8.2¢ | – |
-| 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +3.6¢ | – |
+| 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +2.0¢ | – |
 | 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | +5.2¢ | – |
