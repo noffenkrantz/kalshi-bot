@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8346 snapshots from 2026-11-25 16:44 to 2026-12-02 12:54 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8351 snapshots from 2026-11-25 16:44 to 2026-12-02 12:58 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-88,286 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
+88,291 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
-178 simulated bets so far; 178 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 127 of them and Pinnacle moved toward Kalshi's after 116. 142 have settled: 56 won, simulated profit $-664.93 on $3,308 staked.
+179 simulated bets so far; 178 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 127 of them and Pinnacle moved toward Kalshi's after 116. 142 have settled: 56 won, simulated profit $-664.93 on $3,308 staked.
 
 ## By league
 
@@ -28,7 +28,7 @@
 | Bolivia - Primera Division | 1027 | 0% | +1.9¢ | 2% | 317 | 6 | +3.8¢ | $-171.22 |
 | Brazil - Serie A | 1017 | 0% | +0.5¢ | 0% | 321 | 0 | – | – |
 | Australia - WNBL | 965 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
-| Finland - SM Liiga | 934 | 4% | +0.9¢ | 0% | 0 | 0 | – | – |
+| Finland - SM Liiga | 935 | 4% | +0.9¢ | 0% | 0 | 1 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | Spain - La Liga | 816 | 0% | +0.7¢ | 0% | 10,533 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | – | – |
 | 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | +6.6¢ | – |
 | 12-02 10:32 | Aris Thessaloniki vs Panserraikos (Greece - Cup) | NO Aris Thessaloniki | 0.12 | 0.16 | +3.5¢ | +5.1¢ | – |
 | 12-02 10:09 | Michal Milko vs Matthew William Donald (ATP Challenger Trnava - R1) | NO Matthew William Donald | 0.05 | 0.09 | +3.9¢ | +4.2¢ | lost $-106.60 |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +5.4¢ | – |
 | 12-01 21:21 | Rikke De Koning vs Anna Sedysheva (ITF Women Sharm El Sheikh - R1) | YES Anna Sedysheva | 0.44 | 0.52 | +6.5¢ | +8.2¢ | – |
 | 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +2.0¢ | – |
-| 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | +5.2¢ | – |
