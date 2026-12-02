@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8748 snapshots from 2026-11-25 16:44 to 2026-12-02 19:34 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8752 snapshots from 2026-11-25 16:44 to 2026-12-02 19:37 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-92,362 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+92,367 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-187 simulated bets so far; 186 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 133 of them and Pinnacle moved toward Kalshi's after 121. 163 have settled: 60 won, simulated profit $-527.89 on $3,651 staked.
+187 simulated bets so far; 187 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 133 of them and Pinnacle moved toward Kalshi's after 121. 164 have settled: 60 won, simulated profit $-536.02 on $3,659 staked.
 
 ## By league
 
@@ -33,7 +33,7 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 852 | 0% | +0.7¢ | 0% | 12,654 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Netherlands - Cup | 783 | 0% | +2.8¢ | 20% | 70 | 4 | +2.0¢ | $+98.23 |
+| Netherlands - Cup | 783 | 0% | +2.8¢ | 20% | 70 | 4 | +2.0¢ | $+90.10 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $-0.70 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,11 +81,11 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1333 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1335 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 85 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
-| Spain - Copa del Rey | 56 | 2.7 pts | 2.4¢ | 2.1¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.4¢ | 29% |
+| Spain - Copa del Rey | 58 | 2.8 pts | 2.4¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.5¢ | 1.5¢ | 29% |
 | Finland - SM Liiga | 48 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
 | NBA | 37 | 3.2 pts | 1.8¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 0.8¢ | 30% |
 | USA - American Hockey League | 32 | 3.0 pts | 3.4¢ | 3.1¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 12% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-02 19:34 | Aguilas de Mexicali vs Jaguares de Nayarit (Mexican Pacific League) | YES Aguilas de Mexicali | 0.35 | 0.41 | +4.5¢ | – | – |
+| 12-02 19:34 | Aguilas de Mexicali vs Jaguares de Nayarit (Mexican Pacific League) | YES Aguilas de Mexicali | 0.35 | 0.41 | +4.5¢ | +6.1¢ | – |
 | 12-02 19:30 | Rayo Majadahonda vs Mallorca (Spain - Copa del Rey) | YES Tie | 0.28 | 0.33 | +3.2¢ | +4.6¢ | – |
 | 12-02 19:24 | QoR vs Oafs (Valorant - Americas Kickoff: NA Qualifier) | NO Oafs | 0.34 | 0.40 | +4.4¢ | +1.5¢ | – |
 | 12-02 18:00 | Detroit Pistons vs Memphis Grizzlies (NBA) | YES Memphis | 0.38 | 0.44 | +3.9¢ | +1.7¢ | – |
