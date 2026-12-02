@@ -94654,3 +94654,11 @@
 {"ts":"2026-12-02T23:39:04+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.3,"ask":0.48,"vol24":114}
 {"ts":"2026-12-02T23:40:07+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.31,"ask":0.48,"vol24":114}
 {"ts":"2026-12-02T23:41:10+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.32,"ask":0.48,"vol24":114}
+{"ts":"2026-12-02T23:44:20+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.6,"ask":0.65,"vol24":699}
+{"ts":"2026-12-02T23:44:20+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.34,"ask":0.48,"vol24":114}
+{"ts":"2026-12-02T23:44:51+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.35,"ask":0.48,"vol24":114}
+{"ts":"2026-12-02T23:46:24+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.2,"ask":0.47,"vol24":114}
+{"ts":"2026-12-02T23:46:54+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.68,"bid":0.6,"ask":0.64,"vol24":15}
+{"ts":"2026-12-02T23:49:56+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.68,"bid":0.6,"ask":0.65,"vol24":15}
+{"ts":"2026-12-02T23:49:56+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.2,"ask":0.46,"vol24":114}
+{"ts":"2026-12-02T23:49:56+00:00","ticker":"KXNBAGAME-26DEC02NYKMIL-NYK","league":"NBA","fair":0.7286,"bid":0.66,"ask":0.67,"vol24":59865}
