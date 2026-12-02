@@ -105,3 +105,5 @@
 {"ts":"2026-12-02T19:38:45+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","side":"yes","fair":0.4106,"n":1,"spent":0.33,"cost":0.35,"avg":0.33,"levels":[[0.33,1]]}
 {"ts":"2026-12-02T19:39:50+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","side":"yes","fair":0.4106,"n":89,"spent":28.57,"cost":29.93,"avg":0.321,"levels":[[0.32,80],[0.33,9]]}
 {"ts":"2026-12-02T19:40:51+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","side":"yes","fair":0.4106,"n":21,"spent":6.93,"cost":7.26,"avg":0.33,"levels":[[0.33,21]]}
+{"ts":"2026-12-02T20:09:33+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","side":"yes","fair":0.4106,"n":19,"spent":6.65,"cost":6.96,"avg":0.35,"levels":[[0.35,19]]}
+{"ts":"2026-12-02T20:11:09+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","side":"yes","fair":0.4106,"n":1,"spent":0.34,"cost":0.36,"avg":0.34,"levels":[[0.34,1]]}
