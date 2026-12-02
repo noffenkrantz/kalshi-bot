@@ -91432,3 +91432,6 @@
 {"ts":"2026-12-02T17:32:21+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.1055,"bid":0.07,"ask":0.08,"vol24":1889}
 {"ts":"2026-12-02T17:38:10+00:00","ticker":"KXITFMATCH-26DEC02DUSRAK-DUS","league":"ITF Men Tallahassee - R1","fair":0.7766,"bid":0.78,"ask":0.79,"vol24":2108}
 {"ts":"2026-12-02T17:42:48+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.1031,"bid":0.07,"ask":0.08,"vol24":1889}
+{"ts":"2026-12-02T17:47:08+00:00","ticker":"KXWEUROLEAGUEGAME-26DEC021400LUBBOU-LUB","league":"Europe - Euroleague Women","fair":0.0875,"bid":0.05,"ask":0.06,"vol24":19}
+{"ts":"2026-12-02T17:53:24+00:00","ticker":"KXDOTA2GAME-26DEC021300CHLIQUID-CH","league":"Dota 2 - DreamLeague","fair":0.129,"bid":0.08,"ask":0.09,"vol24":2171}
+{"ts":"2026-12-02T17:53:24+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6844,"bid":0.58,"ask":0.63,"vol24":5}
