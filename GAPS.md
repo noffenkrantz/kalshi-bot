@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7340 snapshots from 2026-11-25 16:44 to 2026-12-02 00:36 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7352 snapshots from 2026-11-25 16:44 to 2026-12-02 00:46 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-77,790 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+77,802 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.2¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-158 simulated bets so far; 157 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 114 of them and Pinnacle moved toward Kalshi's after 94. 132 have settled: 53 won, simulated profit $-494.42 on $2,869 staked.
+158 simulated bets so far; 157 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 114 of them and Pinnacle moved toward Kalshi's after 95. 132 have settled: 53 won, simulated profit $-494.42 on $2,869 staked.
 
 ## By league
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1084 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1086 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 76 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -107,9 +107,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.6¢ | – |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +3.1¢ | – |
 | 12-01 21:21 | Rikke De Koning vs Anna Sedysheva (ITF Women Sharm El Sheikh - R1) | YES Anna Sedysheva | 0.44 | 0.52 | +6.5¢ | +8.2¢ | – |
-| 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +4.8¢ | – |
+| 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +3.0¢ | – |
 | 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | +5.6¢ | – |
-| 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +3.9¢ | – |
+| 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +2.4¢ | – |
 | 12-01 19:36 | BC Prievidza vs BC Slovan Bratislava (Slovakia - Extraliga) | YES BC Slovan Bratislava | 0.41 | 0.48 | +5.5¢ | +7.2¢ | – |
 | 12-01 19:25 | Juan Sebastian Osorio vs Miguel Tobon (ATP Challenger Bogota - R1) | YES Juan Sebastian Osorio | 0.15 | 0.19 | +3.4¢ | +4.3¢ | lost $-105.85 |
 | 12-01 19:23 | Olga Bienzobas Fernandez vs Ginevra Parentini Vallega Montebruno (ITF Women Melilla - R1) | YES Ginevra Parentini Vallega Montebruno | 0.42 | 0.47 | +3.2¢ | +4.5¢ | – |
@@ -117,7 +117,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 18:49 | Extremadura vs Real Betis (Spain - Copa del Rey) | NO Real Betis | 0.24 | 0.29 | +3.3¢ | +4.8¢ | lost $+0.00 |
 | 12-01 18:49 | Claudia Ferrer Perez vs Nicole Gadient (ITF Women Lousada - R1) | YES Nicole Gadient | 0.28 | 0.36 | +6.1¢ | -1.4¢ | – |
 | 12-01 18:01 | Miami Heat vs Atlanta Hawks (NBA) | NO Miami | 0.42 | 0.47 | +3.0¢ | -1.0¢ | – |
-| 12-01 17:13 | Yandex vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.06 | 0.10 | +3.5¢ | +4.2¢ | – |
+| 12-01 17:13 | Yandex vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.06 | 0.10 | +3.5¢ | +4.7¢ | – |
 | 12-01 17:01 | BAKS vs Spectre (CS2 - CCT European Series 15) | NO Spectre Esports | 0.73 | 0.77 | +3.0¢ | +2.4¢ | lost $-98.19 |
 | 12-01 15:08 | Julia Riera vs Justina Gonzalez Daniele (WTA 125k Quito - R1) | YES Justina Maria Gonzalez Daniele | 0.05 | 0.09 | +3.2¢ | +3.5¢ | lost $-20.80 |
 | 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
