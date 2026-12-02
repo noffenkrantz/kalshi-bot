@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7714 snapshots from 2026-11-25 16:44 to 2026-12-02 05:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7728 snapshots from 2026-11-25 16:44 to 2026-12-02 05:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-82,115 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
+82,136 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
 
-168 simulated bets so far; 168 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 121 of them and Pinnacle moved toward Kalshi's after 105. 136 have settled: 55 won, simulated profit $-609.07 on $3,101 staked.
+169 simulated bets so far; 168 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 121 of them and Pinnacle moved toward Kalshi's after 106. 136 have settled: 55 won, simulated profit $-609.07 on $3,101 staked.
 
 ## By league
 
@@ -37,8 +37,8 @@
 | Korea Republic - K League 2 | 708 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
+| Netherlands - Cup | 661 | 0% | +2.8¢ | 20% | 48 | 4 | +2.0¢ | $+98.23 |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
-| Netherlands - Cup | 660 | 0% | +2.8¢ | 20% | 48 | 4 | +1.9¢ | $+98.23 |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
@@ -54,8 +54,8 @@
 | Czech Republic - Extraliga | 570 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
+| ITF Men Barueri - R1 | 546 | 1% | +2.4¢ | 4% | 81 | 3 | +2.2¢ | – |
 | Czech Republic - First Liga | 546 | 0% | +0.6¢ | 0% | 1 | 0 | – | – |
-| ITF Men Barueri - R1 | 545 | 1% | +2.4¢ | 4% | 81 | 3 | +2.2¢ | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
@@ -65,7 +65,7 @@
 | Netherlands - Eredivisie | 516 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
 | Serbia - Super Liga | 511 | 0% | +1.6¢ | 1% | 3 | 2 | +4.6¢ | $-93.23 |
-| ITF Men Heraklion - R1 | 498 | 0% | +1.6¢ | 0% | 448 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 499 | 0% | +1.6¢ | 0% | 448 | 2 | +2.6¢ | – |
 | Paraguay - Division Profesional | 495 | 0% | +1.3¢ | 8% | 41 | 1 | +4.6¢ | $+0.00 |
 | Colombia - Primera A | 489 | 0% | +0.5¢ | 0% | 544 | 0 | – | – |
 | ATP Challenger Hersonissos - R1 | 482 | 0% | +1.2¢ | 0% | 962 | 1 | +4.1¢ | $+0.00 |
@@ -99,8 +99,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-02 05:55 | OFI Crete vs Volos (Greece - Cup) | YES Volos | 0.23 | 0.28 | +3.8¢ | – | – |
 | 12-02 05:36 | Caxias Do Sul vs Unifacisa (Brazil - Novo Basquete Brasil) | YES Caxias Do Sul | 0.20 | 0.25 | +3.7¢ | +4.8¢ | – |
-| 12-02 04:25 | Gabrielle Leslie vs Micaela Pestana Gonzales (ITF Women Lima - R1) | YES Micaela Pestana Gonzales | 0.17 | 0.23 | +5.1¢ | +6.0¢ | – |
+| 12-02 04:25 | Gabrielle Leslie vs Micaela Pestana Gonzales (ITF Women Lima - R1) | YES Micaela Pestana Gonzales | 0.17 | 0.23 | +5.1¢ | +4.6¢ | – |
 | 12-02 04:07 | Patricia Georgiana Goina vs Carlota Martinez Cirez (ITF Women Heraklion - R2) | YES Patricia Georgiana Goina | 0.08 | 0.12 | +3.6¢ | +4.1¢ | – |
 | 12-02 03:47 | Notre Dame vs Vanderbilt (NCAA) | YES Vanderbilt | 0.63 | 0.72 | +7.5¢ | +6.6¢ | – |
 | 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -1.6¢ | – |
@@ -112,7 +113,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 00:16 | Anja Stankovic vs Noa Krznaric (ITF Women Heraklion - R2) | YES Noa Krznaric Uygungul | 0.08 | 0.12 | +3.3¢ | +3.3¢ | – |
 | 12-01 23:44 | Vasilisa Taranova vs Nahjime Dho (ITF Women Monastir - R1) | YES Nahjime Dho | 0.14 | 0.18 | +3.5¢ | +4.0¢ | – |
 | 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +5.1¢ | – |
-| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.0¢ | – |
+| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.3¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | +3.6¢ | – |
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.2¢ | – |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +3.1¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 18:49 | Claudia Ferrer Perez vs Nicole Gadient (ITF Women Lousada - R1) | YES Nicole Gadient | 0.28 | 0.36 | +6.1¢ | -1.4¢ | – |
 | 12-01 18:01 | Miami Heat vs Atlanta Hawks (NBA) | NO Miami | 0.42 | 0.47 | +3.0¢ | -1.0¢ | lost $-104.02 |
 | 12-01 17:13 | Yandex vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.06 | 0.10 | +3.5¢ | +4.5¢ | – |
-| 12-01 17:01 | BAKS vs Spectre (CS2 - CCT European Series 15) | NO Spectre Esports | 0.73 | 0.77 | +3.0¢ | +2.4¢ | lost $-98.19 |
