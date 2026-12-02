@@ -88933,3 +88933,38 @@
 {"ts":"2026-12-02T13:13:49+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC02KARMIN-KAR","league":"WTA 125k Angers - R16","fair":0.6796,"bid":0.7,"ask":0.71,"vol24":42922}
 {"ts":"2026-12-02T13:14:15+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.07,"ask":0.08,"vol24":376}
 {"ts":"2026-12-02T13:14:15+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:15:34+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.13,"vol24":297}
+{"ts":"2026-12-02T13:15:34+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.68,"vol24":2487}
+{"ts":"2026-12-02T13:16:04+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.07,"ask":0.09,"vol24":376}
+{"ts":"2026-12-02T13:16:04+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.67,"vol24":2487}
+{"ts":"2026-12-02T13:16:04+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:16:37+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4576,"bid":0.44,"ask":0.46,"vol24":20}
+{"ts":"2026-12-02T13:16:37+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.65,"ask":0.67,"vol24":2487}
+{"ts":"2026-12-02T13:16:37+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.13,"vol24":297}
+{"ts":"2026-12-02T13:17:11+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:17:45+00:00","ticker":"KXITFWMATCH-26DEC02KORSIE-KOR","league":"ITF Women Boca Raton - R1","fair":0.1634,"bid":0.13,"ask":0.16,"vol24":635}
+{"ts":"2026-12-02T13:17:45+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.13,"vol24":297}
+{"ts":"2026-12-02T13:18:52+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:19:24+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.13,"vol24":297}
+{"ts":"2026-12-02T13:19:32+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8344,"bid":0.87,"ask":0.88,"vol24":639}
+{"ts":"2026-12-02T13:19:59+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8344,"bid":0.86,"ask":0.87,"vol24":639}
+{"ts":"2026-12-02T13:20:31+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.226,"bid":0.21,"ask":0.22,"vol24":118}
+{"ts":"2026-12-02T13:20:31+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:21:25+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8292,"bid":0.86,"ask":0.87,"vol24":639}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.823,"bid":0.87,"ask":0.88,"vol24":639}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXITFMATCH-26DEC02BOCRAM-RAM","league":"ITF Men Lima - R1","fair":0.0909,"bid":0.05,"ask":0.06,"vol24":195}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4576,"bid":0.45,"ask":0.46,"vol24":20}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.66,"vol24":2365}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0859,"bid":0.05,"ask":0.06,"vol24":446}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.498,"bid":0.46,"ask":0.47,"vol24":1263}
+{"ts":"2026-12-02T13:22:09+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8384,"bid":0.86,"ask":0.87,"vol24":639}
+{"ts":"2026-12-02T13:22:17+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.07,"ask":0.1,"vol24":535}
+{"ts":"2026-12-02T13:22:17+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4576,"bid":0.44,"ask":0.46,"vol24":20}
+{"ts":"2026-12-02T13:22:17+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.22,"bid":0.11,"ask":0.15,"vol24":385}
+{"ts":"2026-12-02T13:22:17+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.65,"ask":0.67,"vol24":2365}
+{"ts":"2026-12-02T13:22:40+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8284,"bid":0.86,"ask":0.87,"vol24":639}
+{"ts":"2026-12-02T13:23:32+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8269,"bid":0.86,"ask":0.87,"vol24":639}
+{"ts":"2026-12-02T13:23:51+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.08,"ask":0.09,"vol24":535}
+{"ts":"2026-12-02T13:24:22+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.08,"ask":0.1,"vol24":535}
+{"ts":"2026-12-02T13:24:53+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1023,"bid":0.08,"ask":0.09,"vol24":535}
+{"ts":"2026-12-02T13:24:53+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8285,"bid":0.86,"ask":0.87,"vol24":639}
