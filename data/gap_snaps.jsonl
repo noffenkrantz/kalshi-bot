@@ -82996,3 +82996,32 @@
 {"ts":"2026-12-02T06:18:56+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.45,"ask":0.47,"vol24":20}
 {"ts":"2026-12-02T06:18:56+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.23,"ask":0.24,"vol24":562}
 {"ts":"2026-12-02T06:19:10+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5543,"bid":0.61,"ask":0.62,"vol24":38}
+{"ts":"2026-12-02T06:19:22+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5543,"bid":0.57,"ask":0.58,"vol24":38}
+{"ts":"2026-12-02T06:20:07+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5543,"bid":0.56,"ask":0.58,"vol24":38}
+{"ts":"2026-12-02T06:20:07+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.53,"ask":0.56,"vol24":842}
+{"ts":"2026-12-02T06:20:14+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5628,"bid":0.56,"ask":0.58,"vol24":38}
+{"ts":"2026-12-02T06:20:24+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6084,"bid":0.57,"ask":0.59,"vol24":38}
+{"ts":"2026-12-02T06:20:29+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6533,"bid":0.6,"ask":0.62,"vol24":38}
+{"ts":"2026-12-02T06:20:35+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6416,"bid":0.6,"ask":0.62,"vol24":38}
+{"ts":"2026-12-02T06:20:43+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6334,"bid":0.63,"ask":0.64,"vol24":38}
+{"ts":"2026-12-02T06:21:13+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2337,"bid":0.13,"ask":0.19,"vol24":319}
+{"ts":"2026-12-02T06:21:22+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6172,"bid":0.63,"ask":0.64,"vol24":38}
+{"ts":"2026-12-02T06:23:06+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6722,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:09+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6605,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:15+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6514,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:18+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6482,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:18+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.41,"ask":0.47,"vol24":20}
+{"ts":"2026-12-02T06:23:23+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6439,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:26+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6368,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:23:50+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.45,"ask":0.47,"vol24":20}
+{"ts":"2026-12-02T06:23:50+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6283,"bid":0.64,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:24:25+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6122,"bid":0.63,"ask":0.65,"vol24":38}
+{"ts":"2026-12-02T06:25:24+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.6122,"bid":0.63,"ask":0.64,"vol24":38}
+{"ts":"2026-12-02T06:25:56+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.53,"ask":0.55,"vol24":842}
+{"ts":"2026-12-02T06:26:26+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.53,"ask":0.56,"vol24":842}
+{"ts":"2026-12-02T06:26:26+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.18,"ask":0.21,"vol24":0}
+{"ts":"2026-12-02T06:26:26+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2337,"bid":0.18,"ask":0.19,"vol24":319}
+{"ts":"2026-12-02T06:27:59+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7069,"bid":0.63,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T06:28:32+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7069,"bid":0.65,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T06:28:32+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.17,"ask":0.21,"vol24":0}
+{"ts":"2026-12-02T06:28:32+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2337,"bid":0.12,"ask":0.19,"vol24":319}
