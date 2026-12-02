@@ -83082,3 +83082,15 @@
 {"ts":"2026-12-02T06:48:54+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1177,"bid":0.07,"ask":0.09,"vol24":117}
 {"ts":"2026-12-02T06:49:09+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5909,"bid":0.6,"ask":0.62,"vol24":749}
 {"ts":"2026-12-02T06:49:09+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.53,"ask":0.55,"vol24":859}
+{"ts":"2026-12-02T06:49:40+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0921,"bid":0.07,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T06:51:47+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1091,"bid":0.07,"ask":0.09,"vol24":19}
+{"ts":"2026-12-02T06:52:18+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5762,"bid":0.6,"ask":0.62,"vol24":749}
+{"ts":"2026-12-02T06:52:18+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7069,"bid":0.62,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T06:52:18+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1091,"bid":0.08,"ask":0.09,"vol24":19}
+{"ts":"2026-12-02T06:52:18+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5762,"bid":0.59,"ask":0.61,"vol24":749}
+{"ts":"2026-12-02T06:52:51+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7069,"bid":0.65,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T06:55:30+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.53,"ask":0.56,"vol24":859}
+{"ts":"2026-12-02T06:56:01+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.62,"ask":0.63,"vol24":1640}
+{"ts":"2026-12-02T06:56:33+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.54,"ask":0.56,"vol24":859}
+{"ts":"2026-12-02T06:58:08+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5518,"bid":0.54,"ask":0.55,"vol24":859}
+{"ts":"2026-12-02T06:59:11+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.23,"ask":0.24,"vol24":581}
