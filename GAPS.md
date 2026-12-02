@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8853 snapshots from 2026-11-25 16:44 to 2026-12-02 20:54 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8857 snapshots from 2026-11-25 16:44 to 2026-12-02 21:00 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-92,921 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+92,929 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-190 simulated bets so far; 189 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 135 of them and Pinnacle moved toward Kalshi's after 122. 169 have settled: 61 won, simulated profit $-612.40 on $3,787 staked.
+190 simulated bets so far; 189 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 136 of them and Pinnacle moved toward Kalshi's after 123. 170 have settled: 61 won, simulated profit $-613.74 on $3,789 staked.
 
 ## By league
 
@@ -17,7 +17,7 @@
 | NCAA | 6068 | 16% | +2.5¢ | 9% | 692 | 5 | +6.3¢ | $-29.92 |
 | NHL | 2508 | 0% | +0.7¢ | 1% | 2,561 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2477 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
-| NBA | 2401 | 0% | +1.0¢ | 3% | 36,660 | 10 | +1.1¢ | $-12.27 |
+| NBA | 2404 | 0% | +1.0¢ | 3% | 36,594 | 10 | +0.9¢ | $-12.27 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | Spain - Copa del Rey | 1730 | 0% | +1.4¢ | 0% | 328 | 5 | +6.2¢ | $+6.87 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -26,7 +26,7 @@
 | England - Premier League | 1383 | 0% | +0.5¢ | 0% | 7,319 | 0 | – | – |
 | Russia - Kontinental Hockey League | 1335 | 0% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1257 | 0% | +0.6¢ | 0% | 362 | 0 | – | – |
-| Bolivia - Primera Division | 1124 | 0% | +1.9¢ | 2% | 334 | 6 | +3.4¢ | $-171.22 |
+| Bolivia - Primera Division | 1125 | 0% | +1.9¢ | 2% | 339 | 6 | +3.4¢ | $-171.22 |
 | Finland - SM Liiga | 1023 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 981 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 900 | 1% | +1.3¢ | 0% | 840 | 2 | +2.6¢ | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1350 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.4¢ | 21% |
+| All | 1351 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
 | NCAA | 85 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 69 | 3.7 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 19% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -107,11 +107,11 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 19:24 | QoR vs Oafs (Valorant - Americas Kickoff: NA Qualifier) | NO Oafs | 0.34 | 0.40 | +4.4¢ | +1.5¢ | – |
 | 12-02 18:00 | Detroit Pistons vs Memphis Grizzlies (NBA) | YES Memphis | 0.38 | 0.44 | +3.9¢ | +2.6¢ | – |
 | 12-02 17:20 | Liquid vs CyberHero (Dota 2 - DreamLeague) | YES CyberHero | 0.09 | 0.13 | +3.9¢ | +3.9¢ | lost $-92.67 |
-| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +4.1¢ | – |
+| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +4.1¢ | lost $-1.34 |
 | 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | +4.6¢ | won $+310.84 |
 | 12-02 14:16 | Cukaricki vs Javor Ivanjica (Serbia - Cup) | NO Reg Time: Cukaricki | 0.45 | 0.50 | +3.3¢ | +3.4¢ | lost $+0.00 |
 | 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +2.8¢ | lost $-16.77 |
-| 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | +7.8¢ | – |
+| 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | +5.5¢ | – |
 | 12-02 10:32 | Aris Thessaloniki vs Panserraikos (Greece - Cup) | NO Aris Thessaloniki | 0.12 | 0.16 | +3.5¢ | +4.5¢ | lost $-29.18 |
 | 12-02 10:09 | Michal Milko vs Matthew William Donald (ATP Challenger Trnava - R1) | NO Matthew William Donald | 0.05 | 0.09 | +3.9¢ | +4.2¢ | lost $-106.60 |
 | 12-02 08:45 | Aurora vs PlayTime (Dota 2 - DreamLeague) | YES PlayTime | 0.12 | 0.18 | +4.9¢ | +0.7¢ | – |
