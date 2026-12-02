@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8287 snapshots from 2026-11-25 16:44 to 2026-12-02 12:07 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8307 snapshots from 2026-11-25 16:44 to 2026-12-02 12:18 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-87,558 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
+88,233 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
 178 simulated bets so far; 178 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 127 of them and Pinnacle moved toward Kalshi's after 116. 139 have settled: 56 won, simulated profit $-539.13 on $3,182 staked.
 
@@ -14,32 +14,32 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 5581 | 17% | +2.6¢ | 10% | 710 | 5 | +6.9¢ | $-29.92 |
-| NHL | 2454 | 0% | +0.8¢ | 1% | 2,446 | 1 | +4.1¢ | $+60.85 |
-| USA - American Hockey League | 2333 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
+| NCAA | 5619 | 17% | +2.6¢ | 10% | 703 | 5 | +6.9¢ | $-29.92 |
+| NHL | 2460 | 0% | +0.8¢ | 1% | 2,451 | 1 | +4.1¢ | $+60.85 |
+| USA - American Hockey League | 2349 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
-| NBA | 2119 | 0% | +0.7¢ | 1% | 39,218 | 9 | +0.8¢ | $-12.27 |
+| NBA | 2143 | 0% | +0.8¢ | 1% | 38,648 | 9 | +0.8¢ | $-12.27 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
+| Spain - Copa del Rey | 1499 | 0% | +1.4¢ | 0% | 328 | 4 | +6.6¢ | $+6.87 |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-70.23 |
-| Spain - Copa del Rey | 1463 | 0% | +1.4¢ | 0% | 328 | 4 | +6.6¢ | $+6.87 |
-| Russia - Kontinental Hockey League | 1263 | 0% | +0.9¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
-| England - Premier League | 1179 | 0% | +0.5¢ | 0% | 5,837 | 0 | – | – |
-| Bolivia - Primera Division | 1020 | 0% | +1.9¢ | 2% | 319 | 6 | +3.7¢ | $-171.22 |
-| Brazil - Serie A | 987 | 0% | +0.5¢ | 0% | 321 | 0 | – | – |
-| Australia - WNBL | 963 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
-| Finland - SM Liiga | 920 | 4% | +0.9¢ | 0% | 0 | 0 | – | – |
+| Russia - Kontinental Hockey League | 1275 | 0% | +0.9¢ | 0% | 1 | 1 | +4.2¢ | $+0.00 |
+| England - Premier League | 1203 | 0% | +0.5¢ | 0% | 5,913 | 0 | – | – |
+| Bolivia - Primera Division | 1026 | 0% | +1.9¢ | 2% | 315 | 6 | +3.7¢ | $-171.22 |
+| Brazil - Serie A | 1017 | 0% | +0.5¢ | 0% | 321 | 0 | – | – |
+| Australia - WNBL | 965 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
+| Finland - SM Liiga | 934 | 4% | +0.9¢ | 0% | 0 | 0 | – | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Spain - La Liga | 810 | 0% | +0.7¢ | 0% | 10,079 | 0 | – | – |
-| ITF Men Heraklion - R1 | 775 | 1% | +1.4¢ | 0% | 826 | 2 | +2.6¢ | – |
+| Spain - La Liga | 816 | 0% | +0.7¢ | 0% | 10,533 | 0 | – | – |
+| ITF Men Heraklion - R1 | 799 | 1% | +1.4¢ | 0% | 824 | 2 | +2.6¢ | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
+| ITF Men Barueri - R1 | 735 | 1% | +2.3¢ | 3% | 84 | 3 | +2.6¢ | – |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| ITF Men Barueri - R1 | 721 | 1% | +2.3¢ | 3% | 84 | 3 | +2.6¢ | – |
-| Netherlands - Cup | 706 | 0% | +2.8¢ | 21% | 48 | 4 | +1.5¢ | $+98.23 |
+| Netherlands - Cup | 712 | 0% | +2.8¢ | 21% | 49 | 4 | +1.5¢ | $+98.23 |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
-| ITF Men Santa Cruz - R1 | 678 | 1% | +1.9¢ | 3% | 728 | 2 | +3.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 688 | 1% | +1.9¢ | 2% | 660 | 2 | +3.2¢ | $+24.16 |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -50,29 +50,29 @@
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
+| ITF Women Heraklion - R2 | 594 | 0% | +1.8¢ | 2% | 114 | 3 | +2.5¢ | $-33.64 |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
-| Czech Republic - Extraliga | 582 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
-| ITF Women Melilla - R1 | 576 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+128.58 |
+| Czech Republic - Extraliga | 584 | 10% | +1.5¢ | 0% | 0 | 0 | – | – |
+| ITF Women Melilla - R1 | 580 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+128.58 |
 | FIFA - World Cup Qualifiers Europe Women | 574 | 0% | +1.7¢ | 6% | 504 | 2 | -0.3¢ | $-0.23 |
+| USA - Major League Soccer | 573 | 0% | +0.6¢ | 0% | 981 | 0 | – | – |
 | Norway - Eliteserien | 570 | 0% | +0.5¢ | 0% | 12 | 0 | – | – |
-| USA - Major League Soccer | 567 | 0% | +0.6¢ | 0% | 1,009 | 0 | – | – |
-| Czech Republic - First Liga | 564 | 0% | +0.6¢ | 0% | 1 | 0 | – | – |
-| ITF Women Heraklion - R2 | 563 | 0% | +1.7¢ | 2% | 90 | 3 | +2.5¢ | $-33.64 |
+| Czech Republic - First Liga | 567 | 0% | +0.6¢ | 0% | 1 | 0 | – | – |
+| ITF Men Madrid - R1 | 562 | 0% | +1.8¢ | 2% | 102 | 3 | +2.1¢ | $-3.02 |
 | Indonesia - Super League | 561 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
-| ITF Men Madrid - R1 | 553 | 0% | +1.8¢ | 2% | 102 | 3 | +2.1¢ | $-3.02 |
-| AFC - Champions League Elite | 552 | 0% | +1.0¢ | 0% | 568 | 0 | – | – |
+| AFC - Champions League Elite | 555 | 0% | +1.0¢ | 0% | 572 | 0 | – | – |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
+| ATP Challenger Hersonissos - R1 | 536 | 0% | +1.2¢ | 0% | 902 | 1 | +4.1¢ | $+0.00 |
+| Scotland - Premiership | 534 | 0% | +0.7¢ | 0% | 26 | 0 | – | – |
 | ITF Men Monastir - R1 | 532 | 0% | +1.6¢ | 1% | 32 | 2 | +7.7¢ | $-1.62 |
+| Colombia - Primera A | 531 | 0% | +0.5¢ | 0% | 544 | 0 | – | – |
 | France - Ligue 1 | 528 | 0% | +0.4¢ | 0% | 431 | 0 | – | – |
-| ATP Challenger Hersonissos - R1 | 528 | 0% | +1.2¢ | 0% | 918 | 1 | +4.1¢ | $+0.00 |
-| Colombia - Primera A | 525 | 0% | +0.5¢ | 0% | 544 | 0 | – | – |
-| Scotland - Premiership | 519 | 0% | +0.7¢ | 0% | 26 | 0 | – | – |
+| Paraguay - Division Profesional | 516 | 0% | +1.3¢ | 8% | 30 | 1 | +4.6¢ | $+0.00 |
 | Netherlands - Eredivisie | 516 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
 | Thailand - League 1 | 513 | 0% | +0.9¢ | 0% | 0 | 0 | – | – |
-| Paraguay - Division Profesional | 513 | 0% | +1.3¢ | 8% | 30 | 1 | +4.6¢ | $+0.00 |
 | Serbia - Super Liga | 511 | 0% | +1.6¢ | 1% | 3 | 2 | +4.6¢ | $-93.23 |
 
 ## How fast Kalshi follows Pinnacle (live mode)
@@ -105,7 +105,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 08:45 | Aurora vs PlayTime (Dota 2 - DreamLeague) | YES PlayTime | 0.12 | 0.18 | +4.9¢ | +2.8¢ | – |
 | 12-02 07:38 | Atromitos vs Nestos Chrysoupoli (Greece - Cup) | NO Atromitos Athinon | 0.10 | 0.14 | +3.3¢ | +2.7¢ | – |
 | 12-02 07:28 | Allegra Korpanec Davies vs Madison Sieg (ITF Women Boca Raton - R1) | YES Allegra Korpanec Davies | 0.13 | 0.17 | +3.5¢ | +4.0¢ | – |
-| 12-02 07:19 | Maximus Dussault vs Danial Rakhmatullayev (ITF Men Tallahassee - R1) | YES Maximus Dussault | 0.80 | 0.88 | +6.9¢ | -2.3¢ | – |
+| 12-02 07:19 | Maximus Dussault vs Danial Rakhmatullayev (ITF Men Tallahassee - R1) | YES Maximus Dussault | 0.80 | 0.88 | +6.9¢ | -2.1¢ | – |
 | 12-02 07:15 | Nuria Brancaccio vs Luisa Meyer Auf Der Heide (ITF Women Punta Cana - R1) | YES Luisa Meyer auf der Heide | 0.08 | 0.12 | +3.3¢ | +3.5¢ | – |
 | 12-02 06:19 | Oriente Petrolero vs Club Bolivar (Bolivia - Primera Division) | NO Bolivar | 0.39 | 0.45 | +3.9¢ | +3.6¢ | – |
 | 12-02 05:55 | OFI Crete vs Volos (Greece - Cup) | YES Volos | 0.23 | 0.28 | +3.8¢ | +1.6¢ | – |
