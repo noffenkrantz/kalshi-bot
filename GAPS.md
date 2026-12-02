@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8489 snapshots from 2026-11-25 16:44 to 2026-12-02 14:43 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8504 snapshots from 2026-11-25 16:44 to 2026-12-02 14:51 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-89,689 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
+89,714 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
-181 simulated bets so far; 180 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 127 of them and Pinnacle moved toward Kalshi's after 118. 147 have settled: 56 won, simulated profit $-702.04 on $3,345 staked.
+181 simulated bets so far; 181 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 128 of them and Pinnacle moved toward Kalshi's after 118. 149 have settled: 56 won, simulated profit $-704.34 on $3,347 staked.
 
 ## By league
 
@@ -30,7 +30,7 @@
 | Finland - SM Liiga | 970 | 4% | +0.9¢ | 0% | 0 | 1 | +4.9¢ | – |
 | Australia - WNBL | 969 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
-| ITF Men Heraklion - R1 | 864 | 1% | +1.3¢ | 0% | 840 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 865 | 1% | +1.3¢ | 0% | 841 | 2 | +2.6¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | Spain - La Liga | 828 | 0% | +0.7¢ | 0% | 11,146 | 0 | – | – |
 | ITF Men Barueri - R1 | 753 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | – |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | – | – |
+| 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | +4.6¢ | – |
 | 12-02 14:16 | Cukaricki vs Javor Ivanjica (Serbia - Cup) | NO Reg Time: Cukaricki | 0.45 | 0.50 | +3.3¢ | +3.4¢ | – |
 | 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +4.9¢ | – |
 | 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | +7.4¢ | – |
@@ -109,7 +109,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 07:38 | Atromitos vs Nestos Chrysoupoli (Greece - Cup) | NO Atromitos Athinon | 0.10 | 0.14 | +3.3¢ | +2.7¢ | – |
 | 12-02 07:28 | Allegra Korpanec Davies vs Madison Sieg (ITF Women Boca Raton - R1) | YES Allegra Korpanec Davies | 0.13 | 0.17 | +3.5¢ | +3.3¢ | – |
 | 12-02 07:19 | Maximus Dussault vs Danial Rakhmatullayev (ITF Men Tallahassee - R1) | YES Maximus Dussault | 0.80 | 0.88 | +6.9¢ | -2.3¢ | – |
-| 12-02 07:15 | Nuria Brancaccio vs Luisa Meyer Auf Der Heide (ITF Women Punta Cana - R1) | YES Luisa Meyer auf der Heide | 0.08 | 0.12 | +3.3¢ | +3.5¢ | – |
+| 12-02 07:15 | Nuria Brancaccio vs Luisa Meyer Auf Der Heide (ITF Women Punta Cana - R1) | YES Luisa Meyer auf der Heide | 0.08 | 0.12 | +3.3¢ | +3.5¢ | lost $-2.30 |
 | 12-02 06:19 | Oriente Petrolero vs Club Bolivar (Bolivia - Primera Division) | NO Bolivar | 0.39 | 0.45 | +3.9¢ | +2.0¢ | – |
 | 12-02 05:55 | OFI Crete vs Volos (Greece - Cup) | YES Volos | 0.23 | 0.28 | +3.8¢ | -0.4¢ | – |
 | 12-02 05:36 | Caxias Do Sul vs Unifacisa (Brazil - Novo Basquete Brasil) | YES Caxias Do Sul | 0.20 | 0.25 | +3.7¢ | +5.3¢ | – |
