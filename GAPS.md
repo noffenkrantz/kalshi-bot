@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7456 snapshots from 2026-11-25 16:44 to 2026-12-02 02:47 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7473 snapshots from 2026-11-25 16:44 to 2026-12-02 02:56 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-79,393 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+79,413 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-164 simulated bets so far; 163 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 118 of them and Pinnacle moved toward Kalshi's after 98. 134 have settled: 54 won, simulated profit $-521.55 on $2,897 staked.
+164 simulated bets so far; 164 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 118 of them and Pinnacle moved toward Kalshi's after 99. 134 have settled: 54 won, simulated profit $-521.55 on $2,897 staked.
 
 ## By league
 
@@ -44,9 +44,9 @@
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
+| Netherlands - Cup | 621 | 0% | +2.7¢ | 17% | 28 | 4 | +1.8¢ | $+98.23 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 618 | 1% | +1.9¢ | 3% | 1,082 | 2 | +3.2¢ | $+24.16 |
-| Netherlands - Cup | 612 | 0% | +2.7¢ | 16% | 27 | 4 | +1.8¢ | $+98.23 |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
 | FIFA - World Cup Qualifiers Europe Women | 574 | 0% | +1.7¢ | 6% | 504 | 2 | -0.3¢ | $-0.23 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1091 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1092 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 76 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | – | – |
+| 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -1.6¢ | – |
 | 12-02 02:28 | Ignacio Parisca vs Gian Luca Tanner (ITF Men Madrid - R1) | YES Gian Luca Tanner | 0.14 | 0.18 | +3.0¢ | +3.9¢ | – |
 | 12-02 02:23 | Andrei Radu vs Daniele Rapagnetta (ITF Men Monastir 2 - R16) | YES Andrei Radu | 0.08 | 0.12 | +3.1¢ | +3.3¢ | – |
 | 12-02 02:18 | Nikola Djosic vs Adrian Arcon (ITF Men Gwalior - R1) | NO Adrian Arcon | 0.85 | 0.91 | +4.8¢ | +5.1¢ | – |

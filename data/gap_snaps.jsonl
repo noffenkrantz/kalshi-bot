@@ -79391,3 +79391,23 @@
 {"ts":"2026-12-02T02:47:25+00:00","ticker":"KXITFMATCH-26DEC01DJOARC-ARC","league":"ITF Men Gwalior - R1","fair":0.0994,"bid":0.13,"ask":0.16,"vol24":13782}
 {"ts":"2026-12-02T02:47:25+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5517,"bid":0.53,"ask":0.56,"vol24":432}
 {"ts":"2026-12-02T02:47:25+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.5518,"bid":0.44,"ask":0.48,"vol24":0}
+{"ts":"2026-12-02T02:47:56+00:00","ticker":"KXITFMATCH-26DEC01DJOARC-ARC","league":"ITF Men Gwalior - R1","fair":0.0994,"bid":0.13,"ask":0.15,"vol24":13782}
+{"ts":"2026-12-02T02:48:27+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.44,"ask":0.48,"vol24":0}
+{"ts":"2026-12-02T02:48:27+00:00","ticker":"KXITFMATCH-26DEC02BOCRAM-RAM","league":"ITF Men Lima - R1","fair":0.1021,"bid":0.06,"ask":0.07,"vol24":7}
+{"ts":"2026-12-02T02:49:30+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5517,"bid":0.54,"ask":0.56,"vol24":432}
+{"ts":"2026-12-02T02:49:45+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0984,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:49:57+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0947,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:50:00+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5517,"bid":0.54,"ask":0.55,"vol24":432}
+{"ts":"2026-12-02T02:50:05+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0932,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:50:32+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0929,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:51:03+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.44,"ask":0.49,"vol24":0}
+{"ts":"2026-12-02T02:51:03+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0935,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:52:17+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.095,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:52:29+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0965,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:53:37+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0942,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:53:45+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0949,"bid":0.05,"ask":0.06,"vol24":379}
+{"ts":"2026-12-02T02:54:17+00:00","ticker":"KXITFMATCH-26DEC01DULKOS-DUL","league":"ITF Men Heraklion - R1","fair":0.5517,"bid":0.53,"ask":0.56,"vol24":432}
+{"ts":"2026-12-02T02:54:17+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1127,"bid":0.07,"ask":0.08,"vol24":0}
+{"ts":"2026-12-02T02:55:22+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.44,"ask":0.48,"vol24":0}
+{"ts":"2026-12-02T02:56:26+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.15,"ask":0.17,"vol24":319}
+{"ts":"2026-12-02T02:56:58+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.16,"ask":0.17,"vol24":319}
