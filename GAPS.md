@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8416 snapshots from 2026-11-25 16:44 to 2026-12-02 13:34 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8430 snapshots from 2026-11-25 16:44 to 2026-12-02 13:45 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-89,004 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
+89,022 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
 179 simulated bets so far; 179 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 126 of them and Pinnacle moved toward Kalshi's after 116. 143 have settled: 56 won, simulated profit $-666.27 on $3,309 staked.
 
@@ -31,10 +31,10 @@
 | Finland - SM Liiga | 952 | 4% | +0.9¢ | 0% | 0 | 1 | +5.2¢ | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| ITF Men Heraklion - R1 | 829 | 1% | +1.3¢ | 0% | 826 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 830 | 1% | +1.3¢ | 0% | 826 | 2 | +2.6¢ | – |
 | Spain - La Liga | 822 | 0% | +0.7¢ | 0% | 10,663 | 0 | – | – |
+| ITF Men Barueri - R1 | 748 | 1% | +2.2¢ | 3% | 84 | 3 | +2.6¢ | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| ITF Men Barueri - R1 | 747 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Netherlands - Cup | 720 | 0% | +2.8¢ | 20% | 60 | 4 | +1.6¢ | $+98.23 |
@@ -68,7 +68,7 @@
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | Colombia - Primera A | 537 | 0% | +0.5¢ | 0% | 544 | 0 | – | – |
-| Greece - Cup | 534 | 0% | +1.8¢ | 3% | 100 | 3 | +3.0¢ | – |
+| Greece - Cup | 535 | 0% | +1.8¢ | 3% | 100 | 3 | +3.0¢ | – |
 | ITF Men Monastir - R1 | 532 | 0% | +1.6¢ | 1% | 32 | 2 | +7.7¢ | $-2.02 |
 | France - Ligue 1 | 528 | 0% | +0.4¢ | 0% | 431 | 0 | – | – |
 | Paraguay - Division Profesional | 519 | 0% | +1.3¢ | 8% | 30 | 1 | +4.6¢ | $+0.00 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1228 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1229 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 78 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 65 | 3.8 pts | 3.7¢ | 3.0¢ | 2.4¢ | 2.1¢ | 2.1¢ | 2.0¢ | 17% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -90,7 +90,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | NBA | 33 | 3.1 pts | 1.7¢ | 1.7¢ | 1.4¢ | 1.2¢ | 1.1¢ | 0.7¢ | 33% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
 | Israel - National League | 26 | 3.4 pts | 14.0¢ | 14.0¢ | 14.6¢ | 14.4¢ | 13.4¢ | 13.6¢ | 8% |
-| AFC - Champions League 2 | 24 | 3.3 pts | 3.0¢ | 2.9¢ | 3.9¢ | 4.0¢ | 4.4¢ | 4.2¢ | 17% |
+| AFC - Champions League 2 | 25 | 3.3 pts | 3.0¢ | 2.8¢ | 3.8¢ | 3.9¢ | 4.2¢ | 4.1¢ | 20% |
 | England - League 2 | 21 | 2.4 pts | 1.7¢ | 1.3¢ | 1.0¢ | 1.0¢ | 0.9¢ | 1.0¢ | 33% |
 | France - Ligue Magnus | 19 | 3.5 pts | 4.5¢ | 4.5¢ | 4.2¢ | 4.0¢ | 3.5¢ | 4.9¢ | 11% |
 | AFC - Champions League Elite | 18 | 2.7 pts | 2.3¢ | 2.0¢ | 1.4¢ | 1.2¢ | 0.9¢ | 0.9¢ | 22% |
