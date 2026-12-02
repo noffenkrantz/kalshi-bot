@@ -77764,3 +77764,27 @@
 {"ts":"2026-12-02T00:25:20+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.703,"bid":0.73,"ask":0.75,"vol24":11946}
 {"ts":"2026-12-02T00:25:20+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.16,"ask":0.22,"vol24":316}
 {"ts":"2026-12-02T00:25:52+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.703,"bid":0.73,"ask":0.74,"vol24":11946}
+{"ts":"2026-12-02T00:27:29+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0977,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T00:27:29+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.42,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T00:27:56+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0975,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T00:27:59+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.16,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:27:59+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.43,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T00:28:11+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0934,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T00:28:21+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0911,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T00:28:29+00:00","ticker":"KXBOLPDIVGAME-26DEC01POTUVI-POT","league":"Bolivia - Primera Division","fair":0.703,"bid":0.74,"ask":0.75,"vol24":11946}
+{"ts":"2026-12-02T00:28:29+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.44,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T00:30:04+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.44,"ask":0.48,"vol24":999}
+{"ts":"2026-12-02T00:30:36+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5796,"bid":0.58,"ask":0.59,"vol24":349981}
+{"ts":"2026-12-02T00:31:23+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5779,"bid":0.58,"ask":0.59,"vol24":349981}
+{"ts":"2026-12-02T00:32:26+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5831,"bid":0.59,"ask":0.6,"vol24":349981}
+{"ts":"2026-12-02T00:32:39+00:00","ticker":"KXNBAGAME-26DEC01ATLMIA-MIA","league":"NBA","fair":0.5898,"bid":0.59,"ask":0.6,"vol24":349981}
+{"ts":"2026-12-02T00:32:42+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.4,"ask":0.46,"vol24":693}
+{"ts":"2026-12-02T00:32:42+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.13,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:33:15+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2665,"bid":0.23,"ask":0.26,"vol24":44}
+{"ts":"2026-12-02T00:33:15+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.41,"ask":0.46,"vol24":693}
+{"ts":"2026-12-02T00:33:48+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.44,"ask":0.46,"vol24":693}
+{"ts":"2026-12-02T00:33:48+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.14,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:34:20+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.15,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:34:50+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.13,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:35:54+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.14,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T00:36:26+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2388,"bid":0.13,"ask":0.21,"vol24":316}
