@@ -81237,3 +81237,30 @@
 {"ts":"2026-12-02T04:54:01+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","league":"ITF Women Heraklion - R2","fair":0.1213,"bid":0.07,"ask":0.09,"vol24":52}
 {"ts":"2026-12-02T04:54:01+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.07,"ask":0.08,"vol24":369}
 {"ts":"2026-12-02T04:54:36+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1411}
+{"ts":"2026-12-02T04:55:48+00:00","ticker":"KXITFWMATCH-26DEC02LESPES-PES","league":"ITF Women Lima - R1","fair":0.2304,"bid":0.17,"ask":0.2,"vol24":500}
+{"ts":"2026-12-02T04:56:53+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.65,"ask":0.69,"vol24":1411}
+{"ts":"2026-12-02T04:56:53+00:00","ticker":"KXITFWMATCH-26DEC02LESPES-PES","league":"ITF Women Lima - R1","fair":0.2304,"bid":0.16,"ask":0.2,"vol24":500}
+{"ts":"2026-12-02T04:56:53+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.05,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T04:57:06+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6962,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T04:57:24+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1411}
+{"ts":"2026-12-02T04:57:24+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.45,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T04:57:56+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.62,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T04:58:27+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1411}
+{"ts":"2026-12-02T04:58:27+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.46,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T04:59:00+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.65,"ask":0.69,"vol24":1411}
+{"ts":"2026-12-02T04:59:31+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4821,"bid":0.45,"ask":0.47,"vol24":999}
+{"ts":"2026-12-02T05:00:02+00:00","ticker":"KXITFMATCH-26DEC02BRUBRU2-BRU2","league":"ITF Men Barueri - R1","fair":0.4645,"bid":0.45,"ask":0.47,"vol24":20}
+{"ts":"2026-12-02T05:00:38+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.65,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T05:00:38+00:00","ticker":"KXITFWMATCH-26DEC02LESPES-PES","league":"ITF Women Lima - R1","fair":0.2304,"bid":0.17,"ask":0.2,"vol24":500}
+{"ts":"2026-12-02T05:00:38+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.21,"ask":0.22,"vol24":331}
+{"ts":"2026-12-02T05:01:42+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4665,"bid":0.43,"ask":0.46,"vol24":737}
+{"ts":"2026-12-02T05:02:14+00:00","ticker":"KXITFWMATCH-26DEC02LESPES-PES","league":"ITF Women Lima - R1","fair":0.2304,"bid":0.16,"ask":0.2,"vol24":500}
+{"ts":"2026-12-02T05:02:14+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.06,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T05:02:45+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.07,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T05:03:17+00:00","ticker":"KXITFWMATCH-26DEC02TARDHO-DHO","league":"ITF Women Monastir - R1","fair":0.1831,"bid":0.13,"ask":0.15,"vol24":30}
+{"ts":"2026-12-02T05:03:17+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4665,"bid":0.44,"ask":0.46,"vol24":737}
+{"ts":"2026-12-02T05:03:49+00:00","ticker":"KXITFWMATCH-26DEC02TARDHO-DHO","league":"ITF Women Monastir - R1","fair":0.1801,"bid":0.13,"ask":0.15,"vol24":30}
+{"ts":"2026-12-02T05:04:54+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.2,"ask":0.22,"vol24":331}
+{"ts":"2026-12-02T05:05:26+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4665,"bid":0.45,"ask":0.46,"vol24":737}
+{"ts":"2026-12-02T05:05:26+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0921,"bid":0.07,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T05:05:26+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.21,"ask":0.22,"vol24":331}
