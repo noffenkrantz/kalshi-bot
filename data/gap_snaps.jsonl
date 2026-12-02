@@ -91435,3 +91435,7 @@
 {"ts":"2026-12-02T17:47:08+00:00","ticker":"KXWEUROLEAGUEGAME-26DEC021400LUBBOU-LUB","league":"Europe - Euroleague Women","fair":0.0875,"bid":0.05,"ask":0.06,"vol24":19}
 {"ts":"2026-12-02T17:53:24+00:00","ticker":"KXDOTA2GAME-26DEC021300CHLIQUID-CH","league":"Dota 2 - DreamLeague","fair":0.129,"bid":0.08,"ask":0.09,"vol24":2171}
 {"ts":"2026-12-02T17:53:24+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6844,"bid":0.58,"ask":0.63,"vol24":5}
+{"ts":"2026-12-02T17:57:18+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.1841,"bid":0.11,"ask":0.13,"vol24":730}
+{"ts":"2026-12-02T17:57:49+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.1841,"bid":0.12,"ask":0.13,"vol24":730}
+{"ts":"2026-12-02T17:58:53+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.1841,"bid":0.11,"ask":0.13,"vol24":730}
+{"ts":"2026-12-02T18:00:55+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4354,"bid":0.37,"ask":0.38,"vol24":172783}
