@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7473 snapshots from 2026-11-25 16:44 to 2026-12-02 02:56 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7484 snapshots from 2026-11-25 16:44 to 2026-12-02 03:07 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-79,413 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+79,427 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-164 simulated bets so far; 164 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 118 of them and Pinnacle moved toward Kalshi's after 99. 134 have settled: 54 won, simulated profit $-521.55 on $2,897 staked.
+164 simulated bets so far; 164 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 119 of them and Pinnacle moved toward Kalshi's after 98. 134 have settled: 54 won, simulated profit $-521.55 on $2,897 staked.
 
 ## By league
 
@@ -44,7 +44,7 @@
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
-| Netherlands - Cup | 621 | 0% | +2.7¢ | 17% | 28 | 4 | +1.8¢ | $+98.23 |
+| Netherlands - Cup | 628 | 0% | +2.7¢ | 18% | 28 | 4 | +2.1¢ | $+98.23 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
 | ITF Men Santa Cruz - R1 | 618 | 1% | +1.9¢ | 3% | 1,082 | 2 | +3.2¢ | $+24.16 |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1092 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1094 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 76 | 2.6 pts | 2.1¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -108,7 +108,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 00:16 | Anja Stankovic vs Noa Krznaric (ITF Women Heraklion - R2) | YES Noa Krznaric Uygungul | 0.08 | 0.12 | +3.3¢ | +3.4¢ | – |
 | 12-01 23:44 | Vasilisa Taranova vs Nahjime Dho (ITF Women Monastir - R1) | YES Nahjime Dho | 0.14 | 0.18 | +3.5¢ | +4.3¢ | – |
 | 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +5.1¢ | – |
-| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +3.5¢ | – |
+| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.7¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | +4.0¢ | – |
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.6¢ | – |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +3.1¢ | – |

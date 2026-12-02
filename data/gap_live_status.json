@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-02T02:49:21+00:00",
+ "ts": "2026-12-02T02:59:23+00:00",
  "mode": "live",
  "running_since": "2026-11-30T02:06:17+00:00",
  "paired_games": 345,
  "paired_prices": 762,
- "polls_ok": 459379,
- "last_poll_ok": "2026-12-02T02:49:21+00:00",
- "pinnacle_changes_seen": 777473,
- "moves_logged": 357,
+ "polls_ok": 461013,
+ "last_poll_ok": "2026-12-02T02:59:23+00:00",
+ "pinnacle_changes_seen": 780704,
+ "moves_logged": 358,
  "moves_waiting": 1,
  "bets_placed": 85,
- "pinnapi_requests": 460368,
+ "pinnapi_requests": 462002,
  "slowed_sports": [
   "tennis"
  ],
