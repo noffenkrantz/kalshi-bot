@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8654 snapshots from 2026-11-25 16:44 to 2026-12-02 17:01 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8656 snapshots from 2026-11-25 16:44 to 2026-12-02 17:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-90,992 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+90,994 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 182 simulated bets so far; 182 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 128 of them and Pinnacle moved toward Kalshi's after 118. 153 have settled: 57 won, simulated profit $-682.58 on $3,390 staked.
 
@@ -26,7 +26,7 @@
 | Russia - Kontinental Hockey League | 1319 | 0% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | England - Premier League | 1299 | 0% | +0.5¢ | 0% | 6,490 | 0 | – | – |
 | Brazil - Serie A | 1137 | 0% | +0.5¢ | 0% | 337 | 0 | – | – |
-| Bolivia - Primera Division | 1064 | 0% | +1.9¢ | 2% | 310 | 6 | +3.6¢ | $-171.22 |
+| Bolivia - Primera Division | 1066 | 0% | +1.9¢ | 2% | 315 | 6 | +3.6¢ | $-171.22 |
 | Finland - SM Liiga | 1023 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | – |
 | Australia - WNBL | 973 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 898 | 1% | +1.3¢ | 0% | 841 | 2 | +2.6¢ | – |
@@ -81,12 +81,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1290 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1294 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 84 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Finland - SM Liiga | 48 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
-| Spain - Copa del Rey | 38 | 2.8 pts | 2.2¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.4¢ | 34% |
+| Spain - Copa del Rey | 40 | 2.7 pts | 2.2¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.4¢ | 32% |
 | NBA | 34 | 3.1 pts | 1.7¢ | 1.7¢ | 1.4¢ | 1.3¢ | 1.1¢ | 0.8¢ | 32% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
 | Greece - Cup | 27 | 3.0 pts | 2.0¢ | 1.8¢ | 1.7¢ | 1.9¢ | 1.8¢ | 1.9¢ | 33% |
