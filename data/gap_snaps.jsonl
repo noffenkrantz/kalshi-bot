@@ -86603,3 +86603,16 @@
 {"ts":"2026-12-02T10:31:18+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2622,"bid":0.26,"ask":0.27,"vol24":816}
 {"ts":"2026-12-02T10:31:18+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.66,"vol24":2569}
 {"ts":"2026-12-02T10:32:10+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8371,"bid":0.88,"ask":0.89,"vol24":342}
+{"ts":"2026-12-02T10:33:22+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.2686,"bid":0.22,"ask":0.23,"vol24":114}
+{"ts":"2026-12-02T10:33:26+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.2744,"bid":0.22,"ask":0.23,"vol24":114}
+{"ts":"2026-12-02T10:33:26+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2622,"bid":0.26,"ask":0.28,"vol24":816}
+{"ts":"2026-12-02T10:33:33+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.2459,"bid":0.22,"ask":0.24,"vol24":114}
+{"ts":"2026-12-02T10:34:58+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.67,"vol24":2569}
+{"ts":"2026-12-02T10:35:30+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.67,"vol24":2569}
+{"ts":"2026-12-02T10:36:02+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.66,"vol24":2569}
+{"ts":"2026-12-02T10:37:37+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.66,"vol24":2569}
+{"ts":"2026-12-02T10:38:07+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.67,"vol24":2569}
+{"ts":"2026-12-02T10:38:37+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.66,"vol24":2569}
+{"ts":"2026-12-02T10:40:14+00:00","ticker":"KXITFMATCH-26DEC02PARTAN-TAN","league":"ITF Men Madrid - R1","fair":0.1634,"bid":0.13,"ask":0.15,"vol24":171}
+{"ts":"2026-12-02T10:41:02+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.18,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T10:41:55+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.2,"ask":0.22,"vol24":0}
