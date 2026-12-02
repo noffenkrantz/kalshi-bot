@@ -94099,3 +94099,21 @@
 {"ts":"2026-12-02T22:46:57+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4193,"bid":0.4,"ask":0.42,"vol24":786718}
 {"ts":"2026-12-02T22:46:57+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.04,"ask":0.07,"vol24":0}
 {"ts":"2026-12-02T22:47:28+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.04,"ask":0.05,"vol24":0}
+{"ts":"2026-12-02T22:48:38+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4193,"bid":0.41,"ask":0.42,"vol24":786718}
+{"ts":"2026-12-02T22:49:08+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4119,"bid":0.4,"ask":0.42,"vol24":786718}
+{"ts":"2026-12-02T22:49:13+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.04,"ask":0.07,"vol24":0}
+{"ts":"2026-12-02T22:50:18+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4142,"bid":0.4,"ask":0.42,"vol24":786718}
+{"ts":"2026-12-02T22:50:50+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.61,"ask":0.62,"vol24":281}
+{"ts":"2026-12-02T22:51:22+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.6,"ask":0.62,"vol24":281}
+{"ts":"2026-12-02T22:51:58+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.6,"ask":0.65,"vol24":634}
+{"ts":"2026-12-02T22:51:58+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.04,"ask":0.06,"vol24":66}
+{"ts":"2026-12-02T22:52:25+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.04,"ask":0.07,"vol24":66}
+{"ts":"2026-12-02T22:54:01+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.6,"ask":0.65,"vol24":12}
+{"ts":"2026-12-02T22:55:32+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4554,"bid":0.19,"ask":0.5,"vol24":114}
+{"ts":"2026-12-02T22:55:32+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.6,"ask":0.66,"vol24":12}
+{"ts":"2026-12-02T22:56:05+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.6,"ask":0.65,"vol24":12}
+{"ts":"2026-12-02T22:56:05+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4142,"bid":0.4,"ask":0.41,"vol24":848521}
+{"ts":"2026-12-02T22:56:05+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.05,"ask":0.07,"vol24":66}
+{"ts":"2026-12-02T22:56:39+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4554,"bid":0.2,"ask":0.5,"vol24":114}
+{"ts":"2026-12-02T22:56:39+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.4142,"bid":0.4,"ask":0.42,"vol24":848521}
+{"ts":"2026-12-02T22:57:10+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.6,"ask":0.64,"vol24":12}
