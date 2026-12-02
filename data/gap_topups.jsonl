@@ -79,3 +79,4 @@
 {"ts":"2026-12-02T03:48:38+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","side":"yes","fair":0.7213,"n":146,"spent":93.44,"cost":95.8,"avg":0.64,"levels":[[0.64,146]]}
 {"ts":"2026-12-02T04:15:09+00:00","ticker":"KXITFMATCH-26DEC02BOCRAM-RAM","side":"yes","fair":0.1021,"n":18,"spent":1.08,"cost":1.16,"avg":0.06,"levels":[[0.06,18]]}
 {"ts":"2026-12-02T04:17:04+00:00","ticker":"KXITFWMATCH-26DEC02GOIMAR-GOI","side":"yes","fair":0.1213,"n":12,"spent":0.96,"cost":1.03,"avg":0.08,"levels":[[0.08,12]]}
+{"ts":"2026-12-02T04:51:31+00:00","ticker":"KXITFWMATCH-26DEC02TARDHO-DHO","side":"yes","fair":0.1831,"n":1,"spent":0.14,"cost":0.15,"avg":0.14,"levels":[[0.14,1]]}
