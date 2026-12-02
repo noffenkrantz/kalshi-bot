@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7592 snapshots from 2026-11-25 16:44 to 2026-12-02 04:17 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7605 snapshots from 2026-11-25 16:44 to 2026-12-02 04:25 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-81,132 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+81,152 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-166 simulated bets so far; 166 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 116 of them and Pinnacle moved toward Kalshi's after 100. 135 have settled: 54 won, simulated profit $-625.57 on $3,001 staked.
+167 simulated bets so far; 166 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 115 of them and Pinnacle moved toward Kalshi's after 100. 135 have settled: 54 won, simulated profit $-625.57 on $3,001 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 5300 | 18% | +2.7¢ | 10% | 764 | 5 | +7.1¢ | $-29.92 |
+| NCAA | 5302 | 18% | +2.7¢ | 10% | 762 | 5 | +7.1¢ | $-29.92 |
 | NHL | 2412 | 0% | +0.8¢ | 1% | 2,396 | 1 | +4.1¢ | $+60.85 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | USA - American Hockey League | 2221 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
@@ -40,7 +40,7 @@
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
-| Netherlands - Cup | 652 | 0% | +2.8¢ | 19% | 48 | 4 | +2.1¢ | $+98.23 |
+| Netherlands - Cup | 653 | 0% | +2.8¢ | 20% | 48 | 4 | +2.0¢ | $+98.23 |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
@@ -69,9 +69,9 @@
 | ITF Men Hradec Kralove - R16 | 481 | 2% | +3.1¢ | 0% | 1,189 | 1 | +0.8¢ | $-0.76 |
 | ATP Challenger Temuco - Qualifiers | 479 | 0% | +2.0¢ | 6% | 261 | 4 | +5.5¢ | $-10.72 |
 | Mexico - Liga MX | 477 | 0% | +0.6¢ | 0% | 9,223 | 0 | – | – |
+| ITF Men Barueri - R1 | 477 | 1% | +2.2¢ | 5% | 63 | 3 | +2.2¢ | – |
 | ITF Men Heraklion - R1 | 474 | 0% | +1.6¢ | 0% | 463 | 2 | +2.6¢ | – |
 | ATP Challenger Hersonissos - R1 | 472 | 0% | +1.2¢ | 0% | 1,010 | 1 | +4.1¢ | $+0.00 |
-| ITF Men Barueri - R1 | 465 | 1% | +2.1¢ | 5% | 63 | 3 | +2.2¢ | – |
 | ITF Women Melilla - R1 | 450 | 2% | +1.6¢ | 4% | 54 | 3 | +4.3¢ | $+0.00 |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
 
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-02 04:25 | Gabrielle Leslie vs Micaela Pestana Gonzales (ITF Women Lima - R1) | YES Micaela Pestana Gonzales | 0.17 | 0.23 | +5.1¢ | – | – |
 | 12-02 04:07 | Patricia Georgiana Goina vs Carlota Martinez Cirez (ITF Women Heraklion - R2) | YES Patricia Georgiana Goina | 0.08 | 0.12 | +3.6¢ | +4.1¢ | – |
 | 12-02 03:47 | Notre Dame vs Vanderbilt (NCAA) | YES Vanderbilt | 0.63 | 0.72 | +7.5¢ | +7.8¢ | – |
 | 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -1.6¢ | – |
@@ -110,7 +111,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 00:16 | Anja Stankovic vs Noa Krznaric (ITF Women Heraklion - R2) | YES Noa Krznaric Uygungul | 0.08 | 0.12 | +3.3¢ | +3.3¢ | – |
 | 12-01 23:44 | Vasilisa Taranova vs Nahjime Dho (ITF Women Monastir - R1) | YES Nahjime Dho | 0.14 | 0.18 | +3.5¢ | +4.3¢ | – |
 | 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +5.1¢ | – |
-| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.8¢ | – |
+| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.3¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | +3.6¢ | – |
 | 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +3.6¢ | – |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +3.1¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 17:13 | Yandex vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.06 | 0.10 | +3.5¢ | +4.5¢ | – |
 | 12-01 17:01 | BAKS vs Spectre (CS2 - CCT European Series 15) | NO Spectre Esports | 0.73 | 0.77 | +3.0¢ | +2.4¢ | lost $-98.19 |
 | 12-01 15:08 | Julia Riera vs Justina Gonzalez Daniele (WTA 125k Quito - R1) | YES Justina Maria Gonzalez Daniele | 0.05 | 0.09 | +3.2¢ | +3.5¢ | lost $-20.80 |
-| 12-01 12:00 | Mika Petkovic vs Michael Vrbensky (ATP Challenger Trnava - R1) | YES Mika Petkovic | 0.48 | 0.53 | +3.5¢ | +5.2¢ | lost $-103.48 |
