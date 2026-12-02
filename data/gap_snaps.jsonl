@@ -79343,3 +79343,10 @@
 {"ts":"2026-12-02T02:15:42+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.13,"ask":0.22,"vol24":319}
 {"ts":"2026-12-02T02:16:44+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.62,"ask":0.69,"vol24":1077}
 {"ts":"2026-12-02T02:16:44+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.13,"ask":0.21,"vol24":319}
+{"ts":"2026-12-02T02:17:46+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1077}
+{"ts":"2026-12-02T02:17:46+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.12,"ask":0.2,"vol24":319}
+{"ts":"2026-12-02T02:18:20+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.62,"ask":0.69,"vol24":1077}
+{"ts":"2026-12-02T02:18:20+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.12,"ask":0.19,"vol24":319}
+{"ts":"2026-12-02T02:18:53+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1077}
+{"ts":"2026-12-02T02:18:53+00:00","ticker":"KXITFMATCH-26DEC01DJOARC-ARC","league":"ITF Men Gwalior - R1","fair":0.0935,"bid":0.15,"ask":0.16,"vol24":4471}
+{"ts":"2026-12-02T02:18:53+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.12,"ask":0.18,"vol24":319}
