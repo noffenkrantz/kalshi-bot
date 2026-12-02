@@ -90,3 +90,4 @@
 {"ts":"2026-12-02T08:12:18+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","side":"yes","fair":0.0975,"n":911,"spent":54.66,"cost":58.26,"avg":0.06,"levels":[[0.06,911]]}
 {"ts":"2026-12-02T08:34:27+00:00","ticker":"KXITFMATCH-26DEC02BOCRAM-RAM","side":"yes","fair":0.1021,"n":11,"spent":0.66,"cost":0.71,"avg":0.06,"levels":[[0.06,11]]}
 {"ts":"2026-12-02T08:46:08+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","side":"yes","fair":0.1766,"n":210,"spent":27.3,"cost":28.97,"avg":0.13,"levels":[[0.13,210]]}
+{"ts":"2026-12-02T09:01:42+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","side":"yes","fair":0.2375,"n":49,"spent":9.31,"cost":9.84,"avg":0.19,"levels":[[0.19,49]]}
