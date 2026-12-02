@@ -6,7 +6,7 @@
 
 89,036 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.4% could be bought at a 3¢+ edge after fees.
 
-179 simulated bets so far; 179 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 126 of them and Pinnacle moved toward Kalshi's after 117. 143 have settled: 56 won, simulated profit $-666.27 on $3,309 staked.
+179 simulated bets so far; 179 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 126 of them and Pinnacle moved toward Kalshi's after 117. 145 have settled: 56 won, simulated profit $-670.07 on $3,313 staked.
 
 ## By league
 
@@ -48,7 +48,7 @@
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
-| ITF Women Heraklion - R2 | 634 | 0% | +1.8¢ | 2% | 117 | 3 | +2.4¢ | $-33.64 |
+| ITF Women Heraklion - R2 | 634 | 0% | +1.8¢ | 2% | 117 | 3 | +2.4¢ | $-35.31 |
 | Turkey - Super League | 618 | 0% | +0.5¢ | 0% | 219 | 0 | – | – |
 | Sweden - Allsvenskan | 600 | 0% | +0.6¢ | 0% | 7 | 0 | – | – |
 | Germany - Bundesliga | 591 | 0% | +0.6¢ | 0% | 609 | 0 | – | – |
@@ -116,7 +116,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 03:47 | Notre Dame vs Vanderbilt (NCAA) | YES Vanderbilt | 0.63 | 0.72 | +7.5¢ | +6.5¢ | – |
 | 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -2.2¢ | – |
 | 12-02 02:28 | Ignacio Parisca vs Gian Luca Tanner (ITF Men Madrid - R1) | YES Gian Luca Tanner | 0.14 | 0.18 | +3.0¢ | +2.3¢ | lost $-1.34 |
-| 12-02 02:23 | Andrei Radu vs Daniele Rapagnetta (ITF Men Monastir 2 - R16) | YES Andrei Radu | 0.08 | 0.12 | +3.1¢ | +2.9¢ | – |
+| 12-02 02:23 | Andrei Radu vs Daniele Rapagnetta (ITF Men Monastir 2 - R16) | YES Andrei Radu | 0.08 | 0.12 | +3.1¢ | +2.9¢ | lost $-2.13 |
 | 12-02 02:18 | Nikola Djosic vs Adrian Arcon (ITF Men Gwalior - R1) | NO Adrian Arcon | 0.85 | 0.91 | +4.8¢ | +5.1¢ | won $+16.50 |
 | 12-02 01:57 | Lorenzo Bocchi vs Ricardo Sebastian Ramos Vargas (ITF Men Lima - R1) | YES Ricardo sebastian ramos vargas | 0.06 | 0.10 | +3.8¢ | +3.1¢ | – |
 | 12-02 01:45 | Peter Bertran vs Tyler Mercier (ITF Men Punta Cana - R1) | YES Tyler Mercier | 0.22 | 0.27 | +3.8¢ | +4.1¢ | – |
@@ -125,7 +125,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +4.6¢ | – |
 | 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +2.6¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | +3.4¢ | won $+128.58 |
-| 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +2.8¢ | – |
+| 12-01 22:02 | Briana Szabo vs Martha Matoula (ITF Women Heraklion - R2) | YES Briana Szabo | 0.06 | 0.10 | +3.2¢ | +2.8¢ | lost $-1.67 |
 | 12-01 21:27 | Jackson Pereira Xavier vs Pedro Rodrigues-Longobardi (ITF Men Barueri - R1) | YES Pedro Rodrigues Longobardi | 0.68 | 0.73 | +3.8¢ | +5.4¢ | – |
 | 12-01 21:21 | Rikke De Koning vs Anna Sedysheva (ITF Women Sharm El Sheikh - R1) | YES Anna Sedysheva | 0.44 | 0.52 | +6.5¢ | +8.2¢ | – |
 | 12-01 20:47 | Gabriele Maria Noce vs Fernando Fontan Pardo De Santayana (ITF Men Madrid - R1) | YES Gabriele Maria Noce | 0.61 | 0.66 | +3.1¢ | +2.0¢ | – |
