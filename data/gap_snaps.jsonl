@@ -80251,3 +80251,28 @@
 {"ts":"2026-12-02T03:47:11+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.25,"ask":0.26,"vol24":195}
 {"ts":"2026-12-02T03:47:11+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2665,"bid":0.23,"ask":0.25,"vol24":44}
 {"ts":"2026-12-02T03:47:11+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:47:36+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2665,"bid":0.23,"ask":0.24,"vol24":44}
+{"ts":"2026-12-02T03:47:36+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.57,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:47:36+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1127,"bid":0.07,"ask":0.1,"vol24":19}
+{"ts":"2026-12-02T03:47:36+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.25,"ask":0.27,"vol24":195}
+{"ts":"2026-12-02T03:48:07+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:48:38+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.57,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:49:10+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:49:40+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.57,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:50:11+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:50:11+00:00","ticker":"KXITFMATCH-26DEC02CRELUN-CRE","league":"ITF Men Barueri - R1","fair":0.571,"bid":0.52,"ask":0.55,"vol24":855}
+{"ts":"2026-12-02T03:50:11+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.2,"ask":0.22,"vol24":266}
+{"ts":"2026-12-02T03:50:42+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.57,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:50:42+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.67,"ask":0.7,"vol24":1411}
+{"ts":"2026-12-02T03:51:12+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:51:12+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1127,"bid":0.07,"ask":0.09,"vol24":19}
+{"ts":"2026-12-02T03:51:45+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.57,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:52:16+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.58,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:53:50+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.05,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T03:54:22+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2665,"bid":0.22,"ask":0.24,"vol24":44}
+{"ts":"2026-12-02T03:54:22+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7213,"bid":0.59,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:54:54+00:00","ticker":"KXITFMATCH-26DEC02BOCRAM-RAM","league":"ITF Men Lima - R1","fair":0.1021,"bid":0.05,"ask":0.07,"vol24":15}
+{"ts":"2026-12-02T03:54:54+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.06,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T03:55:25+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.05,"ask":0.08,"vol24":369}
+{"ts":"2026-12-02T03:55:55+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.7105,"bid":0.59,"ask":0.63,"vol24":6}
+{"ts":"2026-12-02T03:56:29+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1127,"bid":0.07,"ask":0.08,"vol24":19}
