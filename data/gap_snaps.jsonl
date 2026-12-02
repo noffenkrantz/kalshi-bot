@@ -89020,3 +89020,17 @@
 {"ts":"2026-12-02T13:43:22+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8134,"bid":0.84,"ask":0.85,"vol24":639}
 {"ts":"2026-12-02T13:44:42+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.18,"ask":0.22,"vol24":0}
 {"ts":"2026-12-02T13:45:12+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:47:48+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.13,"vol24":297}
+{"ts":"2026-12-02T13:48:25+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8097,"bid":0.84,"ask":0.85,"vol24":860}
+{"ts":"2026-12-02T13:48:25+00:00","ticker":"KXLIIGAGAME-26DEC021130LUKKOO-KOO","league":"Finland - SM Liiga","fair":0.3697,"bid":0.33,"ask":0.37,"vol24":50}
+{"ts":"2026-12-02T13:49:23+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1479,"bid":0.11,"ask":0.12,"vol24":297}
+{"ts":"2026-12-02T13:51:57+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.226,"bid":0.19,"ask":0.21,"vol24":144}
+{"ts":"2026-12-02T13:52:29+00:00","ticker":"KXITFMATCH-26DEC02CRELUN-CRE","league":"ITF Men Barueri - R1","fair":0.5663,"bid":0.56,"ask":0.57,"vol24":1066}
+{"ts":"2026-12-02T13:52:29+00:00","ticker":"KXGRECUPGAME-26DEC02OFIVOL-VOL","league":"Greece - Cup","fair":0.226,"bid":0.19,"ask":0.2,"vol24":144}
+{"ts":"2026-12-02T13:52:54+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8239,"bid":0.84,"ask":0.85,"vol24":860}
+{"ts":"2026-12-02T13:52:54+00:00","ticker":"KXLIIGAGAME-26DEC021130LUKKOO-KOO","league":"Finland - SM Liiga","fair":0.3646,"bid":0.33,"ask":0.37,"vol24":50}
+{"ts":"2026-12-02T13:53:00+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2564,"bid":0.19,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T13:53:00+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6953,"bid":0.58,"ask":0.63,"vol24":4}
+{"ts":"2026-12-02T13:53:00+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8239,"bid":0.84,"ask":0.86,"vol24":860}
+{"ts":"2026-12-02T13:53:00+00:00","ticker":"KXLIIGAGAME-26DEC021130LUKKOO-KOO","league":"Finland - SM Liiga","fair":0.3646,"bid":0.33,"ask":0.36,"vol24":50}
+{"ts":"2026-12-02T13:53:32+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8239,"bid":0.85,"ask":0.86,"vol24":860}
