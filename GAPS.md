@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8715 snapshots from 2026-11-25 16:44 to 2026-12-02 18:49 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8721 snapshots from 2026-11-25 16:44 to 2026-12-02 18:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-91,883 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+91,890 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-184 simulated bets so far; 184 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 131 of them and Pinnacle moved toward Kalshi's after 120. 158 have settled: 59 won, simulated profit $-389.44 on $3,512 staked.
+184 simulated bets so far; 184 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 131 of them and Pinnacle moved toward Kalshi's after 120. 161 have settled: 60 won, simulated profit $-435.39 on $3,558 staked.
 
 ## By league
 
@@ -17,7 +17,7 @@
 | NCAA | 5949 | 16% | +2.6¢ | 10% | 682 | 5 | +6.3¢ | $-29.92 |
 | NHL | 2496 | 0% | +0.8¢ | 1% | 2,518 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2445 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
-| NBA | 2344 | 0% | +0.9¢ | 3% | 36,230 | 10 | +1.0¢ | $-12.27 |
+| NBA | 2346 | 0% | +0.9¢ | 3% | 36,338 | 10 | +1.0¢ | $-12.27 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | Spain - Copa del Rey | 1706 | 0% | +1.4¢ | 0% | 330 | 4 | +6.6¢ | $+6.87 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -27,7 +27,7 @@
 | Russia - Kontinental Hockey League | 1327 | 0% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1197 | 0% | +0.6¢ | 0% | 354 | 0 | – | – |
 | Bolivia - Primera Division | 1082 | 0% | +1.9¢ | 2% | 310 | 6 | +3.6¢ | $-171.22 |
-| Finland - SM Liiga | 1023 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | – |
+| Finland - SM Liiga | 1023 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 977 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 900 | 1% | +1.3¢ | 0% | 840 | 2 | +2.6¢ | – |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -46,7 +46,7 @@
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
 | Belgium - Pro League | 657 | 0% | +0.6¢ | 0% | 4 | 0 | – | – |
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
-| Greece - Cup | 645 | 0% | +1.8¢ | 3% | 114 | 3 | +1.2¢ | – |
+| Greece - Cup | 645 | 0% | +1.8¢ | 3% | 114 | 3 | +1.2¢ | $-29.18 |
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1324 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1325 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 85 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -101,12 +101,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 |---|---|---|---|---|---|---|---|
 | 12-02 18:00 | Detroit Pistons vs Memphis Grizzlies (NBA) | YES Memphis | 0.38 | 0.44 | +3.9¢ | +1.7¢ | – |
 | 12-02 17:20 | Liquid vs CyberHero (Dota 2 - DreamLeague) | YES CyberHero | 0.09 | 0.13 | +3.9¢ | +3.9¢ | – |
-| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +4.2¢ | – |
+| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +4.1¢ | – |
 | 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | +4.6¢ | won $+310.84 |
 | 12-02 14:16 | Cukaricki vs Javor Ivanjica (Serbia - Cup) | NO Reg Time: Cukaricki | 0.45 | 0.50 | +3.3¢ | +3.4¢ | lost $+0.00 |
-| 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +2.8¢ | – |
+| 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +2.8¢ | lost $-16.77 |
 | 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | +8.0¢ | – |
-| 12-02 10:32 | Aris Thessaloniki vs Panserraikos (Greece - Cup) | NO Aris Thessaloniki | 0.12 | 0.16 | +3.5¢ | +4.5¢ | – |
+| 12-02 10:32 | Aris Thessaloniki vs Panserraikos (Greece - Cup) | NO Aris Thessaloniki | 0.12 | 0.16 | +3.5¢ | +4.5¢ | lost $-29.18 |
 | 12-02 10:09 | Michal Milko vs Matthew William Donald (ATP Challenger Trnava - R1) | NO Matthew William Donald | 0.05 | 0.09 | +3.9¢ | +4.2¢ | lost $-106.60 |
 | 12-02 08:45 | Aurora vs PlayTime (Dota 2 - DreamLeague) | YES PlayTime | 0.12 | 0.18 | +4.9¢ | +0.7¢ | – |
 | 12-02 07:38 | Atromitos vs Nestos Chrysoupoli (Greece - Cup) | NO Atromitos Athinon | 0.10 | 0.14 | +3.3¢ | +2.7¢ | – |
