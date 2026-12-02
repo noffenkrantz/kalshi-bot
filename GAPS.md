@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8670 snapshots from 2026-11-25 16:44 to 2026-12-02 17:32 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8672 snapshots from 2026-11-25 16:44 to 2026-12-02 17:42 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-91,432 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+91,434 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 183 simulated bets so far; 182 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 129 of them and Pinnacle moved toward Kalshi's after 118. 156 have settled: 59 won, simulated profit $-388.22 on $3,511 staked.
 
@@ -33,7 +33,7 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 846 | 0% | +0.7¢ | 0% | 12,433 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Netherlands - Cup | 776 | 0% | +2.8¢ | 21% | 70 | 4 | +2.1¢ | $+98.23 |
+| Netherlands - Cup | 777 | 0% | +2.8¢ | 21% | 70 | 4 | +2.0¢ | $+98.23 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | – |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,12 +81,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1295 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1298 | 3.0 pts | 3.2¢ | 3.0¢ | 2.7¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 84 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Finland - SM Liiga | 48 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
-| Spain - Copa del Rey | 40 | 2.7 pts | 2.2¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.4¢ | 32% |
+| Spain - Copa del Rey | 42 | 2.7 pts | 2.3¢ | 2.0¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.5¢ | 33% |
 | NBA | 34 | 3.1 pts | 1.7¢ | 1.7¢ | 1.4¢ | 1.3¢ | 1.1¢ | 0.8¢ | 32% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
 | Greece - Cup | 27 | 3.0 pts | 2.0¢ | 1.8¢ | 1.7¢ | 1.9¢ | 1.8¢ | 1.9¢ | 33% |
@@ -127,5 +127,5 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 00:16 | Anja Stankovic vs Noa Krznaric (ITF Women Heraklion - R2) | YES Noa Krznaric Uygungul | 0.08 | 0.12 | +3.3¢ | +2.1¢ | lost $-33.64 |
 | 12-01 23:44 | Vasilisa Taranova vs Nahjime Dho (ITF Women Monastir - R1) | YES Nahjime Dho | 0.14 | 0.18 | +3.5¢ | +3.7¢ | lost $-18.41 |
 | 12-01 22:57 | Enzo Crevelaro vs Tomas Luna (ITF Men Barueri - R1) | YES Enzo Crevelaro | 0.52 | 0.57 | +3.4¢ | +4.6¢ | – |
-| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.5¢ | – |
+| 12-01 22:43 | Heerenveen vs De Treffers (Netherlands - Cup) | YES Reg Time: Treffers Groesbeek | 0.06 | 0.10 | +3.1¢ | +4.3¢ | – |
 | 12-01 22:18 | Lucia Rodriguez vs Anna Cabassers Morros (ITF Women Melilla - R1) | YES Anna Cabassers Morros | 0.14 | 0.18 | +3.1¢ | +3.4¢ | won $+128.58 |
