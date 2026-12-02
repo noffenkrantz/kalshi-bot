@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7671 snapshots from 2026-11-25 16:44 to 2026-12-02 05:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7675 snapshots from 2026-11-25 16:44 to 2026-12-02 05:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-81,266 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
+81,271 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
 
-167 simulated bets so far; 167 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 121 of them and Pinnacle moved toward Kalshi's after 103. 135 have settled: 54 won, simulated profit $-625.57 on $3,001 staked.
+167 simulated bets so far; 167 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 121 of them and Pinnacle moved toward Kalshi's after 103. 136 have settled: 55 won, simulated profit $-609.07 on $3,101 staked.
 
 ## By league
 
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1103 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1105 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 78 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 61 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.2¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -105,7 +105,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -1.6¢ | – |
 | 12-02 02:28 | Ignacio Parisca vs Gian Luca Tanner (ITF Men Madrid - R1) | YES Gian Luca Tanner | 0.14 | 0.18 | +3.0¢ | +3.6¢ | – |
 | 12-02 02:23 | Andrei Radu vs Daniele Rapagnetta (ITF Men Monastir 2 - R16) | YES Andrei Radu | 0.08 | 0.12 | +3.1¢ | +2.9¢ | – |
-| 12-02 02:18 | Nikola Djosic vs Adrian Arcon (ITF Men Gwalior - R1) | NO Adrian Arcon | 0.85 | 0.91 | +4.8¢ | +5.1¢ | – |
+| 12-02 02:18 | Nikola Djosic vs Adrian Arcon (ITF Men Gwalior - R1) | NO Adrian Arcon | 0.85 | 0.91 | +4.8¢ | +5.1¢ | won $+16.50 |
 | 12-02 01:57 | Lorenzo Bocchi vs Ricardo Sebastian Ramos Vargas (ITF Men Lima - R1) | YES Ricardo sebastian ramos vargas | 0.06 | 0.10 | +3.8¢ | +4.2¢ | – |
 | 12-02 01:45 | Peter Bertran vs Tyler Mercier (ITF Men Punta Cana - R1) | YES Tyler Mercier | 0.22 | 0.27 | +3.8¢ | +5.0¢ | – |
 | 12-02 00:16 | Anja Stankovic vs Noa Krznaric (ITF Women Heraklion - R2) | YES Noa Krznaric Uygungul | 0.08 | 0.12 | +3.3¢ | +3.3¢ | – |
