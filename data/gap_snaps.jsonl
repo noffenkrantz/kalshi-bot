@@ -92339,3 +92339,10 @@
 {"ts":"2026-12-02T19:14:10+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI","league":"WTA 125k Angers - R16","fair":0.5934,"bid":0.59,"ask":0.6,"vol24":247}
 {"ts":"2026-12-02T19:14:10+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC02PRIPIG-PIG","league":"WTA 125k Angers - R16","fair":0.4066,"bid":0.39,"ask":0.41,"vol24":1159}
 {"ts":"2026-12-02T19:15:40+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1413,"bid":0.1,"ask":0.13,"vol24":352}
+{"ts":"2026-12-02T19:21:31+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1413,"bid":0.11,"ask":0.13,"vol24":352}
+{"ts":"2026-12-02T19:22:50+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.6,"ask":0.63,"vol24":5}
+{"ts":"2026-12-02T19:22:50+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1413,"bid":0.1,"ask":0.13,"vol24":352}
+{"ts":"2026-12-02T19:24:40+00:00","ticker":"KXDOTA2GAME-26DEC021300PLATAUR-PLAT","league":"Dota 2 - DreamLeague","fair":0.1413,"bid":0.1,"ask":0.12,"vol24":782}
+{"ts":"2026-12-02T19:24:40+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6657,"bid":0.58,"ask":0.63,"vol24":5}
+{"ts":"2026-12-02T19:24:40+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2004,"bid":0.11,"ask":0.13,"vol24":1342}
+{"ts":"2026-12-02T19:24:40+00:00","ticker":"KXVALORANTGAME-26DEC021700QOROAFS-OAFS","league":"Valorant - Americas Kickoff: NA Qualifier","fair":0.6003,"bid":0.66,"ask":0.67,"vol24":1936}
