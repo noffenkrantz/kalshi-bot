@@ -86599,3 +86599,7 @@
 {"ts":"2026-12-02T10:18:08+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4293,"bid":0.39,"ask":0.41,"vol24":510}
 {"ts":"2026-12-02T10:18:08+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4055,"bid":0.38,"ask":0.39,"vol24":510}
 {"ts":"2026-12-02T10:24:27+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2339,"bid":0.17,"ask":0.19,"vol24":334}
+{"ts":"2026-12-02T10:30:47+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.68,"vol24":2569}
+{"ts":"2026-12-02T10:31:18+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2622,"bid":0.26,"ask":0.27,"vol24":816}
+{"ts":"2026-12-02T10:31:18+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.66,"vol24":2569}
+{"ts":"2026-12-02T10:32:10+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8371,"bid":0.88,"ask":0.89,"vol24":342}
