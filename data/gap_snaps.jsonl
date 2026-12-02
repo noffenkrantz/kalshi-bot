@@ -92927,3 +92927,5 @@
 {"ts":"2026-12-02T20:59:54+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.6413,"bid":0.55,"ask":0.57,"vol24":1024}
 {"ts":"2026-12-02T21:00:01+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.6345,"bid":0.55,"ask":0.57,"vol24":1024}
 {"ts":"2026-12-02T21:00:01+00:00","ticker":"KXVALORANTGAME-26DEC021700QOROAFS-OAFS","league":"Valorant - Americas Kickoff: NA Qualifier","fair":0.6454,"bid":0.65,"ask":0.67,"vol24":2031}
+{"ts":"2026-12-02T21:01:23+00:00","ticker":"KXVALORANTGAME-26DEC021700QOROAFS-OAFS","league":"Valorant - Americas Kickoff: NA Qualifier","fair":0.6454,"bid":0.65,"ask":0.66,"vol24":2031}
+{"ts":"2026-12-02T21:01:54+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2523,"bid":0.17,"ask":0.21,"vol24":243}
