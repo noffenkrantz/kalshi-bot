@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8102 snapshots from 2026-11-25 16:44 to 2026-12-02 10:02 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8109 snapshots from 2026-11-25 16:44 to 2026-12-02 10:09 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-85,881 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
+85,893 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
 
-175 simulated bets so far; 175 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 124 of them and Pinnacle moved toward Kalshi's after 115. 137 have settled: 55 won, simulated profit $-642.71 on $3,135 staked.
+176 simulated bets so far; 175 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 125 of them and Pinnacle moved toward Kalshi's after 115. 137 have settled: 55 won, simulated profit $-642.71 on $3,135 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 5504 | 17% | +2.7¢ | 10% | 724 | 5 | +6.9¢ | $-29.92 |
+| NCAA | 5505 | 17% | +2.7¢ | 10% | 723 | 5 | +6.9¢ | $-29.92 |
 | NHL | 2442 | 0% | +0.8¢ | 1% | 2,431 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2301 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
@@ -38,7 +38,7 @@
 | Netherlands - Cup | 693 | 0% | +2.8¢ | 21% | 48 | 4 | +1.6¢ | $+98.23 |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
 | ITF Men Barueri - R1 | 687 | 1% | +2.3¢ | 3% | 84 | 3 | +2.6¢ | – |
-| ITF Men Heraklion - R1 | 684 | 1% | +1.5¢ | 0% | 741 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 685 | 1% | +1.5¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -58,10 +58,10 @@
 | Czech Republic - First Liga | 558 | 0% | +0.6¢ | 0% | 1 | 0 | – | – |
 | USA - Major League Soccer | 555 | 0% | +0.6¢ | 0% | 1,032 | 0 | – | – |
 | Germany - Bundesliga 2 | 549 | 0% | +0.5¢ | 0% | 1 | 0 | – | – |
+| ITF Women Melilla - R1 | 547 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+0.00 |
 | AFC - Champions League Elite | 546 | 0% | +1.0¢ | 0% | 554 | 0 | – | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
-| ITF Women Melilla - R1 | 539 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+0.00 |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | France - Ligue 1 | 528 | 0% | +0.4¢ | 0% | 431 | 0 | – | – |
 | Netherlands - Eredivisie | 516 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
@@ -81,13 +81,13 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1187 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1188 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 78 | 2.6 pts | 2.1¢ | 2.0¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 13% |
 | Bolivia - Primera Division | 65 | 3.8 pts | 3.7¢ | 3.0¢ | 2.4¢ | 2.1¢ | 2.1¢ | 2.0¢ | 17% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
+| Finland - SM Liiga | 34 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 18% |
 | Spain - Copa del Rey | 34 | 2.8 pts | 2.3¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.5¢ | 1.4¢ | 35% |
 | NBA | 33 | 3.1 pts | 1.7¢ | 1.7¢ | 1.4¢ | 1.2¢ | 1.1¢ | 0.7¢ | 33% |
-| Finland - SM Liiga | 33 | 2.9 pts | 2.4¢ | 2.2¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 18% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
 | Israel - National League | 25 | 3.5 pts | 14.5¢ | 14.5¢ | 15.1¢ | 15.0¢ | 13.9¢ | 14.1¢ | 8% |
 | AFC - Champions League 2 | 23 | 3.3 pts | 2.9¢ | 2.9¢ | 3.9¢ | 4.1¢ | 4.4¢ | 4.2¢ | 17% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-02 10:09 | Michal Milko vs Matthew William Donald (ATP Challenger Trnava - R1) | NO Matthew William Donald | 0.05 | 0.09 | +3.9¢ | – | – |
 | 12-02 08:45 | Aurora vs PlayTime (Dota 2 - DreamLeague) | YES PlayTime | 0.12 | 0.18 | +4.9¢ | +3.6¢ | – |
 | 12-02 07:38 | Atromitos vs Nestos Chrysoupoli (Greece - Cup) | NO Atromitos Athinon | 0.10 | 0.14 | +3.3¢ | +2.6¢ | – |
 | 12-02 07:28 | Allegra Korpanec Davies vs Madison Sieg (ITF Women Boca Raton - R1) | YES Allegra Korpanec Davies | 0.13 | 0.17 | +3.5¢ | +4.3¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-01 20:30 | Capucine Cedillo- Vayson De Pradenne vs Yasmine Mansouri (ITF Women Monastir - R1) | YES Capucine Cedillo- Vayson de Pradenne | 0.21 | 0.27 | +4.5¢ | +5.2¢ | – |
 | 12-01 19:46 | London Lions vs Caledonia Gladiators (British - SLB) | YES Caledonia Gladiators | 0.20 | 0.25 | +3.5¢ | +3.4¢ | – |
 | 12-01 19:36 | BC Prievidza vs BC Slovan Bratislava (Slovakia - Extraliga) | YES BC Slovan Bratislava | 0.41 | 0.48 | +5.5¢ | +1.9¢ | – |
-| 12-01 19:25 | Juan Sebastian Osorio vs Miguel Tobon (ATP Challenger Bogota - R1) | YES Juan Sebastian Osorio | 0.15 | 0.19 | +3.4¢ | +4.3¢ | lost $-105.85 |

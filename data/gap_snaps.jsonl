@@ -85879,3 +85879,15 @@
 {"ts":"2026-12-02T10:01:35+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.43,"ask":0.46,"vol24":770}
 {"ts":"2026-12-02T10:02:42+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.44,"ask":0.46,"vol24":770}
 {"ts":"2026-12-02T10:02:42+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.67,"vol24":2674}
+{"ts":"2026-12-02T10:04:21+00:00","ticker":"KXITFWMATCH-26DEC02RODCAB-CAB","league":"ITF Women Melilla - R1","fair":0.1769,"bid":0.14,"ask":0.15,"vol24":54}
+{"ts":"2026-12-02T10:04:21+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.67,"vol24":2674}
+{"ts":"2026-12-02T10:04:51+00:00","ticker":"KXITFWMATCH-26DEC02RODCAB-CAB","league":"ITF Women Melilla - R1","fair":0.1769,"bid":0.16,"ask":0.17,"vol24":54}
+{"ts":"2026-12-02T10:05:25+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6962,"bid":0.58,"ask":0.64,"vol24":9}
+{"ts":"2026-12-02T10:05:25+00:00","ticker":"KXITFWMATCH-26DEC02RODCAB-CAB","league":"ITF Women Melilla - R1","fair":0.1769,"bid":0.15,"ask":0.17,"vol24":54}
+{"ts":"2026-12-02T10:05:25+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.45,"ask":0.46,"vol24":770}
+{"ts":"2026-12-02T10:05:58+00:00","ticker":"KXITFWMATCH-26DEC02FERGAD-GAD","league":"ITF Women Lousada - R1","fair":0.2493,"bid":0.23,"ask":0.25,"vol24":332}
+{"ts":"2026-12-02T10:08:17+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.42,"ask":0.44,"vol24":770}
+{"ts":"2026-12-02T10:08:49+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.48,"ask":0.49,"vol24":770}
+{"ts":"2026-12-02T10:09:22+00:00","ticker":"KXITFWMATCH-26DEC02RODCAB-CAB","league":"ITF Women Melilla - R1","fair":0.1769,"bid":0.14,"ask":0.15,"vol24":54}
+{"ts":"2026-12-02T10:09:22+00:00","ticker":"KXATPCHALLENGERMATCH-26DEC02MILDON-DON","league":"ATP Challenger Trnava - R1","fair":0.9078,"bid":0.95,"ask":0.96,"vol24":3215}
+{"ts":"2026-12-02T10:09:22+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4658,"bid":0.52,"ask":0.53,"vol24":770}
