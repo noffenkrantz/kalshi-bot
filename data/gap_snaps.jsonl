@@ -89034,3 +89034,12 @@
 {"ts":"2026-12-02T13:53:00+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8239,"bid":0.84,"ask":0.86,"vol24":860}
 {"ts":"2026-12-02T13:53:00+00:00","ticker":"KXLIIGAGAME-26DEC021130LUKKOO-KOO","league":"Finland - SM Liiga","fair":0.3646,"bid":0.33,"ask":0.36,"vol24":50}
 {"ts":"2026-12-02T13:53:32+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8239,"bid":0.85,"ask":0.86,"vol24":860}
+{"ts":"2026-12-02T13:58:01+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.22,"bid":0.12,"ask":0.14,"vol24":494}
+{"ts":"2026-12-02T13:59:02+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6953,"bid":0.58,"ask":0.62,"vol24":4}
+{"ts":"2026-12-02T13:59:02+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.22,"bid":0.11,"ask":0.15,"vol24":494}
+{"ts":"2026-12-02T13:59:35+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.22,"bid":0.12,"ask":0.15,"vol24":494}
+{"ts":"2026-12-02T14:02:10+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6953,"bid":0.58,"ask":0.63,"vol24":4}
+{"ts":"2026-12-02T14:03:13+00:00","ticker":"KXITFWMATCH-26DEC02KORSIE-KOR","league":"ITF Women Boca Raton - R1","fair":0.1634,"bid":0.13,"ask":0.15,"vol24":635}
+{"ts":"2026-12-02T14:04:40+00:00","ticker":"KXITFMATCH-26DEC02DUSRAK-DUS","league":"ITF Men Tallahassee - R1","fair":0.7602,"bid":0.76,"ask":0.79,"vol24":1765}
+{"ts":"2026-12-02T14:04:49+00:00","ticker":"KXGRECUPGAME-26DEC02ARISPFC-ARIS","league":"Greece - Cup","fair":0.8359,"bid":0.86,"ask":0.87,"vol24":860}
+{"ts":"2026-12-02T14:04:49+00:00","ticker":"KXITFMATCH-26DEC02DUSRAK-DUS","league":"ITF Men Tallahassee - R1","fair":0.7602,"bid":0.76,"ask":0.78,"vol24":1765}
