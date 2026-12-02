@@ -85850,3 +85850,15 @@
 {"ts":"2026-12-02T09:45:45+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.67,"vol24":2707}
 {"ts":"2026-12-02T09:46:15+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6962,"bid":0.58,"ask":0.62,"vol24":9}
 {"ts":"2026-12-02T09:46:15+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.64,"ask":0.67,"vol24":2707}
+{"ts":"2026-12-02T09:46:55+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.17,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T09:46:55+00:00","ticker":"KXITFMATCH-26DEC01BORHAS-HAS","league":"ITF Men Heraklion - R1","fair":0.6579,"bid":0.63,"ask":0.67,"vol24":2707}
+{"ts":"2026-12-02T09:47:29+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.18,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T09:47:29+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4293,"bid":0.39,"ask":0.42,"vol24":1123}
+{"ts":"2026-12-02T09:50:20+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.17,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T09:50:51+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6962,"bid":0.58,"ask":0.63,"vol24":9}
+{"ts":"2026-12-02T09:50:51+00:00","ticker":"KXNBBGAME-26DEC021730UNIFCDS-CDS","league":"Brazil - Novo Basquete Brasil","fair":0.2479,"bid":0.18,"ask":0.22,"vol24":0}
+{"ts":"2026-12-02T09:51:22+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7342,"bid":0.69,"ask":0.71,"vol24":1673}
+{"ts":"2026-12-02T09:51:22+00:00","ticker":"KXSBLGAME-26DEC021200BRAPRI-BRA","league":"Slovakia - Extraliga","fair":0.4293,"bid":0.39,"ask":0.41,"vol24":1123}
+{"ts":"2026-12-02T09:51:47+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5739,"bid":0.57,"ask":0.58,"vol24":751}
+{"ts":"2026-12-02T09:51:58+00:00","ticker":"KXITFWMATCH-26DEC02KORSIE-KOR","league":"ITF Women Boca Raton - R1","fair":0.1733,"bid":0.12,"ask":0.16,"vol24":607}
+{"ts":"2026-12-02T09:51:58+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6962,"bid":0.58,"ask":0.62,"vol24":9}
