@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8752 snapshots from 2026-11-25 16:44 to 2026-12-02 19:37 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8759 snapshots from 2026-11-25 16:44 to 2026-12-02 19:42 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-92,367 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+92,376 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-187 simulated bets so far; 187 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 133 of them and Pinnacle moved toward Kalshi's after 121. 164 have settled: 60 won, simulated profit $-536.02 on $3,659 staked.
+187 simulated bets so far; 187 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 133 of them and Pinnacle moved toward Kalshi's after 121. 165 have settled: 60 won, simulated profit $-539.01 on $3,662 staked.
 
 ## By league
 
@@ -17,7 +17,7 @@
 | NCAA | 6010 | 16% | +2.5¢ | 9% | 686 | 5 | +6.3¢ | $-29.92 |
 | NHL | 2502 | 0% | +0.8¢ | 1% | 2,542 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2461 | 2% | +0.8¢ | 0% | 2 | 3 | +5.0¢ | $+2.48 |
-| NBA | 2372 | 0% | +1.0¢ | 3% | 36,338 | 10 | +1.0¢ | $-12.27 |
+| NBA | 2373 | 0% | +1.0¢ | 3% | 36,375 | 10 | +1.0¢ | $-12.27 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | Spain - Copa del Rey | 1724 | 0% | +1.4¢ | 0% | 330 | 5 | +6.2¢ | $+6.87 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
@@ -34,7 +34,7 @@
 | Spain - La Liga | 852 | 0% | +0.7¢ | 0% | 12,654 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
 | Netherlands - Cup | 783 | 0% | +2.8¢ | 20% | 70 | 4 | +2.0¢ | $+90.10 |
-| ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $-0.70 |
+| ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $-3.69 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1335 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1336 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 85 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -122,7 +122,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 04:25 | Gabrielle Leslie vs Micaela Pestana Gonzales (ITF Women Lima - R1) | YES Micaela Pestana Gonzales | 0.17 | 0.23 | +5.1¢ | -0.4¢ | – |
 | 12-02 04:07 | Patricia Georgiana Goina vs Carlota Martinez Cirez (ITF Women Heraklion - R2) | YES Patricia Georgiana Goina | 0.08 | 0.12 | +3.6¢ | +2.2¢ | lost $-2.13 |
 | 12-02 03:47 | Notre Dame vs Vanderbilt (NCAA) | YES Vanderbilt | 0.63 | 0.72 | +7.5¢ | +3.6¢ | – |
-| 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -2.2¢ | – |
+| 12-02 02:47 | Bruno Vieira Alves Malacarne vs Andre Bruno (ITF Men Barueri - R1) | YES Andre Bruno | 0.48 | 0.55 | +5.4¢ | -2.2¢ | lost $-2.99 |
 | 12-02 02:28 | Ignacio Parisca vs Gian Luca Tanner (ITF Men Madrid - R1) | YES Gian Luca Tanner | 0.14 | 0.18 | +3.0¢ | +2.3¢ | lost $-1.34 |
 | 12-02 02:23 | Andrei Radu vs Daniele Rapagnetta (ITF Men Monastir 2 - R16) | YES Andrei Radu | 0.08 | 0.12 | +3.1¢ | +2.9¢ | lost $-2.13 |
 | 12-02 02:18 | Nikola Djosic vs Adrian Arcon (ITF Men Gwalior - R1) | NO Adrian Arcon | 0.85 | 0.91 | +4.8¢ | +5.1¢ | won $+16.50 |
