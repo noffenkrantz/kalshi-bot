@@ -79359,3 +79359,9 @@
 {"ts":"2026-12-02T02:21:59+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.62,"ask":0.71,"vol24":1077}
 {"ts":"2026-12-02T02:22:30+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.65,"ask":0.71,"vol24":1077}
 {"ts":"2026-12-02T02:23:03+00:00","ticker":"KXITFMATCH-26DEC02RADRAP-RAD","league":"ITF Men Monastir 2 - R16","fair":0.1163,"bid":0.07,"ask":0.08,"vol24":0}
+{"ts":"2026-12-02T02:25:06+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.12,"ask":0.19,"vol24":319}
+{"ts":"2026-12-02T02:27:13+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.16,"ask":0.17,"vol24":319}
+{"ts":"2026-12-02T02:27:44+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.25,"ask":0.26,"vol24":181}
+{"ts":"2026-12-02T02:28:21+00:00","ticker":"KXITFMATCH-26DEC01DJOARC-ARC","league":"ITF Men Gwalior - R1","fair":0.0935,"bid":0.09,"ask":0.12,"vol24":4471}
+{"ts":"2026-12-02T02:28:21+00:00","ticker":"KXITFMATCH-26DEC02PARTAN-TAN","league":"ITF Men Madrid - R1","fair":0.1786,"bid":0.13,"ask":0.14,"vol24":171}
+{"ts":"2026-12-02T02:28:21+00:00","ticker":"KXITFMATCH-26DEC02BERMER-MER","league":"ITF Men Punta Cana - R1","fair":0.2702,"bid":0.2,"ask":0.22,"vol24":266}
