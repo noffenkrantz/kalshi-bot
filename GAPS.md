@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8706 snapshots from 2026-11-25 16:44 to 2026-12-02 18:28 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8709 snapshots from 2026-11-25 16:44 to 2026-12-02 18:37 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-91,872 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+91,877 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 184 simulated bets so far; 184 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 131 of them and Pinnacle moved toward Kalshi's after 120. 158 have settled: 59 won, simulated profit $-389.44 on $3,512 staked.
 
@@ -26,7 +26,7 @@
 | England - Premier League | 1347 | 0% | +0.5¢ | 0% | 6,835 | 0 | – | – |
 | Russia - Kontinental Hockey League | 1327 | 0% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1197 | 0% | +0.6¢ | 0% | 354 | 0 | – | – |
-| Bolivia - Primera Division | 1081 | 0% | +1.9¢ | 2% | 307 | 6 | +3.6¢ | $-171.22 |
+| Bolivia - Primera Division | 1082 | 0% | +1.9¢ | 2% | 310 | 6 | +3.6¢ | $-171.22 |
 | Finland - SM Liiga | 1023 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | – |
 | Australia - WNBL | 977 | 69% | +2.7¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 900 | 1% | +1.3¢ | 0% | 840 | 2 | +2.6¢ | – |
@@ -81,12 +81,12 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1312 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
+| All | 1322 | 3.0 pts | 3.2¢ | 3.0¢ | 2.6¢ | 2.5¢ | 2.3¢ | 2.4¢ | 21% |
 | NCAA | 85 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.3¢ | 12% |
 | Bolivia - Primera Division | 67 | 3.7 pts | 3.6¢ | 2.9¢ | 2.3¢ | 2.1¢ | 2.1¢ | 2.0¢ | 18% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
+| Spain - Copa del Rey | 54 | 2.7 pts | 2.4¢ | 2.1¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.5¢ | 30% |
 | Finland - SM Liiga | 48 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
-| Spain - Copa del Rey | 48 | 2.7 pts | 2.3¢ | 2.1¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.4¢ | 31% |
 | NBA | 37 | 3.2 pts | 1.8¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 0.8¢ | 30% |
 | USA - American Hockey League | 31 | 2.9 pts | 3.3¢ | 3.0¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 13% |
 | Greece - Cup | 27 | 3.0 pts | 2.0¢ | 1.8¢ | 1.7¢ | 1.9¢ | 1.8¢ | 1.9¢ | 33% |
@@ -101,7 +101,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 |---|---|---|---|---|---|---|---|
 | 12-02 18:00 | Detroit Pistons vs Memphis Grizzlies (NBA) | YES Memphis | 0.38 | 0.44 | +3.9¢ | +1.7¢ | – |
 | 12-02 17:20 | Liquid vs CyberHero (Dota 2 - DreamLeague) | YES CyberHero | 0.09 | 0.13 | +3.9¢ | +3.9¢ | – |
-| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +3.8¢ | – |
+| 12-02 16:41 | Bourges Basket vs AZS UMCS Lublin (Europe - Euroleague Women) | YES AZS UMCS Lublin | 0.05 | 0.09 | +3.4¢ | +4.2¢ | – |
 | 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | +4.6¢ | won $+310.84 |
 | 12-02 14:16 | Cukaricki vs Javor Ivanjica (Serbia - Cup) | NO Reg Time: Cukaricki | 0.45 | 0.50 | +3.3¢ | +3.4¢ | lost $+0.00 |
 | 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +2.8¢ | – |
