@@ -77810,3 +77810,16 @@
 {"ts":"2026-12-02T00:50:21+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.13,"ask":0.2,"vol24":316}
 {"ts":"2026-12-02T00:54:38+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.13,"ask":0.22,"vol24":316}
 {"ts":"2026-12-02T00:56:48+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.22,"vol24":316}
+{"ts":"2026-12-02T00:57:58+00:00","ticker":"KXITFWMATCH-26DEC02SZAMAT-SZA","league":"ITF Women Heraklion - R2","fair":0.0958,"bid":0.05,"ask":0.07,"vol24":302}
+{"ts":"2026-12-02T00:59:01+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T01:00:35+00:00","ticker":"KXITFWMATCH-26DEC02CEDMAN-CED","league":"ITF Women Monastir - R1","fair":0.2663,"bid":0.25,"ask":0.26,"vol24":132}
+{"ts":"2026-12-02T01:00:35+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.2,"vol24":316}
+{"ts":"2026-12-02T01:02:42+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.22,"vol24":316}
+{"ts":"2026-12-02T01:03:14+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.21,"vol24":316}
+{"ts":"2026-12-02T01:04:15+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.2,"vol24":316}
+{"ts":"2026-12-02T01:04:45+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0889,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T01:04:45+00:00","ticker":"KXITFWMATCH-26DEC02BIEPAR-PAR","league":"ITF Women Melilla - R1","fair":0.4653,"bid":0.42,"ask":0.46,"vol24":693}
+{"ts":"2026-12-02T01:04:45+00:00","ticker":"KXSLBGAME-26DEC021430CALLIO-CAL","league":"British - SLB","fair":0.2238,"bid":0.14,"ask":0.19,"vol24":316}
+{"ts":"2026-12-02T01:05:17+00:00","ticker":"KXITFMATCH-26DEC02PERROD-ROD","league":"ITF Men Barueri - R1","fair":0.7106,"bid":0.64,"ask":0.69,"vol24":1077}
+{"ts":"2026-12-02T01:06:34+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0907,"bid":0.05,"ask":0.06,"vol24":124}
+{"ts":"2026-12-02T01:06:37+00:00","ticker":"KXKNVBCUPGAME-26DEC02HEETRE-TRE","league":"Netherlands - Cup","fair":0.0923,"bid":0.05,"ask":0.06,"vol24":124}
