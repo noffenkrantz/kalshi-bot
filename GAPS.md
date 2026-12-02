@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 8093 snapshots from 2026-11-25 16:44 to 2026-12-02 09:51 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 8102 snapshots from 2026-11-25 16:44 to 2026-12-02 10:02 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-85,864 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
+85,881 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.3% could be bought at a 3¢+ edge after fees.
 
 175 simulated bets so far; 175 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 124 of them and Pinnacle moved toward Kalshi's after 115. 137 have settled: 55 won, simulated profit $-642.71 on $3,135 staked.
 
@@ -25,7 +25,7 @@
 | Spain - Copa del Rey | 1391 | 0% | +1.5¢ | 0% | 330 | 4 | +6.6¢ | $+6.87 |
 | Russia - Kontinental Hockey League | 1239 | 0% | +0.9¢ | 0% | 0 | 1 | +4.2¢ | $+0.00 |
 | England - Premier League | 1131 | 0% | +0.5¢ | 0% | 5,641 | 0 | – | – |
-| Bolivia - Primera Division | 1004 | 0% | +1.9¢ | 2% | 320 | 6 | +3.7¢ | $-171.22 |
+| Bolivia - Primera Division | 1006 | 0% | +1.9¢ | 2% | 325 | 6 | +3.7¢ | $-171.22 |
 | Australia - WNBL | 959 | 69% | +2.7¢ | 7% | 25 | 2 | +6.9¢ | $-0.04 |
 | Brazil - Serie A | 927 | 0% | +0.5¢ | 0% | 314 | 0 | – | – |
 | Finland - SM Liiga | 892 | 4% | +0.9¢ | 0% | 0 | 0 | – | – |
@@ -37,8 +37,8 @@
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Netherlands - Cup | 693 | 0% | +2.8¢ | 21% | 48 | 4 | +1.6¢ | $+98.23 |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
-| ITF Men Barueri - R1 | 685 | 1% | +2.3¢ | 3% | 84 | 3 | +2.6¢ | – |
-| ITF Men Heraklion - R1 | 683 | 1% | +1.5¢ | 0% | 741 | 2 | +2.6¢ | – |
+| ITF Men Barueri - R1 | 687 | 1% | +2.3¢ | 3% | 84 | 3 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 684 | 1% | +1.5¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Spain - Segunda Division | 660 | 0% | +0.5¢ | 0% | 4 | 0 | – | – |
 | Italy - Serie C Group A | 660 | 0% | +0.8¢ | 0% | 0 | 0 | – | – |
@@ -61,8 +61,8 @@
 | AFC - Champions League Elite | 546 | 0% | +1.0¢ | 0% | 554 | 0 | – | – |
 | Germany - DEL | 543 | 18% | +1.5¢ | 3% | 0 | 3 | +6.2¢ | $+0.00 |
 | Chile - Primera Division | 540 | 0% | +0.6¢ | 0% | 29 | 0 | – | – |
+| ITF Women Melilla - R1 | 539 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+0.00 |
 | Sweden - SHL | 538 | 3% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
-| ITF Women Melilla - R1 | 535 | 2% | +1.6¢ | 3% | 61 | 3 | +4.2¢ | $+0.00 |
 | France - Ligue 1 | 528 | 0% | +0.4¢ | 0% | 431 | 0 | – | – |
 | Netherlands - Eredivisie | 516 | 0% | +0.6¢ | 0% | 25 | 0 | – | – |
 | ITF Men Monastir - R1 | 516 | 0% | +1.7¢ | 1% | 28 | 2 | +7.7¢ | $-1.62 |
