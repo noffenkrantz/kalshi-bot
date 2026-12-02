@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 7527 snapshots from 2026-11-25 16:44 to 2026-12-02 03:32 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 7538 snapshots from 2026-11-25 16:44 to 2026-12-02 03:43 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-80,226 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
+80,239 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.2% could be bought at a 3¢+ edge after fees.
 
-164 simulated bets so far; 164 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 118 of them and Pinnacle moved toward Kalshi's after 98. 135 have settled: 54 won, simulated profit $-625.57 on $3,001 staked.
+164 simulated bets so far; 164 have a closing price. Average edge when placed +4.0¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 119 of them and Pinnacle moved toward Kalshi's after 98. 135 have settled: 54 won, simulated profit $-625.57 on $3,001 staked.
 
 ## By league
 
@@ -71,7 +71,7 @@
 | Mexico - Liga MX | 474 | 0% | +0.6¢ | 0% | 9,173 | 0 | – | – |
 | ATP Challenger Hersonissos - R1 | 462 | 0% | +1.2¢ | 0% | 1,064 | 1 | +4.1¢ | $+0.00 |
 | Ecuador - Serie A | 450 | 0% | +0.4¢ | 0% | 146 | 0 | – | – |
-| ITF Men Heraklion - R1 | 447 | 0% | +1.7¢ | 0% | 478 | 2 | +2.6¢ | – |
+| ITF Men Heraklion - R1 | 448 | 0% | +1.7¢ | 0% | 481 | 2 | +2.6¢ | – |
 | South Africa - PSL | 445 | 0% | +1.1¢ | 0% | 0 | 1 | +3.5¢ | $+0.47 |
 | Netherlands - Eerste Divisie | 443 | 0% | +0.9¢ | 0% | 1 | 1 | +4.5¢ | – |
 
