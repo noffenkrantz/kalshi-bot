@@ -104578,3 +104578,20 @@
 {"ts":"2026-12-03T13:36:21+00:00","ticker":"KXNCAAWBGAME-26DEC03CSBUCSB-UCSB","league":"NCAA","fair":0.8123,"bid":0.93,"ask":0.96,"vol24":14}
 {"ts":"2026-12-03T13:36:21+00:00","ticker":"KXVALORANTGAME-26DEC031230FIREPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.2873,"bid":0.28,"ask":0.29,"vol24":365}
 {"ts":"2026-12-03T13:36:21+00:00","ticker":"KXNCAAWBGAME-26DEC03CSBUCSB-UCSB","league":"NCAA","fair":0.7963,"bid":0.93,"ask":0.96,"vol24":14}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXCS2GAME-26DEC031700GLSISG-ISG","league":"CS2 - ESL Challenger League South America","fair":0.2528,"bid":0.22,"ask":0.23,"vol24":88}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.65,"bid":0.51,"ask":0.54,"vol24":812}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXITFWMATCH-26DEC03ZAMCEX-ZAM","league":"ITF Women Punta Cana - R16","fair":0.1014,"bid":0.06,"ask":0.08,"vol24":322}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.12,"vol24":175}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXBSNFGAME-26DEC031900ISACAG-CAG","league":"Puerto Rico - Superior Nacional Women","fair":0.59,"bid":0.47,"ask":0.55,"vol24":2}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.74,"ask":0.76,"vol24":1451}
+{"ts":"2026-12-03T13:36:41+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.4941,"bid":0.53,"ask":0.54,"vol24":23705}
+{"ts":"2026-12-03T13:37:11+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.4863,"bid":0.53,"ask":0.54,"vol24":23705}
+{"ts":"2026-12-03T13:37:43+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.5279,"bid":0.53,"ask":0.54,"vol24":915}
+{"ts":"2026-12-03T13:38:16+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.5279,"bid":0.52,"ask":0.53,"vol24":915}
+{"ts":"2026-12-03T13:40:17+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.4934,"bid":0.53,"ask":0.54,"vol24":23705}
+{"ts":"2026-12-03T13:40:26+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.483,"bid":0.53,"ask":0.54,"vol24":23705}
+{"ts":"2026-12-03T13:42:56+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.5279,"bid":0.51,"ask":0.52,"vol24":915}
+{"ts":"2026-12-03T13:45:02+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.364,"bid":0.34,"ask":0.35,"vol24":828}
+{"ts":"2026-12-03T13:45:02+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.74,"ask":0.77,"vol24":1451}
+{"ts":"2026-12-03T13:45:34+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.75,"ask":0.77,"vol24":1451}
+{"ts":"2026-12-03T13:46:04+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.364,"bid":0.34,"ask":0.36,"vol24":828}
