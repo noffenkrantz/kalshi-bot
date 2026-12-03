@@ -103266,3 +103266,6 @@
 {"ts":"2026-12-03T11:34:11+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6542,"bid":0.65,"ask":0.66,"vol24":1153}
 {"ts":"2026-12-03T11:34:11+00:00","ticker":"KXITFMATCH-26DEC02CIACUE-CIA","league":"ITF Men Santa Cruz - R1","fair":0.1783,"bid":0.12,"ask":0.16,"vol24":424}
 {"ts":"2026-12-03T11:34:44+00:00","ticker":"KXITFMATCH-26DEC02CIACUE-CIA","league":"ITF Men Santa Cruz - R1","fair":0.1783,"bid":0.13,"ask":0.16,"vol24":424}
+{"ts":"2026-12-03T11:36:17+00:00","ticker":"KXCS2GAME-26DEC031700BSTMEI-BST","league":"CS2 - ESL Challenger League South America","fair":0.8344,"bid":0.81,"ask":0.82,"vol24":538}
+{"ts":"2026-12-03T11:36:50+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.22,"ask":0.32,"vol24":144}
+{"ts":"2026-12-03T11:36:50+00:00","ticker":"KXIBPLGAME-26DEC031415ALFNJA-ALF","league":"Iceland - Premier League","fair":0.6732,"bid":0.72,"ask":0.73,"vol24":0}
