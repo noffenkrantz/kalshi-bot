@@ -1,17 +1,19 @@
 {
- "ts": "2026-12-03T05:49:31+00:00",
+ "ts": "2026-12-03T05:59:31+00:00",
  "mode": "live",
  "running_since": "2026-11-30T02:06:17+00:00",
  "paired_games": 251,
  "paired_prices": 532,
- "polls_ok": 665110,
- "last_poll_ok": "2026-12-03T05:49:31+00:00",
- "pinnacle_changes_seen": 1274421,
+ "polls_ok": 666794,
+ "last_poll_ok": "2026-12-03T05:59:31+00:00",
+ "pinnacle_changes_seen": 1277033,
  "moves_logged": 683,
  "moves_waiting": 0,
  "bets_placed": 127,
- "pinnapi_requests": 666636,
- "slowed_sports": [],
+ "pinnapi_requests": 668320,
+ "slowed_sports": [
+  "tennis"
+ ],
  "kalshi_batch_reads": true,
  "last_error": "2026-12-03T05:43:37+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
  "last_pairing": {
