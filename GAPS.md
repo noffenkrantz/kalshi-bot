@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9697 snapshots from 2026-11-25 16:44 to 2026-12-03 10:44 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9714 snapshots from 2026-11-25 16:44 to 2026-12-03 10:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-102,659 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+102,681 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 223 simulated bets so far; 223 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 140. 186 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 6474 | 15% | +2.8¢ | 10% | 722 | 6 | +8.1¢ | $-29.92 |
+| NCAA | 6475 | 15% | +2.9¢ | 10% | 722 | 6 | +8.1¢ | $-29.92 |
 | NHL | 2802 | 0% | +0.7¢ | 1% | 2,338 | 1 | +4.1¢ | $+60.85 |
 | NBA | 2654 | 0% | +1.0¢ | 4% | 39,416 | 11 | -0.3¢ | $-114.41 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
@@ -29,7 +29,7 @@
 | Bolivia - Primera Division | 1260 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
 | Finland - SM Liiga | 1053 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | ITF Men Heraklion - R1 | 1050 | 2% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
-| ITF Men Santa Cruz - R1 | 1016 | 2% | +2.1¢ | 4% | 829 | 5 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 1027 | 2% | +2.1¢ | 4% | 829 | 5 | +4.2¢ | $+24.16 |
 | Australia - WNBL | 1013 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | Netherlands - Cup | 933 | 1% | +2.6¢ | 17% | 74 | 4 | +2.0¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
@@ -41,7 +41,7 @@
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | ATP Challenger Hersonissos - R1 | 724 | 0% | +1.1¢ | 0% | 1,291 | 1 | +4.1¢ | $+0.00 |
-| Dota 2 - DreamLeague | 706 | 2% | +2.0¢ | 8% | 137 | 4 | +3.5¢ | $-106.23 |
+| Dota 2 - DreamLeague | 707 | 2% | +2.0¢ | 8% | 137 | 4 | +3.5¢ | $-106.23 |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
 | ITF Women Heraklion - R2 | 664 | 0% | +1.8¢ | 2% | 117 | 3 | +2.4¢ | $-37.44 |
 | Italy - Serie C Group C | 663 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
