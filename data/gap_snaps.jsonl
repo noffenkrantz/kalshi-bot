@@ -94703,3 +94703,18 @@
 {"ts":"2026-12-02T23:59:28+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.554,"bid":0.58,"ask":0.59,"vol24":1062}
 {"ts":"2026-12-03T00:00:02+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5493,"bid":0.57,"ask":0.58,"vol24":1062}
 {"ts":"2026-12-03T00:00:02+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.21,"ask":0.44,"vol24":114}
+{"ts":"2026-12-03T00:00:48+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6726,"bid":0.6,"ask":0.64,"vol24":15}
+{"ts":"2026-12-03T00:01:57+00:00","ticker":"KXNBAGAME-26DEC02NYKMIL-NYK","league":"NBA","fair":0.6535,"bid":0.66,"ask":0.67,"vol24":59865}
+{"ts":"2026-12-03T00:02:36+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5455,"bid":0.57,"ask":0.58,"vol24":1062}
+{"ts":"2026-12-03T00:02:52+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5354,"bid":0.56,"ask":0.57,"vol24":1062}
+{"ts":"2026-12-03T00:03:31+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5354,"bid":0.62,"ask":0.63,"vol24":1117}
+{"ts":"2026-12-03T00:03:31+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.23,"ask":0.46,"vol24":114}
+{"ts":"2026-12-03T00:03:31+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.3968,"bid":0.4,"ask":0.41,"vol24":1031201}
+{"ts":"2026-12-03T00:03:31+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6726,"bid":0.6,"ask":0.63,"vol24":15}
+{"ts":"2026-12-03T00:04:30+00:00","ticker":"KXNBAGAME-26DEC02MEMDET-MEM","league":"NBA","fair":0.3968,"bid":0.38,"ask":0.39,"vol24":1031201}
+{"ts":"2026-12-03T00:04:30+00:00","ticker":"KXNCAAWBGAME-26DEC03NDVAN-VAN","league":"NCAA","fair":0.6726,"bid":0.6,"ask":0.64,"vol24":15}
+{"ts":"2026-12-03T00:04:30+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.21,"ask":0.44,"vol24":114}
+{"ts":"2026-12-03T00:06:06+00:00","ticker":"KXBOLPDIVGAME-26DEC02ORPBOL-BOL","league":"Bolivia - Primera Division","fair":0.5354,"bid":0.56,"ask":0.57,"vol24":1117}
+{"ts":"2026-12-03T00:06:06+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.22,"ask":0.44,"vol24":114}
+{"ts":"2026-12-03T00:07:52+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.23,"ask":0.44,"vol24":114}
+{"ts":"2026-12-03T00:09:52+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4601,"bid":0.25,"ask":0.44,"vol24":114}
