@@ -103483,3 +103483,20 @@
 {"ts":"2026-12-03T12:18:48+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7801,"bid":0.77,"ask":0.78,"vol24":1425}
 {"ts":"2026-12-03T12:18:48+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.214,"bid":0.2,"ask":0.23,"vol24":696}
 {"ts":"2026-12-03T12:18:48+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.1274,"bid":0.08,"ask":0.09,"vol24":175}
+{"ts":"2026-12-03T12:19:21+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.5291,"bid":0.5,"ask":0.51,"vol24":686}
+{"ts":"2026-12-03T12:19:21+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.45,"ask":0.57,"vol24":62}
+{"ts":"2026-12-03T12:19:21+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.214,"bid":0.2,"ask":0.22,"vol24":696}
+{"ts":"2026-12-03T12:20:24+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7801,"bid":0.75,"ask":0.78,"vol24":1425}
+{"ts":"2026-12-03T12:20:55+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.24,"ask":0.34,"vol24":144}
+{"ts":"2026-12-03T12:22:05+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.25,"ask":0.34,"vol24":144}
+{"ts":"2026-12-03T12:22:37+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.25,"ask":0.33,"vol24":144}
+{"ts":"2026-12-03T12:23:08+00:00","ticker":"KXITFMATCH-26DEC02CIACUE-CIA","league":"ITF Men Santa Cruz - R1","fair":0.1783,"bid":0.13,"ask":0.15,"vol24":424}
+{"ts":"2026-12-03T12:23:40+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.46,"ask":0.57,"vol24":62}
+{"ts":"2026-12-03T12:24:41+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7801,"bid":0.77,"ask":0.78,"vol24":1425}
+{"ts":"2026-12-03T12:25:45+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7801,"bid":0.75,"ask":0.78,"vol24":1425}
+{"ts":"2026-12-03T12:26:18+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.214,"bid":0.21,"ask":0.22,"vol24":696}
+{"ts":"2026-12-03T12:26:52+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3712,"bid":0.34,"ask":0.35,"vol24":828}
+{"ts":"2026-12-03T12:27:24+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.25,"ask":0.34,"vol24":144}
+{"ts":"2026-12-03T12:27:24+00:00","ticker":"KXCS2GAME-26DEC031700GLSISG-ISG","league":"CS2 - ESL Challenger League South America","fair":0.2528,"bid":0.21,"ask":0.23,"vol24":88}
+{"ts":"2026-12-03T12:28:02+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.364,"bid":0.34,"ask":0.35,"vol24":828}
+{"ts":"2026-12-03T12:28:30+00:00","ticker":"KXBSNFGAME-26DEC031900ISACAG-CAG","league":"Puerto Rico - Superior Nacional Women","fair":0.59,"bid":0.08,"ask":0.54,"vol24":0}
