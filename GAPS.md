@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 10042 snapshots from 2026-11-25 16:44 to 2026-12-03 13:46 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 10049 snapshots from 2026-11-25 16:44 to 2026-12-03 13:50 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-104,597 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+104,608 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-231 simulated bets so far; 230 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 169 of them and Pinnacle moved toward Kalshi's after 149. 190 have settled: 65 won, simulated profit $-796.34 on $4,200 staked.
+232 simulated bets so far; 230 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 169 of them and Pinnacle moved toward Kalshi's after 149. 190 have settled: 65 won, simulated profit $-796.34 on $4,200 staked.
 
 ## By league
 
@@ -27,7 +27,7 @@
 | Russia - Kontinental Hockey League | 1413 | 1% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1377 | 0% | +0.6¢ | 0% | 427 | 0 | – | – |
 | Bolivia - Primera Division | 1278 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
-| ITF Men Santa Cruz - R1 | 1150 | 2% | +2.2¢ | 5% | 828 | 6 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 1152 | 2% | +2.2¢ | 5% | 828 | 6 | +4.2¢ | $+24.16 |
 | ITF Men Heraklion - R1 | 1068 | 1% | +1.3¢ | 0% | 740 | 2 | +2.6¢ | – |
 | Finland - SM Liiga | 1059 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1025 | 68% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
@@ -81,10 +81,10 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1541 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.6¢ | 21% |
+| All | 1542 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.6¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
-| Spain - Copa del Rey | 61 | 2.8 pts | 2.5¢ | 2.2¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.5¢ | 28% |
+| Spain - Copa del Rey | 62 | 2.8 pts | 2.5¢ | 2.2¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.5¢ | 29% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
 | Finland - SM Liiga | 49 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.2¢ | 18% |
 | AFC - Champions League 2 | 43 | 3.3 pts | 2.8¢ | 2.5¢ | 2.9¢ | 3.0¢ | 3.1¢ | 3.0¢ | 19% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 13:50 | Eternal Fire vs Galatasaray (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Eternal Fire | 0.31 | 0.36 | +3.3¢ | – | – |
 | 12-03 13:36 | Cal State Northridge vs Cal Poly SLO (NCAA) | YES Cal State Northridge | 0.54 | 0.65 | +9.3¢ | +11.0¢ | – |
 | 12-03 13:36 | Cal State Bakersfield vs UC Santa Barbara (NCAA) | NO UC Santa Barbara | 0.07 | 0.19 | +11.3¢ | – | – |
 | 12-03 13:20 | Liquid vs LGD (Dota 2 - DreamLeague) | YES Team Liquid | 0.77 | 0.81 | +3.2¢ | +2.7¢ | – |
@@ -125,7 +126,6 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 06:23 | Real Jaen vs Valencia (Spain - Copa del Rey) | NO Valencia | 0.45 | 0.50 | +3.6¢ | +6.7¢ | – |
 | 12-03 06:01 | Iva Ivanova vs Antonia Stoyanov (ITF Women Heraklion - R16) | YES Iva Ivanova | 0.19 | 0.23 | +3.3¢ | +4.4¢ | lost $+0.00 |
 | 12-03 05:37 | Benjamin Thomas George vs Alberto Puello (ITF Men Punta Cana - R16) | YES Alberto Puello | 0.07 | 0.11 | +3.9¢ | +3.6¢ | – |
-| 12-03 04:05 | Ilinca Dalina Amariei vs Gaia Maduzzi (ITF Women Punta Cana - R16) | YES Ilinca Dalina Amariei | 0.50 | 0.56 | +4.2¢ | +2.8¢ | – |
+| 12-03 04:05 | Ilinca Dalina Amariei vs Gaia Maduzzi (ITF Women Punta Cana - R16) | YES Ilinca Dalina Amariei | 0.50 | 0.56 | +4.2¢ | +2.0¢ | – |
 | 12-03 03:50 | Lorenzo Bocchi vs Alessandro Rubini Garcia Belaunde (ITF Men Lima - R16) | YES Lorenzo Bocchi | 0.75 | 0.81 | +5.1¢ | +3.3¢ | – |
 | 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | +2.2¢ | – |
-| 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +16.6¢ | – |
