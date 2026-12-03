@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9123 snapshots from 2026-11-25 16:44 to 2026-12-03 00:44 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9124 snapshots from 2026-11-25 16:44 to 2026-12-03 00:46 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-95,229 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+95,231 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-194 simulated bets so far; 194 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 140 of them and Pinnacle moved toward Kalshi's after 125. 176 have settled: 63 won, simulated profit $-669.62 on $3,911 staked.
+194 simulated bets so far; 194 have a closing price. Average edge when placed +4.0¢; average closing value +3.9¢ per contract. Kalshi moved toward Pinnacle's price after 140 of them and Pinnacle moved toward Kalshi's after 125. 177 have settled: 63 won, simulated profit $-669.62 on $3,911 staked.
 
 ## By league
 
@@ -105,7 +105,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 21:01 | KK Nova Gorica Mladi vs KD Ilirija (Slovenia - 1. SKL) | YES Nova Gorica Mladi | 0.21 | 0.25 | +3.1¢ | +4.2¢ | – |
 | 12-02 20:54 | Nuria Sarganella Verdu vs Jana Bojovic (ITF Women Melilla - R16) | YES Nuria Sarganella Verdu | 0.06 | 0.10 | +3.7¢ | +4.1¢ | – |
 | 12-02 20:24 | Matthew Segura vs Aleksandar Mitric (ITF Men Port St. Lucie - R1) | YES Aleksandar Mitric | 0.38 | 0.43 | +3.4¢ | +6.4¢ | lost $+0.00 |
-| 12-02 20:12 | Pato Basquete vs EC Pinheiros SP (Brazil - Novo Basquete Brasil) | YES Pato Basquete | 0.20 | 0.27 | +6.1¢ | +6.5¢ | – |
+| 12-02 20:12 | Pato Basquete vs EC Pinheiros SP (Brazil - Novo Basquete Brasil) | YES Pato Basquete | 0.20 | 0.27 | +6.1¢ | +6.5¢ | lost $+0.00 |
 | 12-02 19:34 | Aguilas de Mexicali vs Jaguares de Nayarit (Mexican Pacific League) | YES Aguilas de Mexicali | 0.35 | 0.41 | +4.5¢ | +11.0¢ | – |
 | 12-02 19:30 | Rayo Majadahonda vs Mallorca (Spain - Copa del Rey) | YES Tie | 0.28 | 0.33 | +3.2¢ | +4.6¢ | won $+46.58 |
 | 12-02 19:24 | QoR vs Oafs (Valorant - Americas Kickoff: NA Qualifier) | NO Oafs | 0.34 | 0.40 | +4.4¢ | +0.9¢ | – |
