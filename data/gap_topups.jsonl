@@ -125,3 +125,4 @@
 {"ts":"2026-12-03T03:21:57+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":22,"spent":8.79,"cost":9.17,"avg":0.3995,"levels":[[0.39,1],[0.4,21]]}
 {"ts":"2026-12-03T03:24:04+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":116,"spent":48.04,"cost":50.03,"avg":0.4141,"levels":[[0.39,8],[0.41,44],[0.42,64]]}
 {"ts":"2026-12-03T03:27:14+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":20,"spent":7.99,"cost":8.34,"avg":0.3995,"levels":[[0.37,1],[0.38,9],[0.42,10]]}
+{"ts":"2026-12-03T03:30:30+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":92,"spent":34.93,"cost":36.45,"avg":0.3797,"levels":[[0.37,3],[0.38,89]]}
