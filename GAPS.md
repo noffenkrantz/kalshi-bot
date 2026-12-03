@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9365 snapshots from 2026-11-25 16:44 to 2026-12-03 04:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9374 snapshots from 2026-11-25 16:44 to 2026-12-03 05:05 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-97,536 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+97,545 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 205 simulated bets so far; 205 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 149 of them and Pinnacle moved toward Kalshi's after 130. 183 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
 
@@ -33,8 +33,8 @@
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Netherlands - Cup | 861 | 0% | +2.6¢ | 19% | 74 | 4 | +2.0¢ | $+90.10 |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
+| ITF Men Santa Cruz - R1 | 837 | 1% | +2.0¢ | 3% | 825 | 4 | +4.5¢ | $+24.16 |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| ITF Men Santa Cruz - R1 | 830 | 1% | +2.0¢ | 4% | 756 | 4 | +4.5¢ | $+24.16 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1411 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
+| All | 1412 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -104,7 +104,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | +4.1¢ | – |
 | 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +18.2¢ | – |
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +1.5¢ | – |
-| 12-03 03:02 | Zeel Desai vs Jensi Dipakbhai Kanabar (ITF Women Gurugram - R16) | YES Zeel Desai | 0.23 | 0.27 | +3.2¢ | +10.1¢ | – |
+| 12-03 03:02 | Zeel Desai vs Jensi Dipakbhai Kanabar (ITF Women Gurugram - R16) | YES Zeel Desai | 0.23 | 0.27 | +3.2¢ | +9.8¢ | – |
 | 12-03 02:37 | Atletico Paso vs Sevilla (Spain - Copa del Rey) | YES Paso | 0.08 | 0.12 | +3.4¢ | +3.9¢ | – |
 | 12-03 02:34 | Carla Vazquez Alcudia vs Delia Gaillard (ITF Women Melilla - R16) | YES Delia Gaillard | 0.27 | 0.32 | +3.7¢ | +5.0¢ | – |
 | 12-03 02:21 | Joao Vitor Goncalves Ceolin vs Andreas Timini (ITF Men Tallahassee - R16) | NO Andreas Timini | 0.54 | 0.60 | +4.0¢ | +0.9¢ | – |
