@@ -98150,3 +98150,10 @@
 {"ts":"2026-12-03T05:15:06+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03DODHOD-DOD","league":"WTA 125k Angers - R16","fair":0.7755,"bid":0.78,"ask":0.79,"vol24":13}
 {"ts":"2026-12-03T05:15:06+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03PODFAL-POD","league":"WTA 125k Angers - R16","fair":0.8405,"bid":0.85,"ask":0.86,"vol24":182}
 {"ts":"2026-12-03T05:15:06+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03PODFAL-FAL","league":"WTA 125k Angers - R16","fair":0.1595,"bid":0.14,"ask":0.15,"vol24":292}
+{"ts":"2026-12-03T05:15:59+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.328,"bid":0.3,"ask":0.31,"vol24":2228}
+{"ts":"2026-12-03T05:19:35+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.559,"bid":0.51,"ask":0.52,"vol24":690}
+{"ts":"2026-12-03T05:19:35+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.328,"bid":0.3,"ask":0.32,"vol24":2228}
+{"ts":"2026-12-03T05:20:11+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3439,"bid":0.31,"ask":0.34,"vol24":1077}
+{"ts":"2026-12-03T05:20:11+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.328,"bid":0.3,"ask":0.34,"vol24":2228}
+{"ts":"2026-12-03T05:21:45+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3439,"bid":0.32,"ask":0.33,"vol24":1077}
+{"ts":"2026-12-03T05:21:45+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.328,"bid":0.3,"ask":0.31,"vol24":2228}
