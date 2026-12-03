@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9509 snapshots from 2026-11-25 16:44 to 2026-12-03 07:19 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9515 snapshots from 2026-11-25 16:44 to 2026-12-03 07:24 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-99,434 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+99,445 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-213 simulated bets so far; 213 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 154 of them and Pinnacle moved toward Kalshi's after 134. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+214 simulated bets so far; 213 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 154 of them and Pinnacle moved toward Kalshi's after 134. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -30,7 +30,7 @@
 | Finland - SM Liiga | 1043 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1003 | 68% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 986 | 1% | +1.3¢ | 0% | 768 | 2 | +2.6¢ | – |
-| ITF Men Santa Cruz - R1 | 891 | 1% | +2.0¢ | 4% | 825 | 4 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 892 | 1% | +2.0¢ | 4% | 828 | 4 | +4.2¢ | $+24.16 |
 | Netherlands - Cup | 888 | 0% | +2.6¢ | 18% | 74 | 4 | +2.0¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 07:24 | Atletas vs Kedainiai BC (Lithuania - National Basketball League) | YES Kauno Atletas | 0.15 | 0.20 | +3.8¢ | – | – |
 | 12-03 06:39 | Aleksander Chayka vs Antoni Fabre (ITF Men Punta Cana - R16) | YES Aleksander Chayka | 0.33 | 0.40 | +5.7¢ | +4.2¢ | – |
 | 12-03 06:39 | Natalia Sousa Salazar vs Onalee Wagner (ITF Women Lima - R16) | NO Natalia Sousa Salazar | 0.42 | 0.48 | +4.2¢ | +5.7¢ | – |
 | 12-03 06:38 | Aniss Rafiq vs Erik Schiessl (ITF Men Tallahassee - R16) | YES Aniss Rafiq | 0.16 | 0.20 | +3.5¢ | +5.9¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 19:34 | Aguilas de Mexicali vs Jaguares de Nayarit (Mexican Pacific League) | YES Aguilas de Mexicali | 0.35 | 0.41 | +4.5¢ | +11.8¢ | won $+1.26 |
 | 12-02 19:30 | Rayo Majadahonda vs Mallorca (Spain - Copa del Rey) | YES Tie | 0.28 | 0.33 | +3.2¢ | +4.6¢ | won $+46.58 |
 | 12-02 19:24 | QoR vs Oafs (Valorant - Americas Kickoff: NA Qualifier) | NO Oafs | 0.34 | 0.40 | +4.4¢ | +0.9¢ | lost $-0.72 |
-| 12-02 18:00 | Detroit Pistons vs Memphis Grizzlies (NBA) | YES Memphis | 0.38 | 0.44 | +3.9¢ | +1.7¢ | lost $+0.00 |
