@@ -98772,3 +98772,8 @@
 {"ts":"2026-12-03T06:38:51+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.559,"bid":0.5,"ask":0.52,"vol24":735}
 {"ts":"2026-12-03T06:38:51+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.5215,"bid":0.44,"ask":0.47,"vol24":164}
 {"ts":"2026-12-03T06:38:51+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.2049,"bid":0.11,"ask":0.16,"vol24":0}
+{"ts":"2026-12-03T06:39:04+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.2049,"bid":0.15,"ask":0.16,"vol24":0}
+{"ts":"2026-12-03T06:39:04+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.5215,"bid":0.46,"ask":0.47,"vol24":164}
+{"ts":"2026-12-03T06:39:08+00:00","ticker":"KXITFMATCH-26DEC03CHAFAB-CHA","league":"ITF Men Punta Cana - R16","fair":0.4028,"bid":0.32,"ask":0.33,"vol24":90}
+{"ts":"2026-12-03T06:39:08+00:00","ticker":"KXITFWMATCH-26DEC03SOUWAG-SOU","league":"ITF Women Lima - R16","fair":0.5206,"bid":0.58,"ask":0.61,"vol24":0}
+{"ts":"2026-12-03T06:39:08+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.2049,"bid":0.15,"ask":0.19,"vol24":0}
