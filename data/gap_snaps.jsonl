@@ -103468,3 +103468,6 @@
 {"ts":"2026-12-03T12:15:03+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.45,"ask":0.61,"vol24":62}
 {"ts":"2026-12-03T12:15:03+00:00","ticker":"KXITFWMATCH-26DEC03SERZAN-SER","league":"ITF Women Heraklion - R16","fair":0.8582,"bid":0.86,"ask":0.91,"vol24":1508}
 {"ts":"2026-12-03T12:15:03+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1227,"bid":0.09,"ask":0.1,"vol24":4002}
+{"ts":"2026-12-03T12:15:39+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.23,"ask":0.37,"vol24":144}
+{"ts":"2026-12-03T12:15:39+00:00","ticker":"KXITFWMATCH-26DEC03SERZAN-SER","league":"ITF Women Heraklion - R16","fair":0.8582,"bid":0.85,"ask":0.87,"vol24":1508}
+{"ts":"2026-12-03T12:16:11+00:00","ticker":"KXITFWMATCH-26DEC03SERZAN-SER","league":"ITF Women Heraklion - R16","fair":0.8582,"bid":0.83,"ask":0.84,"vol24":1508}
