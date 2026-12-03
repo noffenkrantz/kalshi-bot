@@ -96192,3 +96192,9 @@
 {"ts":"2026-12-03T02:37:00+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1187,"bid":0.07,"ask":0.08,"vol24":322}
 {"ts":"2026-12-03T02:40:06+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.4511,"bid":0.43,"ask":0.47,"vol24":87}
 {"ts":"2026-12-03T02:40:38+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.4511,"bid":0.42,"ask":0.47,"vol24":87}
+{"ts":"2026-12-03T02:48:26+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.44,"ask":0.48,"vol24":131}
+{"ts":"2026-12-03T02:48:57+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2523,"bid":0.17,"ask":0.22,"vol24":243}
+{"ts":"2026-12-03T02:51:52+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.44,"ask":0.52,"vol24":131}
+{"ts":"2026-12-03T02:51:52+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.5987,"bid":0.55,"ask":0.57,"vol24":2580}
+{"ts":"2026-12-03T02:52:08+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.44,"ask":0.48,"vol24":131}
+{"ts":"2026-12-03T02:54:16+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.5987,"bid":0.56,"ask":0.57,"vol24":2580}
