@@ -96771,3 +96771,6 @@
 {"ts":"2026-12-03T03:20:21+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.3224,"bid":0.27,"ask":0.28,"vol24":711}
 {"ts":"2026-12-03T03:20:21+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.45,"ask":0.5,"vol24":324}
 {"ts":"2026-12-03T03:20:21+00:00","ticker":"KXITFWMATCH-26DEC03VAZGAI-GAI","league":"ITF Women Melilla - R16","fair":0.3212,"bid":0.27,"ask":0.28,"vol24":835}
+{"ts":"2026-12-03T03:20:35+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.33,"bid":0.27,"ask":0.28,"vol24":711}
+{"ts":"2026-12-03T03:20:53+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.4511,"bid":0.42,"ask":0.47,"vol24":156}
+{"ts":"2026-12-03T03:21:24+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4564,"bid":0.62,"ask":0.67,"vol24":126}
