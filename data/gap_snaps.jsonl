@@ -103981,3 +103981,5 @@
 {"ts":"2026-12-03T12:37:02+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.1274,"bid":0.08,"ask":0.1,"vol24":175}
 {"ts":"2026-12-03T12:37:32+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.25,"ask":0.34,"vol24":144}
 {"ts":"2026-12-03T12:38:05+00:00","ticker":"KXIBPLGAME-26DEC031415ALFNJA-ALF","league":"Iceland - Premier League","fair":0.7555,"bid":0.74,"ask":0.79,"vol24":307}
+{"ts":"2026-12-03T12:38:46+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2953,"bid":0.25,"ask":0.33,"vol24":144}
+{"ts":"2026-12-03T12:39:05+00:00","ticker":"KXVALORANTGAME-26DEC031230FIREPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3354,"bid":0.26,"ask":0.27,"vol24":198}
