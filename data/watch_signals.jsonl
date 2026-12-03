@@ -377,3 +377,4 @@
 {"ts":"2026-12-03T12:13:11+00:00","kind":"followup","ticker":"KXRAIN-26DEC03-SEA","signal_detected":"2026-12-03T11:42:48+00:00","after_min":30,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
 {"ts":"2026-12-03T12:19:45+00:00","kind":"followup","ticker":"KXRAIN-26DEC03-AUS","signal_detected":"2026-12-03T11:49:38+00:00","after_min":30,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
 {"ts":"2026-12-03T12:43:04+00:00","kind":"followup","ticker":"KXRAIN-26DEC03-SEA","signal_detected":"2026-12-03T11:42:48+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
+{"ts":"2026-12-03T12:49:57+00:00","kind":"followup","ticker":"KXRAIN-26DEC03-AUS","signal_detected":"2026-12-03T11:49:38+00:00","after_min":60,"yes_bid":0.99,"yes_ask":1.0,"market_open":true}
