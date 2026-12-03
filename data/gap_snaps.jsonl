@@ -104606,3 +104606,14 @@
 {"ts":"2026-12-03T13:50:18+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.76,"ask":0.77,"vol24":1451}
 {"ts":"2026-12-03T13:50:18+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.57,"ask":0.67,"vol24":645}
 {"ts":"2026-12-03T13:50:43+00:00","ticker":"KXVALORANTGAME-26DEC030930GSEF-EF","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.6424,"bid":0.69,"ask":0.7,"vol24":291}
+{"ts":"2026-12-03T13:51:06+00:00","ticker":"KXVALORANTGAME-26DEC030930GSEF-EF","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.679,"bid":0.69,"ask":0.7,"vol24":291}
+{"ts":"2026-12-03T13:51:31+00:00","ticker":"KXITFWMATCH-26DEC03ZAMCEX-ZAM","league":"ITF Women Punta Cana - R16","fair":0.1014,"bid":0.06,"ask":0.07,"vol24":322}
+{"ts":"2026-12-03T13:51:31+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.76,"ask":0.78,"vol24":1451}
+{"ts":"2026-12-03T13:51:31+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.12,"vol24":175}
+{"ts":"2026-12-03T13:52:34+00:00","ticker":"KXVALORANTGAME-26DEC030930GSEF-EF","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.679,"bid":0.7,"ask":0.71,"vol24":291}
+{"ts":"2026-12-03T13:53:05+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.5097,"bid":0.51,"ask":0.52,"vol24":915}
+{"ts":"2026-12-03T13:53:05+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.11,"vol24":175}
+{"ts":"2026-12-03T13:54:46+00:00","ticker":"KXITFWMATCH-26DEC03AMAMAD-AMA","league":"ITF Women Punta Cana - R16","fair":0.5097,"bid":0.5,"ask":0.51,"vol24":915}
+{"ts":"2026-12-03T13:54:46+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.58,"ask":0.66,"vol24":645}
+{"ts":"2026-12-03T13:54:46+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.12,"vol24":175}
+{"ts":"2026-12-03T13:56:23+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.58,"ask":0.69,"vol24":645}
