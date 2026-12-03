@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9903 snapshots from 2026-11-25 16:44 to 2026-12-03 12:16 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9909 snapshots from 2026-11-25 16:44 to 2026-12-03 12:18 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-103,473 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+103,485 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-225 simulated bets so far; 225 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 163 of them and Pinnacle moved toward Kalshi's after 146. 189 have settled: 64 won, simulated profit $-854.86 on $4,098 staked.
+226 simulated bets so far; 225 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 162 of them and Pinnacle moved toward Kalshi's after 146. 189 have settled: 64 won, simulated profit $-854.86 on $4,098 staked.
 
 ## By league
 
@@ -27,7 +27,7 @@
 | Russia - Kontinental Hockey League | 1403 | 1% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1377 | 0% | +0.6¢ | 0% | 427 | 0 | – | – |
 | Bolivia - Primera Division | 1266 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
-| ITF Men Santa Cruz - R1 | 1087 | 2% | +2.2¢ | 5% | 828 | 5 | +4.6¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 1089 | 2% | +2.2¢ | 5% | 828 | 6 | +4.6¢ | $+24.16 |
 | ITF Men Heraklion - R1 | 1056 | 2% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Finland - SM Liiga | 1055 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1017 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1525 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.6¢ | 21% |
+| All | 1526 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.6¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Spain - Copa del Rey | 61 | 2.8 pts | 2.5¢ | 2.2¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.5¢ | 28% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 12:18 | Santiago Lora vs Bastian Malla (ITF Men Santa Cruz - R1) | YES Santiago Lora | 0.09 | 0.13 | +3.2¢ | – | – |
 | 12-03 12:05 | Bristol Flyers vs Kapfenberg Bulls (Europe - ENBL) | YES Bristol Flyers | 0.52 | 0.58 | +4.0¢ | +8.2¢ | – |
 | 12-03 11:36 | UMF Njardvik vs Alftanes (Iceland - Premier League) | NO Alftanes | 0.28 | 0.33 | +3.3¢ | -3.3¢ | – |
 | 12-03 10:35 | Gabriela Agra Amorim vs Aleksandra Iankovskaia (ITF Women Lousada - R16) | YES Aleksandra Iankovskaia | 0.62 | 0.68 | +3.9¢ | +7.6¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 02:37 | Atletico Paso vs Sevilla (Spain - Copa del Rey) | YES Paso | 0.08 | 0.12 | +3.4¢ | +4.3¢ | – |
 | 12-03 02:34 | Carla Vazquez Alcudia vs Delia Gaillard (ITF Women Melilla - R16) | YES Delia Gaillard | 0.27 | 0.32 | +3.7¢ | +6.1¢ | lost $-26.68 |
 | 12-03 02:21 | Joao Vitor Goncalves Ceolin vs Andreas Timini (ITF Men Tallahassee - R16) | NO Andreas Timini | 0.54 | 0.60 | +4.0¢ | -6.9¢ | – |
-| 12-03 02:21 | Alejandro Bejarano vs Francisco Faigenbaum (ITF Men Santa Cruz - R1) | YES Alejandro Bejarano | 0.27 | 0.33 | +4.6¢ | +10.1¢ | – |
