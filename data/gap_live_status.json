@@ -1,26 +1,26 @@
 {
- "ts": "2026-12-03T13:57:17+00:00",
+ "ts": "2026-12-03T14:07:21+00:00",
  "mode": "live",
  "running_since": "2026-12-03T08:24:11+00:00",
  "paired_games": 209,
  "paired_prices": 471,
- "polls_ok": 48127,
- "last_poll_ok": "2026-12-03T13:57:17+00:00",
- "pinnacle_changes_seen": 119617,
+ "polls_ok": 48816,
+ "last_poll_ok": "2026-12-03T14:07:21+00:00",
+ "pinnacle_changes_seen": 122621,
  "moves_logged": 92,
  "moves_waiting": 0,
  "bets_placed": 15,
- "pinnapi_requests": 48247,
+ "pinnapi_requests": 48936,
  "slowed_sports": [
   "soccer"
  ],
  "kalshi_batch_reads": true,
- "last_error": "2026-12-03T13:55:17+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
+ "last_error": "2026-12-03T14:06:29+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
  "last_pairing": {
   "leagues": 435,
   "seconds": 706
  },
- "pairing_now": "84 of 435 leagues",
+ "pairing_now": "360 of 435 leagues",
  "settings": {
   "poll_seconds": 2,
   "kalshi_sweep_seconds": 30,
