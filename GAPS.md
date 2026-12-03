@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9683 snapshots from 2026-11-25 16:44 to 2026-12-03 10:35 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9697 snapshots from 2026-11-25 16:44 to 2026-12-03 10:44 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-102,638 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+102,659 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-223 simulated bets so far; 222 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 140. 186 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+223 simulated bets so far; 223 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 140. 186 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -29,8 +29,8 @@
 | Bolivia - Primera Division | 1260 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
 | Finland - SM Liiga | 1053 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | ITF Men Heraklion - R1 | 1050 | 2% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
+| ITF Men Santa Cruz - R1 | 1016 | 2% | +2.1¢ | 4% | 829 | 5 | +4.2¢ | $+24.16 |
 | Australia - WNBL | 1013 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
-| ITF Men Santa Cruz - R1 | 1008 | 2% | +2.1¢ | 4% | 829 | 5 | +4.2¢ | $+24.16 |
 | Netherlands - Cup | 933 | 1% | +2.6¢ | 17% | 74 | 4 | +2.0¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1485 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.6¢ | 2.5¢ | 2.5¢ | 21% |
+| All | 1490 | 3.0 pts | 3.3¢ | 3.0¢ | 2.7¢ | 2.6¢ | 2.5¢ | 2.5¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Spain - Copa del Rey | 61 | 2.8 pts | 2.5¢ | 2.2¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.5¢ | 28% |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-03 10:35 | Gabriela Agra Amorim vs Aleksandra Iankovskaia (ITF Women Lousada - R16) | YES Aleksandra Iankovskaia | 0.62 | 0.68 | +3.9¢ | – | – |
+| 12-03 10:35 | Gabriela Agra Amorim vs Aleksandra Iankovskaia (ITF Women Lousada - R16) | YES Aleksandra Iankovskaia | 0.62 | 0.68 | +3.9¢ | +7.6¢ | – |
 | 12-03 10:11 | Isurus vs Galorys (CS2 - ESL Challenger League South America) | YES Isurus | 0.21 | 0.26 | +3.7¢ | +4.9¢ | – |
 | 12-03 10:10 | Raluca Georgiana Serban vs Camilla Zanolini (ITF Women Heraklion - R16) | YES Raluca Georgiana Serban | 0.83 | 0.87 | +3.2¢ | +4.2¢ | – |
 | 12-03 10:03 | Nicolas Ciancaglini vs Agustin Eduardo Cuellar Lorberg (ITF Men Santa Cruz - R1) | YES Nicolas Ciancaglini Rivera | 0.14 | 0.18 | +3.3¢ | +4.1¢ | – |
