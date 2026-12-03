@@ -101396,3 +101396,7 @@
 {"ts":"2026-12-03T09:06:01+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.2165,"bid":0.16,"ask":0.23,"vol24":512}
 {"ts":"2026-12-03T09:06:01+00:00","ticker":"KXAFCCL2GAME-26DEC03MACTAM-MAC","league":"AFC - Champions League 2","fair":0.8201,"bid":0.88,"ask":0.94,"vol24":1986}
 {"ts":"2026-12-03T09:08:59+00:00","ticker":"KXAFCCL2GAME-26DEC03MACTAM-MAC","league":"AFC - Champions League 2","fair":0.8314,"bid":0.88,"ask":0.94,"vol24":1986}
+{"ts":"2026-12-03T09:14:11+00:00","ticker":"KXAFCCL2GAME-26DEC03MACTAM-MAC","league":"AFC - Champions League 2","fair":0.8417,"bid":0.88,"ask":0.94,"vol24":1986}
+{"ts":"2026-12-03T09:14:34+00:00","ticker":"KXAFCCL2GAME-26DEC03MACTAM-MAC","league":"AFC - Champions League 2","fair":0.8304,"bid":0.88,"ask":0.94,"vol24":1986}
+{"ts":"2026-12-03T09:16:32+00:00","ticker":"KXCS2GAME-26DEC031700BSTMEI-BST","league":"CS2 - ESL Challenger League South America","fair":0.8101,"bid":0.38,"ask":0.84,"vol24":335}
+{"ts":"2026-12-03T09:19:45+00:00","ticker":"KXITFWMATCH-26DEC03VAZGAI-GAI","league":"ITF Women Melilla - R16","fair":0.3349,"bid":0.29,"ask":0.33,"vol24":1088}
