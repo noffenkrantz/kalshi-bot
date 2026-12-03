@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9460 snapshots from 2026-11-25 16:44 to 2026-12-03 06:39 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9478 snapshots from 2026-11-25 16:44 to 2026-12-03 06:48 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-98,779 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+98,812 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-213 simulated bets so far; 209 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 151 of them and Pinnacle moved toward Kalshi's after 132. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+213 simulated bets so far; 211 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 154 of them and Pinnacle moved toward Kalshi's after 134. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -31,7 +31,7 @@
 | Australia - WNBL | 1001 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 970 | 1% | +1.3¢ | 0% | 783 | 2 | +2.6¢ | – |
 | Netherlands - Cup | 879 | 0% | +2.6¢ | 18% | 74 | 4 | +2.0¢ | $+90.10 |
-| ITF Men Santa Cruz - R1 | 872 | 1% | +2.0¢ | 3% | 824 | 4 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 874 | 1% | +2.0¢ | 3% | 828 | 4 | +4.2¢ | $+24.16 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1431 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
+| All | 1445 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -99,9 +99,9 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-03 06:39 | Aleksander Chayka vs Antoni Fabre (ITF Men Punta Cana - R16) | YES Aleksander Chayka | 0.33 | 0.40 | +5.7¢ | – | – |
-| 12-03 06:39 | Natalia Sousa Salazar vs Onalee Wagner (ITF Women Lima - R16) | NO Natalia Sousa Salazar | 0.42 | 0.48 | +4.2¢ | – | – |
-| 12-03 06:38 | Aniss Rafiq vs Erik Schiessl (ITF Men Tallahassee - R16) | YES Aniss Rafiq | 0.16 | 0.20 | +3.5¢ | +4.5¢ | – |
+| 12-03 06:39 | Aleksander Chayka vs Antoni Fabre (ITF Men Punta Cana - R16) | YES Aleksander Chayka | 0.33 | 0.40 | +5.7¢ | +4.2¢ | – |
+| 12-03 06:39 | Natalia Sousa Salazar vs Onalee Wagner (ITF Women Lima - R16) | NO Natalia Sousa Salazar | 0.42 | 0.48 | +4.2¢ | +5.7¢ | – |
+| 12-03 06:38 | Aniss Rafiq vs Erik Schiessl (ITF Men Tallahassee - R16) | YES Aniss Rafiq | 0.16 | 0.20 | +3.5¢ | +5.9¢ | – |
 | 12-03 06:37 | Isaac Guerrero Hernandez vs Maximillian Figl (ITF Men Punta Cana - R16) | YES Isaac Guerrero Hernandez | 0.06 | 0.09 | +3.0¢ | – | – |
 | 12-03 06:27 | Oceane Dodin vs Mina Hodzic (WTA 125k Angers - R16) | NO Oceane Dodin | 0.20 | 0.24 | +3.0¢ | – | – |
 | 12-03 06:23 | Real Jaen vs Valencia (Spain - Copa del Rey) | NO Valencia | 0.45 | 0.50 | +3.6¢ | +4.5¢ | – |

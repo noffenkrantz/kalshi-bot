@@ -137,3 +137,4 @@
 {"ts":"2026-12-03T06:18:23+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","side":"yes","fair":0.3194,"n":331,"spent":84.35,"cost":88.75,"avg":0.2548,"levels":[[0.22,76],[0.24,28],[0.25,19],[0.27,208]]}
 {"ts":"2026-12-03T06:23:49+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","side":"yes","fair":0.1269,"n":285,"spent":25.65,"cost":27.29,"avg":0.09,"levels":[[0.09,285]]}
 {"ts":"2026-12-03T06:24:50+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","side":"yes","fair":0.1269,"n":20,"spent":1.8,"cost":1.92,"avg":0.09,"levels":[[0.09,20]]}
+{"ts":"2026-12-03T06:39:53+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","side":"yes","fair":0.2255,"n":2,"spent":0.36,"cost":0.39,"avg":0.18,"levels":[[0.18,2]]}
