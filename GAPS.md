@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 10182 snapshots from 2026-11-25 16:44 to 2026-12-03 15:03 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 10183 snapshots from 2026-11-25 16:44 to 2026-12-03 15:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-105,326 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+105,327 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-235 simulated bets so far; 234 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 168 of them and Pinnacle moved toward Kalshi's after 152. 193 have settled: 67 won, simulated profit $-387.53 on $4,382 staked.
+236 simulated bets so far; 234 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 168 of them and Pinnacle moved toward Kalshi's after 152. 193 have settled: 67 won, simulated profit $-387.53 on $4,382 staked.
 
 ## By league
 
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 15:06 | Next vs Mafiosos (Valorant - Americas Kickoff: Brazil Qualifier) | NO Mafiosos | 0.56 | 0.62 | +4.5¢ | – | – |
 | 12-03 14:36 | Ajax vs Den Bosch (Netherlands - Cup) | NO Reg Time: Ajax | 0.11 | 0.15 | +3.6¢ | – | – |
 | 12-03 14:20 | Bears Academy vs Svendborg Rabbits (Denmark - Basketligaen) | YES Bears Academy | 0.05 | 0.09 | +3.8¢ | +4.2¢ | – |
 | 12-03 14:11 | Aurora vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.19 | 0.24 | +3.8¢ | +4.5¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 06:27 | Oceane Dodin vs Mina Hodzic (WTA 125k Angers - R16) | NO Oceane Dodin | 0.20 | 0.24 | +3.0¢ | +3.3¢ | won $+394.40 |
 | 12-03 06:23 | Real Jaen vs Valencia (Spain - Copa del Rey) | NO Valencia | 0.45 | 0.50 | +3.6¢ | +5.8¢ | – |
 | 12-03 06:01 | Iva Ivanova vs Antonia Stoyanov (ITF Women Heraklion - R16) | YES Iva Ivanova | 0.19 | 0.23 | +3.3¢ | +4.4¢ | lost $+0.00 |
-| 12-03 05:37 | Benjamin Thomas George vs Alberto Puello (ITF Men Punta Cana - R16) | YES Alberto Puello | 0.07 | 0.11 | +3.9¢ | +3.6¢ | – |
