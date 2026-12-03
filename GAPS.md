@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9357 snapshots from 2026-11-25 16:44 to 2026-12-03 04:43 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9365 snapshots from 2026-11-25 16:44 to 2026-12-03 04:55 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-97,525 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+97,536 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 205 simulated bets so far; 205 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 149 of them and Pinnacle moved toward Kalshi's after 130. 183 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
 
@@ -14,9 +14,9 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 6363 | 15% | +2.6¢ | 10% | 722 | 6 | +8.4¢ | $-29.92 |
+| NCAA | 6365 | 15% | +2.6¢ | 10% | 722 | 6 | +8.4¢ | $-29.92 |
 | NBA | 2614 | 0% | +1.0¢ | 4% | 39,627 | 11 | -0.3¢ | $-114.41 |
-| NHL | 2609 | 0% | +0.7¢ | 1% | 2,496 | 1 | +4.1¢ | $+60.85 |
+| NHL | 2610 | 0% | +0.7¢ | 1% | 2,498 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
 | Spain - Copa del Rey | 1880 | 0% | +1.4¢ | 1% | 320 | 6 | +5.8¢ | $+53.45 |
@@ -34,7 +34,7 @@
 | Netherlands - Cup | 861 | 0% | +2.6¢ | 19% | 74 | 4 | +2.0¢ | $+90.10 |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| ITF Men Santa Cruz - R1 | 824 | 1% | +2.0¢ | 4% | 739 | 4 | +4.5¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 830 | 1% | +2.0¢ | 4% | 756 | 4 | +4.5¢ | $+24.16 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -100,7 +100,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
 | 12-03 04:05 | Ilinca Dalina Amariei vs Gaia Maduzzi (ITF Women Punta Cana - R16) | YES Ilinca Dalina Amariei | 0.50 | 0.56 | +4.2¢ | +5.9¢ | – |
-| 12-03 03:50 | Lorenzo Bocchi vs Alessandro Rubini Garcia Belaunde (ITF Men Lima - R16) | YES Lorenzo Bocchi | 0.75 | 0.81 | +5.1¢ | +2.1¢ | – |
+| 12-03 03:50 | Lorenzo Bocchi vs Alessandro Rubini Garcia Belaunde (ITF Men Lima - R16) | YES Lorenzo Bocchi | 0.75 | 0.81 | +5.1¢ | +2.3¢ | – |
 | 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | +4.1¢ | – |
 | 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +18.2¢ | – |
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +1.5¢ | – |
