@@ -96792,3 +96792,17 @@
 {"ts":"2026-12-03T03:31:33+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1189,"bid":0.07,"ask":0.09,"vol24":412}
 {"ts":"2026-12-03T03:32:04+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.61,"ask":0.64,"vol24":984}
 {"ts":"2026-12-03T03:32:36+00:00","ticker":"KXITFMATCH-26DEC03PINDES-DES","league":"ITF Men Madrid - R16","fair":0.6513,"bid":0.61,"ask":0.65,"vol24":984}
+{"ts":"2026-12-03T03:33:53+00:00","ticker":"KXITFMATCH-26DEC03GARBYN-GAR","league":"ITF Men Port St. Lucie - R16","fair":0.4653,"bid":0.4,"ask":0.45,"vol24":9}
+{"ts":"2026-12-03T03:34:24+00:00","ticker":"KXITFMATCH-26DEC03GARBYN-GAR","league":"ITF Men Port St. Lucie - R16","fair":0.4653,"bid":0.39,"ask":0.45,"vol24":9}
+{"ts":"2026-12-03T03:35:26+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.3338,"bid":0.29,"ask":0.3,"vol24":711}
+{"ts":"2026-12-03T03:37:00+00:00","ticker":"KXITFMATCH-26DEC03GARBYN-GAR","league":"ITF Men Port St. Lucie - R16","fair":0.4653,"bid":0.4,"ask":0.45,"vol24":9}
+{"ts":"2026-12-03T03:37:32+00:00","ticker":"KXITFMATCH-26DEC03GARBYN-GAR","league":"ITF Men Port St. Lucie - R16","fair":0.4653,"bid":0.39,"ask":0.45,"vol24":9}
+{"ts":"2026-12-03T03:38:03+00:00","ticker":"KXITFWMATCH-26DEC03VAZGAI-GAI","league":"ITF Women Melilla - R16","fair":0.3196,"bid":0.27,"ask":0.28,"vol24":835}
+{"ts":"2026-12-03T03:38:34+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3439,"bid":0.31,"ask":0.34,"vol24":1077}
+{"ts":"2026-12-03T03:38:34+00:00","ticker":"KXITFMATCH-26DEC02DEDACH-ACH","league":"ITF Men Santa Cruz - R1","fair":0.1312,"bid":0.08,"ask":0.09,"vol24":1719}
+{"ts":"2026-12-03T03:39:05+00:00","ticker":"KXITFMATCH-26DEC02DEDACH-ACH","league":"ITF Men Santa Cruz - R1","fair":0.1312,"bid":0.08,"ask":0.1,"vol24":1719}
+{"ts":"2026-12-03T03:39:05+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1189,"bid":0.07,"ask":0.08,"vol24":412}
+{"ts":"2026-12-03T03:39:36+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3439,"bid":0.3,"ask":0.34,"vol24":1077}
+{"ts":"2026-12-03T03:42:22+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4564,"bid":0.63,"ask":0.67,"vol24":126}
+{"ts":"2026-12-03T03:42:57+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.3439,"bid":0.31,"ask":0.34,"vol24":1077}
+{"ts":"2026-12-03T03:43:30+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4564,"bid":0.64,"ask":0.67,"vol24":126}
