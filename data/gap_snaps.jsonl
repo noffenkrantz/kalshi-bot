@@ -96198,3 +96198,5 @@
 {"ts":"2026-12-03T02:51:52+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.5987,"bid":0.55,"ask":0.57,"vol24":2580}
 {"ts":"2026-12-03T02:52:08+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.44,"ask":0.48,"vol24":131}
 {"ts":"2026-12-03T02:54:16+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.5987,"bid":0.56,"ask":0.57,"vol24":2580}
+{"ts":"2026-12-03T03:02:13+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.4511,"bid":0.43,"ask":0.47,"vol24":156}
+{"ts":"2026-12-03T03:02:20+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","league":"ITF Women Gurugram - R16","fair":0.2742,"bid":0.22,"ask":0.23,"vol24":711}
