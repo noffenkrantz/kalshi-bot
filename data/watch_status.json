@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:22:08+00:00",
+ "updated": "2026-12-03T11:32:13+00:00",
  "markets_open": 75,
  "markets_in_play": 37,
  "stations_known": 38,
  "signals_today": 3,
  "bets_today": 0,
- "station_checks_since_start": 2577,
+ "station_checks_since_start": 2721,
  "recent_errors": [],
  "host": "render",
  "research": false,
@@ -14,6 +14,6 @@
  "last_research_error": null,
  "gap_tracker": true,
  "gap_mode": "live",
- "last_gap_snapshot": "2026-12-03T11:20:14+00:00",
+ "last_gap_snapshot": "2026-12-03T11:30:18+00:00",
  "last_gaps_error": null
 }
