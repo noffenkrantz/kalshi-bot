@@ -98726,3 +98726,10 @@
 {"ts":"2026-12-03T06:20:43+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.315,"bid":0.15,"ask":0.23,"vol24":243}
 {"ts":"2026-12-03T06:20:58+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.315,"bid":0.08,"ask":0.22,"vol24":243}
 {"ts":"2026-12-03T06:23:11+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.4964,"bid":0.55,"ask":0.56,"vol24":5502}
+{"ts":"2026-12-03T06:23:24+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.5051,"bid":0.54,"ask":0.55,"vol24":5502}
+{"ts":"2026-12-03T06:23:34+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.315,"bid":0.09,"ask":0.22,"vol24":243}
+{"ts":"2026-12-03T06:23:49+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1269,"bid":0.08,"ask":0.09,"vol24":2259}
+{"ts":"2026-12-03T06:24:35+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.315,"bid":0.1,"ask":0.22,"vol24":243}
+{"ts":"2026-12-03T06:25:49+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1188,"bid":0.08,"ask":0.09,"vol24":2259}
+{"ts":"2026-12-03T06:26:07+00:00","ticker":"KXCOPADELREYGAME-26DEC03PASSEV-PAS","league":"Spain - Copa del Rey","fair":0.1202,"bid":0.08,"ask":0.09,"vol24":2259}
+{"ts":"2026-12-03T06:27:02+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03DODHOD-DOD","league":"WTA 125k Angers - R16","fair":0.7585,"bid":0.8,"ask":0.81,"vol24":10286}
