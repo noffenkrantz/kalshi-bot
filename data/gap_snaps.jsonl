@@ -104081,3 +104081,6 @@
 {"ts":"2026-12-03T13:12:33+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.364,"bid":0.34,"ask":0.36,"vol24":828}
 {"ts":"2026-12-03T13:14:09+00:00","ticker":"KXBSNFGAME-26DEC031900ISACAG-CAG","league":"Puerto Rico - Superior Nacional Women","fair":0.59,"bid":0.08,"ask":0.55,"vol24":0}
 {"ts":"2026-12-03T13:15:48+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.75,"ask":0.78,"vol24":1451}
+{"ts":"2026-12-03T13:17:02+00:00","ticker":"KXITFWMATCH-26DEC03SOUWAG-SOU","league":"ITF Women Lima - R16","fair":0.5342,"bid":0.54,"ask":0.56,"vol24":804}
+{"ts":"2026-12-03T13:19:40+00:00","ticker":"KXITFMATCH-26DEC02CIACUE-CIA","league":"ITF Men Santa Cruz - R1","fair":0.1783,"bid":0.13,"ask":0.17,"vol24":295}
+{"ts":"2026-12-03T13:20:01+00:00","ticker":"KXDOTA2GAME-26DEC030930LGDLIQUID-LIQUID","league":"Dota 2 - DreamLeague","fair":0.8149,"bid":0.76,"ask":0.77,"vol24":30}

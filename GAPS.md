@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9995 snapshots from 2026-11-25 16:44 to 2026-12-03 13:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9998 snapshots from 2026-11-25 16:44 to 2026-12-03 13:20 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-104,083 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+104,086 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-228 simulated bets so far; 228 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 147. 190 have settled: 65 won, simulated profit $-796.34 on $4,200 staked.
+229 simulated bets so far; 228 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 147. 190 have settled: 65 won, simulated profit $-796.34 on $4,200 staked.
 
 ## By league
 
@@ -27,7 +27,7 @@
 | Russia - Kontinental Hockey League | 1407 | 1% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1377 | 0% | +0.6¢ | 0% | 427 | 0 | – | – |
 | Bolivia - Primera Division | 1272 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
-| ITF Men Santa Cruz - R1 | 1121 | 2% | +2.2¢ | 5% | 828 | 6 | +4.3¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 1122 | 2% | +2.2¢ | 5% | 828 | 6 | +4.3¢ | $+24.16 |
 | ITF Men Heraklion - R1 | 1062 | 2% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Finland - SM Liiga | 1057 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1021 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
@@ -38,8 +38,8 @@
 | Sweden - SHL | 778 | 2% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
+| Dota 2 - DreamLeague | 739 | 2% | +2.0¢ | 8% | 137 | 5 | +3.4¢ | $-106.23 |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
-| Dota 2 - DreamLeague | 738 | 2% | +2.0¢ | 8% | 137 | 4 | +3.4¢ | $-106.23 |
 | ATP Challenger Hersonissos - R1 | 734 | 0% | +1.1¢ | 0% | 1,296 | 1 | +4.1¢ | $+0.00 |
 | Korea Republic - K League 2 | 732 | 0% | +0.7¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie A | 690 | 0% | +0.6¢ | 0% | 2,186 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 13:20 | Liquid vs LGD (Dota 2 - DreamLeague) | YES Team Liquid | 0.77 | 0.81 | +3.2¢ | – | – |
 | 12-03 12:39 | PCIFIC vs Fire Flux (Valorant - EMEA Kickoff: Turkey Qualifier) | YES Pcific Esports | 0.27 | 0.34 | +5.2¢ | +2.9¢ | – |
 | 12-03 12:28 | Criollos De Caguas vs Pollitas de Isabela (Puerto Rico - Superior Nacional Women) | YES Criollos de Caguas Women | 0.54 | 0.59 | +3.3¢ | +5.0¢ | – |
 | 12-03 12:18 | Santiago Lora vs Bastian Malla (ITF Men Santa Cruz - R1) | YES Santiago Lora | 0.09 | 0.13 | +3.2¢ | +3.7¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +16.6¢ | – |
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +5.2¢ | – |
 | 12-03 03:02 | Zeel Desai vs Jensi Dipakbhai Kanabar (ITF Women Gurugram - R16) | YES Zeel Desai | 0.23 | 0.27 | +3.2¢ | +9.8¢ | lost $+0.00 |
-| 12-03 02:37 | Atletico Paso vs Sevilla (Spain - Copa del Rey) | YES Paso | 0.08 | 0.12 | +3.4¢ | +4.2¢ | – |
