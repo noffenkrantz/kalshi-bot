@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9485 snapshots from 2026-11-25 16:44 to 2026-12-03 06:58 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9497 snapshots from 2026-11-25 16:44 to 2026-12-03 07:08 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-98,825 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+98,844 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 213 simulated bets so far; 211 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 154 of them and Pinnacle moved toward Kalshi's after 134. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
@@ -31,7 +31,7 @@
 | Australia - WNBL | 1001 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 970 | 1% | +1.3¢ | 0% | 783 | 2 | +2.6¢ | – |
 | Netherlands - Cup | 879 | 0% | +2.6¢ | 18% | 74 | 4 | +2.0¢ | $+90.10 |
-| ITF Men Santa Cruz - R1 | 874 | 1% | +2.0¢ | 3% | 828 | 4 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 878 | 1% | +2.0¢ | 4% | 850 | 4 | +4.2¢ | $+24.16 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
