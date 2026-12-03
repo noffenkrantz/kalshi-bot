@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 10183 snapshots from 2026-11-25 16:44 to 2026-12-03 15:06 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 10196 snapshots from 2026-11-25 16:44 to 2026-12-03 15:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-105,327 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+105,348 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-236 simulated bets so far; 234 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 168 of them and Pinnacle moved toward Kalshi's after 152. 193 have settled: 67 won, simulated profit $-387.53 on $4,382 staked.
+236 simulated bets so far; 236 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 169 of them and Pinnacle moved toward Kalshi's after 154. 193 have settled: 67 won, simulated profit $-387.53 on $4,382 staked.
 
 ## By league
 
@@ -31,11 +31,11 @@
 | ITF Men Heraklion - R1 | 1074 | 1% | +1.3¢ | 0% | 740 | 2 | +2.6¢ | – |
 | Finland - SM Liiga | 1061 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1029 | 68% | +2.6¢ | 6% | 24 | 2 | +6.9¢ | $-0.04 |
-| Netherlands - Cup | 970 | 1% | +2.6¢ | 17% | 95 | 5 | +2.0¢ | $+90.10 |
+| Netherlands - Cup | 971 | 1% | +2.6¢ | 17% | 95 | 5 | +2.1¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| Dota 2 - DreamLeague | 809 | 2% | +2.0¢ | 7% | 142 | 6 | +3.3¢ | $-106.23 |
+| Dota 2 - DreamLeague | 812 | 2% | +2.0¢ | 7% | 144 | 6 | +3.2¢ | $-106.23 |
 | Sweden - SHL | 802 | 2% | +0.9¢ | 0% | 0 | 1 | +3.8¢ | $+0.00 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | ATP Challenger Hersonissos - R1 | 748 | 0% | +1.1¢ | 0% | 1,390 | 1 | +4.1¢ | $+0.00 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1567 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.5¢ | 21% |
+| All | 1568 | 3.1 pts | 3.3¢ | 3.1¢ | 2.8¢ | 2.6¢ | 2.5¢ | 2.5¢ | 21% |
 | NCAA | 92 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.2¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Spain - Copa del Rey | 63 | 2.8 pts | 2.4¢ | 2.2¢ | 1.9¢ | 1.8¢ | 1.6¢ | 1.5¢ | 30% |
@@ -99,8 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-03 15:06 | Next vs Mafiosos (Valorant - Americas Kickoff: Brazil Qualifier) | NO Mafiosos | 0.56 | 0.62 | +4.5¢ | – | – |
-| 12-03 14:36 | Ajax vs Den Bosch (Netherlands - Cup) | NO Reg Time: Ajax | 0.11 | 0.15 | +3.6¢ | – | – |
+| 12-03 15:06 | Next vs Mafiosos (Valorant - Americas Kickoff: Brazil Qualifier) | NO Mafiosos | 0.56 | 0.62 | +4.5¢ | +4.2¢ | – |
+| 12-03 14:36 | Ajax vs Den Bosch (Netherlands - Cup) | NO Reg Time: Ajax | 0.11 | 0.15 | +3.6¢ | +2.4¢ | – |
 | 12-03 14:20 | Bears Academy vs Svendborg Rabbits (Denmark - Basketligaen) | YES Bears Academy | 0.05 | 0.09 | +3.8¢ | +4.2¢ | – |
 | 12-03 14:11 | Aurora vs HULIGANI (Dota 2 - DreamLeague) | YES HULIGANI | 0.19 | 0.24 | +3.8¢ | +4.5¢ | – |
 | 12-03 13:50 | Eternal Fire vs Galatasaray (Valorant - EMEA Kickoff: Turkey Qualifier) | NO Eternal Fire | 0.31 | 0.36 | +3.3¢ | +1.4¢ | – |
@@ -118,8 +118,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 10:03 | Nicolas Ciancaglini vs Agustin Eduardo Cuellar Lorberg (ITF Men Santa Cruz - R1) | YES Nicolas Ciancaglini Rivera | 0.14 | 0.18 | +3.3¢ | +3.5¢ | – |
 | 12-03 10:01 | Daniel Tazabekov vs Walid Ahouda (ITF Men Punta Cana - R16) | YES Daniel Tazabekov | 0.13 | 0.17 | +3.1¢ | +2.5¢ | – |
 | 12-03 08:32 | Machida Zelvia vs Tampines Rovers (AFC - Champions League 2) | NO Machida Z | 0.12 | 0.16 | +3.1¢ | +3.3¢ | lost $-54.40 |
-| 12-03 07:59 | MEIA NOITE vs BESTIA (CS2 - ESL Challenger League South America) | YES BESTIA Academy | 0.80 | 0.84 | +3.0¢ | +4.0¢ | – |
-| 12-03 07:52 | Froglings vs Yellow Submarine (Dota 2 - DreamLeague) | YES Yellow Submarine | 0.36 | 0.41 | +3.2¢ | +6.2¢ | – |
+| 12-03 07:59 | MEIA NOITE vs BESTIA (CS2 - ESL Challenger League South America) | YES BESTIA Academy | 0.80 | 0.84 | +3.0¢ | +2.7¢ | – |
+| 12-03 07:52 | Froglings vs Yellow Submarine (Dota 2 - DreamLeague) | YES Yellow Submarine | 0.36 | 0.41 | +3.2¢ | +6.0¢ | – |
 | 12-03 07:30 | Ana Carmen Zamburek vs Gabriela Ce (ITF Women Punta Cana - R16) | YES Ana Carmen Zamburek | 0.07 | 0.11 | +3.4¢ | +3.1¢ | – |
 | 12-03 07:24 | Atletas vs Kedainiai BC (Lithuania - National Basketball League) | YES Kauno Atletas | 0.15 | 0.20 | +3.8¢ | +4.7¢ | – |
 | 12-03 06:39 | Aleksander Chayka vs Antoni Fabre (ITF Men Punta Cana - R16) | YES Aleksander Chayka | 0.33 | 0.40 | +5.7¢ | +2.5¢ | – |
