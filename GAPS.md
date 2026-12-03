@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9279 snapshots from 2026-11-25 16:44 to 2026-12-03 03:43 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9287 snapshots from 2026-11-25 16:44 to 2026-12-03 03:50 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-96,808 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+96,819 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-203 simulated bets so far; 203 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 146 of them and Pinnacle moved toward Kalshi's after 129. 183 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
+204 simulated bets so far; 203 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 146 of them and Pinnacle moved toward Kalshi's after 129. 183 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 6323 | 15% | +2.5¢ | 9% | 731 | 6 | +8.1¢ | $-29.92 |
+| NCAA | 6326 | 15% | +2.5¢ | 9% | 730 | 6 | +8.1¢ | $-29.92 |
 | NBA | 2612 | 0% | +1.0¢ | 4% | 39,678 | 11 | -0.3¢ | $-114.41 |
 | NHL | 2585 | 0% | +0.7¢ | 1% | 2,557 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
@@ -34,7 +34,7 @@
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | Netherlands - Cup | 852 | 0% | +2.7¢ | 19% | 72 | 4 | +2.0¢ | $+90.10 |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| ITF Men Santa Cruz - R1 | 766 | 1% | +1.9¢ | 3% | 655 | 4 | +4.5¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 768 | 1% | +1.9¢ | 3% | 656 | 4 | +4.5¢ | $+24.16 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 03:50 | Lorenzo Bocchi vs Alessandro Rubini Garcia Belaunde (ITF Men Lima - R16) | YES Lorenzo Bocchi | 0.75 | 0.81 | +5.1¢ | – | – |
 | 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | +4.1¢ | – |
 | 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +16.4¢ | – |
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +1.5¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 10:32 | Aris Thessaloniki vs Panserraikos (Greece - Cup) | NO Aris Thessaloniki | 0.12 | 0.16 | +3.5¢ | +4.5¢ | lost $-29.18 |
 | 12-02 10:09 | Michal Milko vs Matthew William Donald (ATP Challenger Trnava - R1) | NO Matthew William Donald | 0.05 | 0.09 | +3.9¢ | +4.2¢ | lost $-106.60 |
 | 12-02 08:45 | Aurora vs PlayTime (Dota 2 - DreamLeague) | YES PlayTime | 0.12 | 0.18 | +4.9¢ | +0.7¢ | won $+0.00 |
-| 12-02 07:38 | Atromitos vs Nestos Chrysoupoli (Greece - Cup) | NO Atromitos Athinon | 0.10 | 0.14 | +3.3¢ | +2.7¢ | lost $-85.47 |
