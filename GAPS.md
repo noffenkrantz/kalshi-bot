@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9574 snapshots from 2026-11-25 16:44 to 2026-12-03 08:07 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9577 snapshots from 2026-11-25 16:44 to 2026-12-03 08:21 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-100,733 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+100,760 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-217 simulated bets so far; 217 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 158 of them and Pinnacle moved toward Kalshi's after 137. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+217 simulated bets so far; 217 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 157 of them and Pinnacle moved toward Kalshi's after 137. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -14,12 +14,12 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 6420 | 15% | +2.7¢ | 10% | 714 | 6 | +8.2¢ | $-29.92 |
+| NCAA | 6421 | 15% | +2.7¢ | 10% | 714 | 6 | +8.2¢ | $-29.92 |
 | NHL | 2730 | 0% | +0.7¢ | 1% | 2,374 | 1 | +4.1¢ | $+60.85 |
 | NBA | 2636 | 0% | +1.0¢ | 4% | 39,506 | 11 | -0.3¢ | $-114.41 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
-| Spain - Copa del Rey | 1983 | 0% | +1.4¢ | 1% | 331 | 7 | +5.4¢ | $+53.45 |
+| Spain - Copa del Rey | 1986 | 0% | +1.4¢ | 1% | 332 | 7 | +5.4¢ | $+53.45 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-70.23 |
@@ -30,7 +30,7 @@
 | Finland - SM Liiga | 1047 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | ITF Men Heraklion - R1 | 1016 | 1% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Australia - WNBL | 1007 | 68% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
-| ITF Men Santa Cruz - R1 | 934 | 1% | +2.1¢ | 4% | 856 | 4 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 936 | 1% | +2.1¢ | 4% | 879 | 4 | +4.2¢ | $+24.16 |
 | Netherlands - Cup | 906 | 0% | +2.6¢ | 18% | 74 | 4 | +2.0¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
@@ -50,8 +50,8 @@
 | Germany - 3. Liga | 651 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | USA - Major League Soccer | 648 | 0% | +0.6¢ | 0% | 1,052 | 0 | – | – |
 | Greece - Cup | 645 | 0% | +1.8¢ | 3% | 114 | 3 | +1.2¢ | $-121.68 |
+| Dota 2 - DreamLeague | 644 | 1% | +2.0¢ | 9% | 139 | 4 | +3.4¢ | $-106.23 |
 | ITF Women Heraklion - R1 | 643 | 0% | +3.8¢ | 13% | 586 | 4 | +4.5¢ | $+73.08 |
-| Dota 2 - DreamLeague | 643 | 1% | +2.0¢ | 9% | 139 | 4 | +3.4¢ | $-106.23 |
 | Poland - Ekstraklasa | 642 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Scotland - Premiership | 639 | 0% | +0.7¢ | 0% | 41 | 0 | – | – |
 | Italy - Serie C Group B | 638 | 0% | +0.8¢ | 0% | 0 | 1 | +4.3¢ | $+0.00 |
