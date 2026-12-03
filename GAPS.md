@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9536 snapshots from 2026-11-25 16:44 to 2026-12-03 07:39 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9556 snapshots from 2026-11-25 16:44 to 2026-12-03 07:50 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-99,475 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+99,511 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-215 simulated bets so far; 214 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 155 of them and Pinnacle moved toward Kalshi's after 135. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+215 simulated bets so far; 214 have a closing price. Average edge when placed +4.1¢; average closing value +4.1¢ per contract. Kalshi moved toward Pinnacle's price after 155 of them and Pinnacle moved toward Kalshi's after 135. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -30,7 +30,7 @@
 | Finland - SM Liiga | 1043 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1003 | 68% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
 | ITF Men Heraklion - R1 | 986 | 1% | +1.3¢ | 0% | 768 | 2 | +2.6¢ | – |
-| ITF Men Santa Cruz - R1 | 898 | 1% | +2.0¢ | 4% | 856 | 4 | +4.2¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 902 | 1% | +2.0¢ | 4% | 926 | 4 | +4.2¢ | $+24.16 |
 | Netherlands - Cup | 888 | 0% | +2.6¢ | 18% | 74 | 4 | +2.0¢ | $+90.10 |
 | England - National League | 867 | 0% | +0.6¢ | 0% | 0 | 1 | +8.1¢ | – |
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1450 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
+| All | 1452 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -89,7 +89,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | Finland - SM Liiga | 48 | 2.9 pts | 2.4¢ | 2.3¢ | 1.8¢ | 1.6¢ | 1.2¢ | 1.3¢ | 19% |
 | NBA | 40 | 3.2 pts | 1.8¢ | 1.8¢ | 1.7¢ | 1.5¢ | 1.2¢ | 0.8¢ | 30% |
 | USA - American Hockey League | 34 | 3.0 pts | 3.4¢ | 3.1¢ | 2.9¢ | 2.5¢ | 2.1¢ | 1.7¢ | 12% |
-| AFC - Champions League 2 | 31 | 3.3 pts | 2.9¢ | 2.7¢ | 3.4¢ | 3.5¢ | 3.7¢ | 3.6¢ | 19% |
+| AFC - Champions League 2 | 32 | 3.3 pts | 2.9¢ | 2.6¢ | 3.3¢ | 3.4¢ | 3.6¢ | 3.5¢ | 19% |
 | Greece - Cup | 27 | 3.0 pts | 2.0¢ | 1.8¢ | 1.7¢ | 1.9¢ | 1.8¢ | 1.9¢ | 33% |
 | Israel - National League | 26 | 3.4 pts | 14.0¢ | 14.0¢ | 14.6¢ | 14.4¢ | 13.4¢ | 13.6¢ | 8% |
 | England - League 2 | 21 | 2.4 pts | 1.7¢ | 1.3¢ | 1.0¢ | 1.0¢ | 0.9¢ | 1.0¢ | 33% |
@@ -107,7 +107,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 06:37 | Isaac Guerrero Hernandez vs Maximillian Figl (ITF Men Punta Cana - R16) | YES Isaac Guerrero Hernandez | 0.06 | 0.09 | +3.0¢ | +3.5¢ | – |
 | 12-03 06:27 | Oceane Dodin vs Mina Hodzic (WTA 125k Angers - R16) | NO Oceane Dodin | 0.20 | 0.24 | +3.0¢ | +4.2¢ | – |
 | 12-03 06:23 | Real Jaen vs Valencia (Spain - Copa del Rey) | NO Valencia | 0.45 | 0.50 | +3.6¢ | +4.5¢ | – |
-| 12-03 06:01 | Iva Ivanova vs Antonia Stoyanov (ITF Women Heraklion - R16) | YES Iva Ivanova | 0.19 | 0.23 | +3.3¢ | +3.0¢ | – |
+| 12-03 06:01 | Iva Ivanova vs Antonia Stoyanov (ITF Women Heraklion - R16) | YES Iva Ivanova | 0.19 | 0.23 | +3.3¢ | +6.3¢ | – |
 | 12-03 05:37 | Benjamin Thomas George vs Alberto Puello (ITF Men Punta Cana - R16) | YES Alberto Puello | 0.07 | 0.11 | +3.9¢ | +4.3¢ | – |
 | 12-03 04:05 | Ilinca Dalina Amariei vs Gaia Maduzzi (ITF Women Punta Cana - R16) | YES Ilinca Dalina Amariei | 0.50 | 0.56 | +4.2¢ | +5.9¢ | – |
 | 12-03 03:50 | Lorenzo Bocchi vs Alessandro Rubini Garcia Belaunde (ITF Men Lima - R16) | YES Lorenzo Bocchi | 0.75 | 0.81 | +5.1¢ | +2.5¢ | – |
@@ -122,7 +122,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 01:16 | Wildcard vs Shopify Rebellion Black (Valorant - Americas Kickoff: NA Qualifier) | NO Shopify Rebellion | 0.38 | 0.43 | +3.7¢ | +5.0¢ | lost $+0.00 |
 | 12-03 00:14 | Aguada vs Urunday Universitario (Uruguay - Liga) | YES Urunday Universitario | 0.25 | 0.30 | +3.5¢ | +7.3¢ | lost $+0.00 |
 | 12-02 23:49 | Milwaukee Bucks vs New York Knicks (NBA) | YES New York | 0.67 | 0.73 | +4.3¢ | -3.1¢ | lost $-102.14 |
-| 12-02 22:00 | Oscar Pinto Sansano vs Kenny De Schepper (ITF Men Madrid - R16) | YES Kenny De Schepper | 0.59 | 0.66 | +5.7¢ | +6.2¢ | – |
+| 12-02 22:00 | Oscar Pinto Sansano vs Kenny De Schepper (ITF Men Madrid - R16) | YES Kenny De Schepper | 0.59 | 0.66 | +5.7¢ | +6.4¢ | – |
 | 12-02 21:01 | KK Nova Gorica Mladi vs KD Ilirija (Slovenia - 1. SKL) | YES Nova Gorica Mladi | 0.21 | 0.25 | +3.1¢ | +10.5¢ | – |
 | 12-02 20:54 | Nuria Sarganella Verdu vs Jana Bojovic (ITF Women Melilla - R16) | YES Nuria Sarganella Verdu | 0.06 | 0.10 | +3.7¢ | +3.4¢ | – |
 | 12-02 20:24 | Matthew Segura vs Aleksandar Mitric (ITF Men Port St. Lucie - R1) | YES Aleksandar Mitric | 0.38 | 0.43 | +3.4¢ | +6.4¢ | lost $+0.00 |
