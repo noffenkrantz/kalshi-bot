@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9989 snapshots from 2026-11-25 16:44 to 2026-12-03 13:08 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9995 snapshots from 2026-11-25 16:44 to 2026-12-03 13:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-104,076 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
+104,083 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.4¢ from Pinnacle's fair price on average, and 2.6% could be bought at a 3¢+ edge after fees.
 
-228 simulated bets so far; 228 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 147. 189 have settled: 64 won, simulated profit $-854.86 on $4,098 staked.
+228 simulated bets so far; 228 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 164 of them and Pinnacle moved toward Kalshi's after 147. 190 have settled: 65 won, simulated profit $-796.34 on $4,200 staked.
 
 ## By league
 
@@ -14,7 +14,7 @@
 
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
-| NCAA | 6515 | 15% | +3.0¢ | 11% | 725 | 6 | +8.1¢ | $-29.92 |
+| NCAA | 6516 | 15% | +3.0¢ | 11% | 725 | 6 | +8.1¢ | $-29.92 |
 | NHL | 2850 | 0% | +0.7¢ | 1% | 2,311 | 1 | +4.1¢ | $+60.85 |
 | NBA | 2666 | 0% | +1.0¢ | 4% | 39,352 | 11 | -0.3¢ | $-114.41 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
@@ -27,7 +27,7 @@
 | Russia - Kontinental Hockey League | 1407 | 1% | +0.9¢ | 0% | 2 | 1 | +4.2¢ | $+0.00 |
 | Brazil - Serie A | 1377 | 0% | +0.6¢ | 0% | 427 | 0 | – | – |
 | Bolivia - Primera Division | 1272 | 0% | +1.9¢ | 2% | 287 | 6 | +4.9¢ | $-171.22 |
-| ITF Men Santa Cruz - R1 | 1120 | 2% | +2.2¢ | 5% | 828 | 6 | +4.3¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 1121 | 2% | +2.2¢ | 5% | 828 | 6 | +4.3¢ | $+24.16 |
 | ITF Men Heraklion - R1 | 1062 | 2% | +1.3¢ | 0% | 741 | 2 | +2.6¢ | – |
 | Finland - SM Liiga | 1057 | 3% | +0.9¢ | 0% | 0 | 1 | +2.8¢ | $-16.77 |
 | Australia - WNBL | 1021 | 69% | +2.6¢ | 7% | 24 | 2 | +6.9¢ | $-0.04 |
@@ -104,7 +104,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 12:18 | Santiago Lora vs Bastian Malla (ITF Men Santa Cruz - R1) | YES Santiago Lora | 0.09 | 0.13 | +3.2¢ | +3.7¢ | – |
 | 12-03 12:05 | Bristol Flyers vs Kapfenberg Bulls (Europe - ENBL) | YES Bristol Flyers | 0.52 | 0.58 | +4.0¢ | +8.2¢ | – |
 | 12-03 11:36 | UMF Njardvik vs Alftanes (Iceland - Premier League) | NO Alftanes | 0.28 | 0.33 | +3.3¢ | -3.5¢ | – |
-| 12-03 10:35 | Gabriela Agra Amorim vs Aleksandra Iankovskaia (ITF Women Lousada - R16) | YES Aleksandra Iankovskaia | 0.62 | 0.68 | +3.9¢ | +7.6¢ | – |
+| 12-03 10:35 | Gabriela Agra Amorim vs Aleksandra Iankovskaia (ITF Women Lousada - R16) | YES Aleksandra Iankovskaia | 0.62 | 0.68 | +3.9¢ | +7.6¢ | won $+58.52 |
 | 12-03 10:11 | Isurus vs Galorys (CS2 - ESL Challenger League South America) | YES Isurus | 0.21 | 0.26 | +3.7¢ | +4.3¢ | – |
 | 12-03 10:10 | Raluca Georgiana Serban vs Camilla Zanolini (ITF Women Heraklion - R16) | YES Raluca Georgiana Serban | 0.83 | 0.87 | +3.2¢ | +3.3¢ | – |
 | 12-03 10:03 | Nicolas Ciancaglini vs Agustin Eduardo Cuellar Lorberg (ITF Men Santa Cruz - R1) | YES Nicolas Ciancaglini Rivera | 0.14 | 0.18 | +3.3¢ | +3.8¢ | – |

@@ -104074,3 +104074,10 @@
 {"ts":"2026-12-03T13:08:56+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.1274,"bid":0.08,"ask":0.09,"vol24":175}
 {"ts":"2026-12-03T13:08:56+00:00","ticker":"KXBSNFGAME-26DEC031900ISACAG-CAG","league":"Puerto Rico - Superior Nacional Women","fair":0.59,"bid":0.08,"ask":0.56,"vol24":0}
 {"ts":"2026-12-03T13:08:56+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03DODHOD-DOD","league":"WTA 125k Angers - R16","fair":0.7633,"bid":0.71,"ask":0.72,"vol24":14667}
+{"ts":"2026-12-03T13:09:27+00:00","ticker":"KXWTACHALLENGERMATCH-26DEC03DODHOD-DOD","league":"WTA 125k Angers - R16","fair":0.7633,"bid":0.73,"ask":0.74,"vol24":14667}
+{"ts":"2026-12-03T13:09:58+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4541,"bid":0.79,"ask":0.8,"vol24":905}
+{"ts":"2026-12-03T13:11:31+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.77,"ask":0.78,"vol24":1451}
+{"ts":"2026-12-03T13:11:31+00:00","ticker":"KXENBLGAME-26DEC031445KAPBFL-BFL","league":"Europe - ENBL","fair":0.6018,"bid":0.54,"ask":0.65,"vol24":645}
+{"ts":"2026-12-03T13:12:33+00:00","ticker":"KXITFMATCH-26DEC02BEJFAI-BEJ","league":"ITF Men Santa Cruz - R1","fair":0.364,"bid":0.34,"ask":0.36,"vol24":828}
+{"ts":"2026-12-03T13:14:09+00:00","ticker":"KXBSNFGAME-26DEC031900ISACAG-CAG","league":"Puerto Rico - Superior Nacional Women","fair":0.59,"bid":0.08,"ask":0.55,"vol24":0}
+{"ts":"2026-12-03T13:15:48+00:00","ticker":"KXITFMATCH-26DEC03BOCRUB-BOC","league":"ITF Men Lima - R16","fair":0.7826,"bid":0.75,"ask":0.78,"vol24":1451}
