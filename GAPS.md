@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9646 snapshots from 2026-11-25 16:44 to 2026-12-03 10:10 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9647 snapshots from 2026-11-25 16:44 to 2026-12-03 10:11 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-102,107 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+102,110 Kalshi prices compared with Pinnacle's. 94% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-221 simulated bets so far; 220 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 162 of them and Pinnacle moved toward Kalshi's after 141. 186 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+222 simulated bets so far; 221 have a closing price. Average edge when placed +4.0¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 163 of them and Pinnacle moved toward Kalshi's after 141. 186 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -99,7 +99,8 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-03 10:10 | Raluca Georgiana Serban vs Camilla Zanolini (ITF Women Heraklion - R16) | YES Raluca Georgiana Serban | 0.83 | 0.87 | +3.2¢ | – | – |
+| 12-03 10:11 | Isurus vs Galorys (CS2 - ESL Challenger League South America) | YES Isurus | 0.21 | 0.26 | +3.7¢ | – | – |
+| 12-03 10:10 | Raluca Georgiana Serban vs Camilla Zanolini (ITF Women Heraklion - R16) | YES Raluca Georgiana Serban | 0.83 | 0.87 | +3.2¢ | +4.2¢ | – |
 | 12-03 10:03 | Nicolas Ciancaglini vs Agustin Eduardo Cuellar Lorberg (ITF Men Santa Cruz - R1) | YES Nicolas Ciancaglini Rivera | 0.14 | 0.18 | +3.3¢ | +4.1¢ | – |
 | 12-03 10:01 | Daniel Tazabekov vs Walid Ahouda (ITF Men Punta Cana - R16) | YES Daniel Tazabekov | 0.13 | 0.17 | +3.1¢ | +2.5¢ | – |
 | 12-03 08:32 | Machida Zelvia vs Tampines Rovers (AFC - Champions League 2) | NO Machida Z | 0.12 | 0.16 | +3.1¢ | +3.3¢ | – |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 01:16 | Wildcard vs Shopify Rebellion Black (Valorant - Americas Kickoff: NA Qualifier) | NO Shopify Rebellion | 0.38 | 0.43 | +3.7¢ | +5.0¢ | lost $+0.00 |
 | 12-03 00:14 | Aguada vs Urunday Universitario (Uruguay - Liga) | YES Urunday Universitario | 0.25 | 0.30 | +3.5¢ | +7.3¢ | lost $+0.00 |
 | 12-02 23:49 | Milwaukee Bucks vs New York Knicks (NBA) | YES New York | 0.67 | 0.73 | +4.3¢ | -3.1¢ | lost $-102.14 |
-| 12-02 22:00 | Oscar Pinto Sansano vs Kenny De Schepper (ITF Men Madrid - R16) | YES Kenny De Schepper | 0.59 | 0.66 | +5.7¢ | +6.4¢ | – |
