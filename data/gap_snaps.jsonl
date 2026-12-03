@@ -95680,3 +95680,6 @@
 {"ts":"2026-12-03T01:48:38+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2523,"bid":0.17,"ask":0.24,"vol24":243}
 {"ts":"2026-12-03T01:49:35+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2523,"bid":0.17,"ask":0.26,"vol24":243}
 {"ts":"2026-12-03T01:49:42+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.2523,"bid":0.17,"ask":0.24,"vol24":243}
+{"ts":"2026-12-03T01:52:50+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","league":"ITF Women Melilla - R16","fair":0.1011,"bid":0.05,"ask":0.06,"vol24":301}
+{"ts":"2026-12-03T01:59:00+00:00","ticker":"KXNHLGAME-26DEC03MINLA-MIN","league":"NBA","fair":0.6302,"bid":0.56,"ask":0.57,"vol24":1963}
+{"ts":"2026-12-03T02:02:13+00:00","ticker":"KXLMPGAME-26DEC022230NAYMXL-MXL","league":"Mexican Pacific League","fair":0.4677,"bid":0.43,"ask":0.52,"vol24":131}
