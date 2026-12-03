@@ -1,10 +1,10 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9383 snapshots from 2026-11-25 16:44 to 2026-12-03 05:21 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9385 snapshots from 2026-11-25 16:44 to 2026-12-03 05:35 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-98,159 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+98,161 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
 205 simulated bets so far; 205 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 149 of them and Pinnacle moved toward Kalshi's after 131. 183 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
 
@@ -106,7 +106,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +1.5¢ | – |
 | 12-03 03:02 | Zeel Desai vs Jensi Dipakbhai Kanabar (ITF Women Gurugram - R16) | YES Zeel Desai | 0.23 | 0.27 | +3.2¢ | +9.8¢ | – |
 | 12-03 02:37 | Atletico Paso vs Sevilla (Spain - Copa del Rey) | YES Paso | 0.08 | 0.12 | +3.4¢ | +3.9¢ | – |
-| 12-03 02:34 | Carla Vazquez Alcudia vs Delia Gaillard (ITF Women Melilla - R16) | YES Delia Gaillard | 0.27 | 0.32 | +3.7¢ | +5.0¢ | – |
+| 12-03 02:34 | Carla Vazquez Alcudia vs Delia Gaillard (ITF Women Melilla - R16) | YES Delia Gaillard | 0.27 | 0.32 | +3.7¢ | +4.8¢ | – |
 | 12-03 02:21 | Joao Vitor Goncalves Ceolin vs Andreas Timini (ITF Men Tallahassee - R16) | NO Andreas Timini | 0.54 | 0.60 | +4.0¢ | +0.9¢ | – |
 | 12-03 02:21 | Alejandro Bejarano vs Francisco Faigenbaum (ITF Men Santa Cruz - R1) | YES Alejandro Bejarano | 0.27 | 0.33 | +4.6¢ | +7.4¢ | – |
 | 12-03 01:16 | Wildcard vs Shopify Rebellion Black (Valorant - Americas Kickoff: NA Qualifier) | NO Shopify Rebellion | 0.38 | 0.43 | +3.7¢ | +5.0¢ | lost $+0.00 |
