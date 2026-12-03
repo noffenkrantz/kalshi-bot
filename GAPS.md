@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9416 snapshots from 2026-11-25 16:44 to 2026-12-03 06:15 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9427 snapshots from 2026-11-25 16:44 to 2026-12-03 06:23 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-98,715 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+98,728 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-207 simulated bets so far; 207 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 150 of them and Pinnacle moved toward Kalshi's after 133. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
+208 simulated bets so far; 207 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 149 of them and Pinnacle moved toward Kalshi's after 133. 184 have settled: 64 won, simulated profit $-771.22 on $4,014 staked.
 
 ## By league
 
@@ -19,7 +19,7 @@
 | NBA | 2618 | 0% | +1.0¢ | 4% | 39,594 | 11 | -0.3¢ | $-114.41 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
-| Spain - Copa del Rey | 1918 | 0% | +1.4¢ | 1% | 324 | 6 | +5.7¢ | $+53.45 |
+| Spain - Copa del Rey | 1919 | 0% | +1.4¢ | 1% | 324 | 7 | +5.7¢ | $+53.45 |
 | England - League 2 | 1629 | 0% | +0.5¢ | 0% | 0 | 0 | – | – |
 | England - League 1 | 1557 | 0% | +0.6¢ | 0% | 15 | 0 | – | – |
 | France - Ligue Magnus | 1482 | 53% | +2.8¢ | 8% | 0 | 7 | +6.6¢ | $-70.23 |
@@ -81,7 +81,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | | Moves | Avg move | Gap before | When seen | 5 s later | 15 s later | 1 min later | 5 min later | Already there |
 |---|---|---|---|---|---|---|---|---|---|
-| All | 1422 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
+| All | 1424 | 3.0 pts | 3.2¢ | 2.9¢ | 2.6¢ | 2.5¢ | 2.4¢ | 2.5¢ | 21% |
 | NCAA | 88 | 2.6 pts | 2.2¢ | 2.1¢ | 1.9¢ | 1.7¢ | 1.6¢ | 1.3¢ | 11% |
 | Bolivia - Primera Division | 73 | 3.6 pts | 3.5¢ | 2.9¢ | 2.3¢ | 2.0¢ | 2.0¢ | 2.0¢ | 21% |
 | Japan - B.League One | 60 | 3.5 pts | 5.0¢ | 5.0¢ | 4.5¢ | 4.3¢ | 4.2¢ | 4.9¢ | 12% |
@@ -99,6 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
+| 12-03 06:23 | Real Jaen vs Valencia (Spain - Copa del Rey) | NO Valencia | 0.45 | 0.50 | +3.6¢ | – | – |
 | 12-03 06:01 | Iva Ivanova vs Antonia Stoyanov (ITF Women Heraklion - R16) | YES Iva Ivanova | 0.19 | 0.23 | +3.3¢ | +4.4¢ | – |
 | 12-03 05:37 | Benjamin Thomas George vs Alberto Puello (ITF Men Punta Cana - R16) | YES Alberto Puello | 0.07 | 0.11 | +3.9¢ | +4.3¢ | – |
 | 12-03 04:05 | Ilinca Dalina Amariei vs Gaia Maduzzi (ITF Women Punta Cana - R16) | YES Ilinca Dalina Amariei | 0.50 | 0.56 | +4.2¢ | +5.9¢ | – |
@@ -115,7 +116,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 00:14 | Aguada vs Urunday Universitario (Uruguay - Liga) | YES Urunday Universitario | 0.25 | 0.30 | +3.5¢ | +7.3¢ | lost $+0.00 |
 | 12-02 23:49 | Milwaukee Bucks vs New York Knicks (NBA) | YES New York | 0.67 | 0.73 | +4.3¢ | -3.1¢ | lost $-102.14 |
 | 12-02 22:00 | Oscar Pinto Sansano vs Kenny De Schepper (ITF Men Madrid - R16) | YES Kenny De Schepper | 0.59 | 0.66 | +5.7¢ | +6.2¢ | – |
-| 12-02 21:01 | KK Nova Gorica Mladi vs KD Ilirija (Slovenia - 1. SKL) | YES Nova Gorica Mladi | 0.21 | 0.25 | +3.1¢ | +4.2¢ | – |
+| 12-02 21:01 | KK Nova Gorica Mladi vs KD Ilirija (Slovenia - 1. SKL) | YES Nova Gorica Mladi | 0.21 | 0.25 | +3.1¢ | +10.5¢ | – |
 | 12-02 20:54 | Nuria Sarganella Verdu vs Jana Bojovic (ITF Women Melilla - R16) | YES Nuria Sarganella Verdu | 0.06 | 0.10 | +3.7¢ | +3.7¢ | – |
 | 12-02 20:24 | Matthew Segura vs Aleksandar Mitric (ITF Men Port St. Lucie - R1) | YES Aleksandar Mitric | 0.38 | 0.43 | +3.4¢ | +6.4¢ | lost $+0.00 |
 | 12-02 20:12 | Pato Basquete vs EC Pinheiros SP (Brazil - Novo Basquete Brasil) | YES Pato Basquete | 0.20 | 0.27 | +6.1¢ | +6.5¢ | lost $+0.00 |
@@ -128,4 +129,3 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-02 14:43 | Mika Stojsavljevic vs Danka Kovinic (ITF Women Selva Gardena - R16) | YES Danka Kovinic | 0.24 | 0.29 | +3.4¢ | +4.6¢ | won $+310.84 |
 | 12-02 14:16 | Cukaricki vs Javor Ivanjica (Serbia - Cup) | NO Reg Time: Cukaricki | 0.45 | 0.50 | +3.3¢ | +3.4¢ | lost $+0.00 |
 | 12-02 12:58 | Kookoo vs Lukko (Finland - SM Liiga) | YES KooKoo Kouvola | 0.32 | 0.37 | +3.7¢ | +2.8¢ | lost $-16.77 |
-| 12-02 11:47 | Los Angeles Clippers vs Minnesota Timberwolves (NBA) | YES Minnesota | 0.58 | 0.65 | +4.8¢ | -2.6¢ | – |
