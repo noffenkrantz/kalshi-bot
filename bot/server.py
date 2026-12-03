@@ -99,40 +99,69 @@ class RepoSync:
         self.git("config", "--local", "user.email", "kalshi-bot@users.noreply.github.com")
         self.say(f"cloned {self.slug}")
 
-    def pull(self) -> bool:
-        """Rebase this server's result commits onto GitHub's latest. If both changed the same lines (the
-        old server's last save during a redeploy, or a hand-committed page), this server's version wins
-        ('-X theirs' means the commits being replayed). If it still fails, undo the half-done rebase so
-        the copy is never left stuck off its branch."""
-        code, out = self.git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
+    OWNED = WATCH_FILES + GAP_PATHS     # the files this server writes
+
+    @staticmethod
+    def _under(f: str, paths) -> bool:
+        return any(f == p or f.startswith(p.rstrip("/") + "/") for p in paths)
+
+    def _head(self) -> str | None:
+        code, out = self.git("rev-parse", "HEAD")
+        return out.strip() if code == 0 else None
+
+    def sync(self, paths=()) -> bool:
+        """Catch up with GitHub without ever merging, so nothing can conflict and leave the copy stuck
+        (a redeploy, where the old server saves on its way out, used to do that). Code, settings and
+        any file this server hasn't changed since the last catch-up come from GitHub; the files this
+        server has changed since then keep its version and go on top at the next save."""
+        owned = tuple(self.OWNED) + tuple(paths)
+        base = getattr(self, "base", None) or self._head()
+        mine = set(self.git("diff", "--name-only", base)[1].splitlines()) if base else set()
+        mine |= set(self.git("ls-files", "--others", "--exclude-standard")[1].splitlines())   # new files of ours
+        code, out = self.git("fetch", "-q", "origin", "main")
         if code:
-            self.git("rebase", "--abort")
-            self.say(f"git pull failed: {out[:300]}")
-        return code == 0
+            self.say(f"git fetch failed: {out[:300]}")
+            return False
+        git_dir = self.dir / ".git"
+        if (git_dir / "rebase-merge").exists() or (git_dir / "rebase-apply").exists():
+            self.git("rebase", "--abort")                  # left by an older version of this code
+        code, out = self.git("reset", "-q", "--mixed", "origin/main")
+        if code:
+            self.say(f"git reset failed: {out[:300]}")
+            return False
+        changed = [f for f in self.git("diff", "--name-only")[1].splitlines() if f]
+        take = [f for f in changed if not self._under(f, owned) or f not in mine]
+        for i in range(0, len(take), 100):
+            self.git("checkout", "-q", "--", *take[i:i + 100])
+        self.base = self._head()
+        return True
+
+    def pull(self) -> bool:
+        return self.sync()
 
     def push(self, message: str, paths=WATCH_FILES) -> bool:
-        if self.clock() < self.blocked_until:     # can't push right now: let changes collect into one commit later
+        """Save everything this server has written (not just `paths`) as one commit on top of GitHub's
+        latest, and push it."""
+        if self.clock() < self.blocked_until:     # can't push right now: changes collect into one commit later
             return False
-        present = [p for p in paths if (self.dir / p).exists()]
-        if not present:
-            return True
-        self.git("add", "-A", "--", *present)
-        if self.git("diff", "--cached", "--quiet")[0] == 0:
-            return True
-        code, out = self.git("commit", "-q", "-m", message)
-        if code:
-            self.say(f"git commit failed: {out[:300]}")
-            return False
-        return self.push_commits()
-
-    def push_commits(self) -> bool:
-        """Push what's committed locally. Commits made while pushing is blocked go out with the next push."""
-        if self.clock() < self.blocked_until:
-            return False
+        owned = tuple(self.OWNED) + tuple(paths)
+        out = ""
         for attempt in range(3):
-            self.pull()
-            code, out = self.git("push", "-q")
+            if not self.sync(paths):
+                self.sleep(5 * (attempt + 1))
+                continue
+            present = [p for p in owned if (self.dir / p).exists()]
+            if present:
+                self.git("add", "-A", "--", *present)
+            if self.git("diff", "--cached", "--quiet")[0] == 0:
+                return True
+            code, out = self.git("commit", "-q", "-m", message)
+            if code:
+                self.say(f"git commit failed: {out[:300]}")
+                return False
+            code, out = self.git("push", "-q", "origin", "HEAD:main")
             if code == 0:
+                self.base = self._head()
                 if self.blocked_until:
                     self.say("git push works again: saved to GitHub")
                     self.blocked_until = 0.0
@@ -146,6 +175,10 @@ class RepoSync:
             self.sleep(5 * (attempt + 1))
         self.say(f"git push failed (will retry): {out[:300]}")
         return False
+
+    def push_commits(self) -> bool:
+        """Save whatever this server has written that isn't on GitHub yet."""
+        return self.push("server: save results", ())
 
 
 def last_run_time(root: Path) -> datetime | None:

@@ -206,6 +206,8 @@ def test_a_push_permission_error_backs_off_instead_of_retrying_every_tick(tmp_pa
 
     def fake_git(*args, timeout=120):
         calls.append(args[0])
+        if args[0] == "diff" and "--cached" in args:
+            return 1, ""                                                       # something to save
         if args[0] == "push":
             return (0, "") if t[0] > 2000 else (128, "remote: Permission to someone/kalshi-bot.git denied to someone.\n"
                                                       "fatal: ... The requested URL returned error: 403")
@@ -268,3 +270,42 @@ def test_a_broken_copy_of_the_repo_is_cloned_again_on_start(tmp_path):
     assert not sync.healthy()
     sync.ensure_clone()
     assert sync.healthy() and (sync.dir / "config.toml").exists()
+
+
+def test_the_old_servers_last_save_never_blocks_the_new_one(tmp_path):
+    """Both servers changed results files; the new one also has unsaved changes it hasn't committed.
+    Every save must go through, with no conflict markers anywhere, the new server's own files winning,
+    and the files it never touched taken from GitHub."""
+    remote = _remote(tmp_path)
+    old = _server(tmp_path, remote, "old")
+    old.ensure_clone()
+    (old.dir / "data" / "gap_snaps.jsonl").write_text('{"a": 1}\n')
+    assert old.push("seed", ["data/gap_snaps.jsonl"])
+    new = _server(tmp_path, remote, "new")
+    new.ensure_clone()
+    (old.dir / "data" / "watch_status.json").write_text('{"v": "old"}\n')
+    (old.dir / "data" / "gap_snaps.jsonl").write_text('{"a": 1}\n{"old": 1}\n')
+    assert old.push("old server stopping", ["data/watch_status.json", "data/gap_snaps.jsonl"])
+    (new.dir / "data" / "gap_snaps.jsonl").write_text('{"a": 1}\n{"new": 1}\n')     # unsaved, not committed
+    new.pull()                                                                     # the 10-minute settings check
+    assert new.push("gaps: live", ["data/gap_snaps.jsonl"])
+    assert new.push("watcher", ["data/watch_status.json"])
+    check = tmp_path / "check"
+    _git("clone", "-q", str(remote), str(check), cwd=tmp_path)
+    assert (check / "data" / "gap_snaps.jsonl").read_text() == '{"a": 1}\n{"new": 1}\n'
+    assert json.loads((check / "data" / "watch_status.json").read_text()) == {"v": "old"}   # new never wrote it
+    assert "<<<<" not in (new.dir / "data" / "gap_snaps.jsonl").read_text() and new.healthy()
+
+
+def test_code_and_settings_changes_still_arrive(tmp_path):
+    remote = _remote(tmp_path)
+    srv, me = _server(tmp_path, remote, "srv"), tmp_path / "me"
+    srv.ensure_clone()
+    _git("clone", "-q", str(remote), str(me), cwd=tmp_path)
+    (me / "config.toml").write_text("[gaps]\nmin_edge = 0.04\n")
+    _git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qam", "settings", cwd=me)
+    _git("push", "-q", "origin", "HEAD:main", cwd=me)
+    (srv.dir / "data" / "watch_status.json").write_text('{"v": 1}\n')
+    assert srv.pull() and "0.04" in (srv.dir / "config.toml").read_text()
+    assert srv.push("watcher")
+    assert "0.04" in (srv.dir / "config.toml").read_text()
