@@ -1,12 +1,12 @@
 # Pinnacle vs Kalshi: gap tracker
 
-*Simulated only, nothing is traded. 9261 snapshots from 2026-11-25 16:44 to 2026-12-03 03:27 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
+*Simulated only, nothing is traded. 9262 snapshots from 2026-11-25 16:44 to 2026-12-03 03:28 UTC. Fair price = Pinnacle's odds with its margin removed. Edge = what a contract is worth at that price minus what Kalshi charges for it, after Kalshi's fee. Closing value = Pinnacle's last fair price before the game minus what we paid: positive on average means the gaps were real.*
 
 ## Bottom line
 
-96,786 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
+96,788 Kalshi prices compared with Pinnacle's. 95% had a real market (buy and sell prices within 10¢); in those, Kalshi's midpoint was +1.3¢ from Pinnacle's fair price on average, and 2.5% could be bought at a 3¢+ edge after fees.
 
-203 simulated bets so far; 202 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 145 of them and Pinnacle moved toward Kalshi's after 128. 181 have settled: 63 won, simulated profit $-670.34 on $3,911 staked.
+203 simulated bets so far; 203 have a closing price. Average edge when placed +4.1¢; average closing value +4.0¢ per contract. Kalshi moved toward Pinnacle's price after 146 of them and Pinnacle moved toward Kalshi's after 128. 182 have settled: 63 won, simulated profit $-772.48 on $4,013 staked.
 
 ## By league
 
@@ -15,7 +15,7 @@
 | League | Prices compared | No real market | Avg gap (Kalshi mid vs fair) | With a 3¢+ edge | Kalshi volume (24h, median) | Bets | Avg closing value | Profit |
 |---|---|---|---|---|---|---|---|---|
 | NCAA | 6320 | 15% | +2.5¢ | 9% | 731 | 6 | +8.1¢ | $-29.92 |
-| NBA | 2612 | 0% | +1.0¢ | 4% | 39,678 | 11 | -0.3¢ | $-12.27 |
+| NBA | 2612 | 0% | +1.0¢ | 4% | 39,678 | 11 | -0.3¢ | $-114.41 |
 | NHL | 2585 | 0% | +0.7¢ | 1% | 2,557 | 1 | +4.1¢ | $+60.85 |
 | USA - American Hockey League | 2537 | 2% | +0.8¢ | 0% | 3 | 3 | +5.0¢ | $+2.48 |
 | Japan - B.League One | 2260 | 36% | +2.9¢ | 4% | 16 | 10 | +4.3¢ | $-50.29 |
@@ -34,7 +34,7 @@
 | Spain - La Liga | 855 | 0% | +0.7¢ | 0% | 12,733 | 0 | – | – |
 | Netherlands - Cup | 852 | 0% | +2.7¢ | 19% | 72 | 4 | +2.0¢ | $+90.10 |
 | England - Championship | 831 | 0% | +0.6¢ | 0% | 357 | 0 | – | – |
-| ITF Men Santa Cruz - R1 | 758 | 1% | +1.9¢ | 3% | 607 | 4 | +4.6¢ | $+24.16 |
+| ITF Men Santa Cruz - R1 | 759 | 1% | +1.9¢ | 3% | 619 | 4 | +4.5¢ | $+24.16 |
 | ITF Men Barueri - R1 | 755 | 1% | +2.2¢ | 3% | 83 | 3 | +2.6¢ | $+20.36 |
 | Japan - J2 League | 747 | 0% | +0.6¢ | 0% | 0 | 0 | – | – |
 | Italy - Serie B | 738 | 0% | +0.4¢ | 0% | 0 | 0 | – | – |
@@ -99,7 +99,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 
 | Placed (UTC) | Game | Bet | Paid | Fair | Edge | Closing value | Result |
 |---|---|---|---|---|---|---|---|
-| 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | – | – |
+| 12-03 03:27 | Felipe De Dios vs Leon Achurra Correa (ITF Men Santa Cruz - R1) | YES Leon Achurra Correa | 0.09 | 0.13 | +3.5¢ | +4.1¢ | – |
 | 12-03 03:21 | Northern Arizona vs Montana (NCAA) | NO Montana | 0.38 | 0.54 | +14.7¢ | +16.4¢ | – |
 | 12-03 03:20 | Raul Garcia vs Evan Bynoe (ITF Men Port St. Lucie - R16) | YES Raul Garcia | 0.45 | 0.51 | +4.4¢ | +1.5¢ | – |
 | 12-03 03:02 | Zeel Desai vs Jensi Dipakbhai Kanabar (ITF Women Gurugram - R16) | YES Zeel Desai | 0.23 | 0.27 | +3.2¢ | +10.4¢ | – |
@@ -109,7 +109,7 @@ Each row: Pinnacle's fair price moved 2 points or more on a paired game. Gap = h
 | 12-03 02:21 | Alejandro Bejarano vs Francisco Faigenbaum (ITF Men Santa Cruz - R1) | YES Alejandro Bejarano | 0.27 | 0.33 | +4.6¢ | +7.4¢ | – |
 | 12-03 01:16 | Wildcard vs Shopify Rebellion Black (Valorant - Americas Kickoff: NA Qualifier) | NO Shopify Rebellion | 0.38 | 0.43 | +3.7¢ | +5.0¢ | – |
 | 12-03 00:14 | Aguada vs Urunday Universitario (Uruguay - Liga) | YES Urunday Universitario | 0.25 | 0.30 | +3.5¢ | +7.3¢ | lost $+0.00 |
-| 12-02 23:49 | Milwaukee Bucks vs New York Knicks (NBA) | YES New York | 0.67 | 0.73 | +4.3¢ | -3.1¢ | – |
+| 12-02 23:49 | Milwaukee Bucks vs New York Knicks (NBA) | YES New York | 0.67 | 0.73 | +4.3¢ | -3.1¢ | lost $-102.14 |
 | 12-02 22:00 | Oscar Pinto Sansano vs Kenny De Schepper (ITF Men Madrid - R16) | YES Kenny De Schepper | 0.59 | 0.66 | +5.7¢ | +6.1¢ | – |
 | 12-02 21:01 | KK Nova Gorica Mladi vs KD Ilirija (Slovenia - 1. SKL) | YES Nova Gorica Mladi | 0.21 | 0.25 | +3.1¢ | +4.2¢ | – |
 | 12-02 20:54 | Nuria Sarganella Verdu vs Jana Bojovic (ITF Women Melilla - R16) | YES Nuria Sarganella Verdu | 0.06 | 0.10 | +3.7¢ | +4.1¢ | – |

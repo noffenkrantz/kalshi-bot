@@ -96784,3 +96784,5 @@
 {"ts":"2026-12-03T03:27:14+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4564,"bid":0.62,"ask":0.67,"vol24":126}
 {"ts":"2026-12-03T03:27:46+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","league":"NCAA","fair":0.4564,"bid":0.63,"ask":0.67,"vol24":126}
 {"ts":"2026-12-03T03:27:46+00:00","ticker":"KXITFMATCH-26DEC02DEDACH-ACH","league":"ITF Men Santa Cruz - R1","fair":0.1312,"bid":0.08,"ask":0.09,"vol24":1719}
+{"ts":"2026-12-03T03:28:17+00:00","ticker":"KXITFMATCH-26DEC03GONTIM-TIM","league":"ITF Men Tallahassee - R16","fair":0.4511,"bid":0.4,"ask":0.47,"vol24":156}
+{"ts":"2026-12-03T03:28:17+00:00","ticker":"KXITFMATCH-26DEC02DEDACH-ACH","league":"ITF Men Santa Cruz - R1","fair":0.1312,"bid":0.08,"ask":0.1,"vol24":1719}
