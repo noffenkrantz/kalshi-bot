@@ -178,3 +178,14 @@ def test_pairing_runs_a_few_leagues_per_tick(tmp_path):
     clock.t += timedelta(seconds=1)
     live.tick()
     assert len(live.links) == 1 and live.scan is None and live.last_scan["leagues"] == 9
+
+
+def test_bets_record_what_the_whats_working_tab_needs(tmp_path):
+    live, clock, kalshi, pinn, _ = setup(tmp_path)
+    live.tick()
+    pinn.changes = [pin_event(home_odds=1.70)]
+    clock.t += timedelta(seconds=5)
+    live.tick()
+    (bet,) = rows(tmp_path, "gap_bets.jsonl")
+    assert bet["sport"] == "soccer" and bet["trigger"] == "pinnacle_moved"
+    assert bet["vol24"] == 50 and bet["minutes_before"] == 300 - 0      # 5 hours before, less 5 seconds rounds to 300

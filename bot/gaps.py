@@ -133,13 +133,14 @@ def parse_event(e: dict) -> dict | None:
             "starts": starts, "odds": odds, "fair": no_vig(odds)}
 
 
-def pinnacle_games(payload: dict) -> list[dict]:
+def pinnacle_games(payload: dict, sport: str | None = None) -> list[dict]:
     """Full-game match-winner odds for each main event (skips corners, games and other side events)."""
     out = []
     for e in (payload or {}).get("events") or []:
         if not is_side_event(e):
             g = parse_event(e)
             if g:
+                g["sport"] = sport
                 out.append(g)
     return out
 
@@ -290,14 +291,89 @@ def shortlist(kev: dict, idx: dict) -> list[dict]:
     return out
 
 
+# ==== sports ====================================================================================
+# The sport of a Kalshi league, from its series ticker without "KX" and the GAME/MATCH/... ending.
+# Only leagues whose sport is certain: city names are shared across sports ('Minnesota' is an NHL
+# and an NBA team), so an NHL game must never be paired with an NBA game. Other leagues' sport is
+# learned from what most of their games pair with (pair_sports).
+_KALSHI_SPORT = {
+    "hockey": {"NHL", "AHL", "KHL", "SHL", "DEL", "LIIGA", "LIGMAG", "ECHL", "OHL", "WHL", "QMJHL"},
+    "basketball": {"NBA", "WNBA", "NCAAMB", "NCAAWB", "NCAAB", "EUROLEAGUE", "WEUROLEAGUE", "EUROCUP", "BLEAGUEONE",
+                   "FIBA", "ACB", "NBL", "WNBL", "KBL", "WKBL", "CBA", "NBB", "BBSERIEA2", "NKL", "LKL", "ENBL",
+                   "DBBF", "BSN", "BSNF", "SKL", "SLB", "LUB"},
+    "football": {"NFL", "NCAAF", "CFL", "UFL"},
+    "baseball": {"MLB", "NPB", "KBO", "LMP", "LIDOM", "LVBP", "CPBL"},
+    "esports": {"VALORANT", "DOTA2", "CS2", "LOL", "COD", "R6"},
+    "mma": {"UFC", "MMA", "PFL"},
+    "boxing": {"BOXING"},
+}
+# Pinnacle league names that give the sport away (for bets saved before the sport was recorded)
+_LEAGUE_SPORT = (("tennis", ("ATP ", "WTA ", "ITF ")), ("esports", ("CS2 ", "Dota 2", "Valorant", "League of Legends")),
+                 ("basketball", ("NBA", "B.League", "Basket", "WNBL", "Euroleague")),
+                 ("hockey", ("NHL", "Hockey", "Liiga", "Ligue Magnus", "DEL")))
+
+
+def kalshi_sport(series: str) -> str | None:
+    core = re.sub(r"^KX", "", series or "")
+    for end in HEAD_TO_HEAD:
+        if core.endswith(end):
+            core = core[:-len(end)]
+            break
+    if core.startswith(("ATP", "WTA", "ITF")):
+        return "tennis"
+    return next((s for s, cores in _KALSHI_SPORT.items() if core in cores), None)
+
+
+def league_sport(league: str) -> str | None:
+    return next((s for s, hints in _LEAGUE_SPORT if any(h in (league or "") for h in hints)), None)
+
+
+def bet_sport(b: dict, tie_series=frozenset()) -> str | None:
+    """A bet's sport: recorded since Dec 3; for older bets, from the Kalshi league, whether that league
+    has tie markets (of these sports only soccer does) or the Pinnacle league name."""
+    if b.get("sport"):
+        return b["sport"]
+    return kalshi_sport(b.get("series", "")) or ("soccer" if b.get("series") in tie_series else None) \
+        or league_sport(b.get("league", ""))
+
+
+def sport_conflict(b: dict) -> bool:
+    """A bet whose Kalshi game was paired with a Pinnacle game from another sport (a wrong match)."""
+    ks, ps = kalshi_sport(b.get("series", "")), b.get("sport") or league_sport(b.get("league", ""))
+    return bool(ks and ps and ks != ps)
+
+
+def pair_sports(hits: list) -> dict:
+    """{Kalshi series: sport} from [(Kalshi event, Pinnacle game), ...]: the certain sport, or the one
+    most of the series' games paired with (at least 2, and more than half)."""
+    seen: dict = defaultdict(list)
+    for k, p in hits:
+        if p.get("sport"):
+            seen[k["series"]].append(p["sport"])
+    out = {}
+    for series, sports in seen.items():
+        known = kalshi_sport(series)
+        if known:
+            out[series] = known
+            continue
+        top = max(set(sports), key=sports.count)
+        if len(sports) >= 2 and sports.count(top) * 2 > len(sports):
+            out[series] = top
+    return out
+
+
 def match(kev: dict, pin: list[dict], min_score: float, idx: dict | None = None) -> tuple[dict, dict, float] | None:
-    """Best Pinnacle event for one Kalshi event: both teams must match and the start time fit.
-    Returns (pinnacle event, {kalshi team name: 'home'|'away'}, score)."""
+    """Best Pinnacle event for one Kalshi event: both teams must match, the start time fit, and the
+    sport agree when the Kalshi league's sport is known. Returns (pinnacle event, {kalshi team name:
+    'home'|'away'}, score)."""
     if len(kev["teams"]) != 2:
         return None
     a, b = kev["teams"]
+    want = kalshi_sport(kev.get("series", ""))
     best = None
     for p in (shortlist(kev, idx) if idx is not None else pin):
+        if want and p.get("sport") and p["sport"] != want:
+            continue
         if kev["time"] is not None:
             gap_h = abs((p["starts"] - kev["time"]).total_seconds()) / 3600
             if gap_h > 3:
@@ -462,7 +538,7 @@ def snapshot(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, now: da
     pin, calls_before = [], pinn.calls
     for s in sports:
         try:
-            pin += pinnacle_games(pinn.prematch(SPORTS[s]))
+            pin += pinnacle_games(pinn.prematch(SPORTS[s]), s)
         except PinnError as e:
             say(f"pinnapi {s}: {e}")
     save_budget(data, state, pinn.calls - calls_before, ran_at=now)
@@ -477,11 +553,12 @@ def snapshot(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, now: da
                                                                   # the other are the same bet twice
     snaps, bets, matched, rules_differ, suspicious = [], [], 0, 0, []
     idx = name_index(pin)
-    for k in kev:
-        hit = match(k, pin, float(g["match_score"]), idx)
-        if not hit:
+    hits = [(k, hit) for k in kev for hit in [match(k, pin, float(g["match_score"]), idx)] if hit]
+    league_sport_of = pair_sports([(k, hit[0]) for k, hit in hits])
+    for k, (p, sides, score) in hits:
+        want = league_sport_of.get(k["series"])
+        if want and p.get("sport") and p["sport"] != want:      # paired across sports: a wrong match
             continue
-        p, sides, score = hit
         prs, why = pairs(k, p, sides)
         if why:
             rules_differ += 1
@@ -514,7 +591,8 @@ def snapshot(kalshi: KalshiClient, pinn: PinnAPI, root: Path, cfg: dict, now: da
                          "league": p["league"], "team": outcome_name(m), "side": side, "price": round(price, 4),
                          "fair": round(fair if side == "yes" else 1 - fair, 4), "edge": round(edge, 4),
                          **size, "starts": iso(p["starts"]), "pin_id": p["id"],
-                         "pin_teams": f"{p['home']} vs {p['away']}"})
+                         "pin_teams": f"{p['home']} vs {p['away']}", "sport": p.get("sport"), "trigger": "hourly",
+                         "vol24": round(to_float(m.get("volume_24h_fp"), 0.0)), "minutes_before": round(mins)})
             games_bet.add(k["event"])
     append_jsonl(data / "gap_snaps.jsonl", snaps)
     append_jsonl(data / "gap_bets.jsonl", bets)

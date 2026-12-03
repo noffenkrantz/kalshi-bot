@@ -96,6 +96,18 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:600px){.view{grid-template-columns:1fr}.view dd{margin-bottom:6px}}
 .cmp button{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--accent);cursor:pointer;text-align:left}
 .cmp tr.on td{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.tabs{display:flex;gap:4px 28px;border-bottom:1px solid var(--rule);margin:-8px 0 22px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:6px 0 10px;font-size:18px;font-weight:600;color:var(--muted);cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wk h2{margin-top:30px}
+.wk .verdict{font-size:13px;font-weight:700;padding:1px 10px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.wk .verdict.good{color:var(--up);background:color-mix(in srgb,var(--up) 10%,transparent)}
+.wk .verdict.bad{color:var(--down);background:color-mix(in srgb,var(--down) 10%,transparent)}
+.wk details{margin-top:30px;border-top:1px solid var(--rule);padding-top:14px}
+.wk summary{cursor:pointer;font-weight:600;color:var(--ink2)}
+.wk summary:hover{color:var(--ink)}
 .foot{border-top:1px solid var(--rule);color:var(--ink2);font-size:15px}
 .foot p+p{margin-top:6px}
 .foot a{color:var(--accent)}
@@ -113,6 +125,11 @@ table{font-size:15px}
 </head>
 <body>
 <header class="band"><div class="wrap">
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Page">
+    <button type="button" role="tab" data-t="results">Results</button>
+    <button type="button" role="tab" data-t="working">What's working</button>
+  </nav>
+  <div id="reshead">
   <p class="fl" style="font-size:15px;margin-bottom:8px">Experiment: buy on Kalshi when it's cheaper than Pinnacle's price</p>
   <div class="modes" id="modes" role="tablist" aria-label="Experiment"></div>
   <dl class="view" id="view"></dl>
@@ -125,6 +142,8 @@ table{font-size:15px}
       <div class="prog" aria-hidden="true"><i id="p-bar"></i></div><div class="fl" id="p-p"></div><span class="state" id="p-s"></span></div>
   </div>
   <div id="compare" style="margin-top:26px"></div>
+  </div>
+  <div class="wk" id="work" hidden></div>
   <div class="status" style="margin-top:18px">
     <p class="fl" id="subline"></p>
     <button type="button" class="btn" id="reload" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 4v5h-5"/></svg><span>Reload latest</span></button>
@@ -132,7 +151,7 @@ table{font-size:15px}
   <p class="runstate" id="state" role="status" aria-live="polite"></p>
 </div></header>
 
-<section class="band hero" aria-labelledby="balh"><div class="wrap">
+<section class="band hero res" aria-labelledby="balh"><div class="wrap">
   <h2 id="balh" class="fl" style="font-size:15px;font-weight:400;color:var(--ink2)">Simulated account · settled bets only</h2>
   <div class="balance"><div class="big" id="bal"></div><div class="chg" id="chg"></div></div>
   <p class="fl" id="projline" style="font-size:15px;margin:2px 0 10px"></p>
@@ -141,12 +160,12 @@ table{font-size:15px}
   <p class="how" id="how"></p>
 </div></section>
 
-<section class="band" aria-labelledby="openh"><div class="wrap">
+<section class="band res" aria-labelledby="openh"><div class="wrap">
   <h2 id="openh">Open bets</h2>
   <div id="open"></div>
 </div></section>
 
-<section class="band" aria-labelledby="seth"><div class="wrap">
+<section class="band res" aria-labelledby="seth"><div class="wrap">
   <h2 id="seth">Settled bets</h2>
   <div id="settled"></div>
 </div></section>
@@ -175,9 +194,43 @@ let real = [], proj = [], times = [], G = null;
 const s = $('balsvg'), tip = $('tip');
 
 const MODEKEY = 'kalshi-gap-mode';
-let MODE = (() => { const h = location.hash.slice(1); if (h) return h; try { return localStorage.getItem(MODEKEY) || 'main'; } catch (e) { return 'main'; } })();
+let TAB = location.hash === '#working' ? 'working' : 'results';
+let MODE = (() => { const h = location.hash.slice(1); if (h && h !== 'working') return h; try { return localStorage.getItem(MODEKEY) || 'main'; } catch (e) { return 'main'; } })();
+const pct = v => Math.round(v * 100) + '%';
+const verdictTag = r => r.verdict === 'working' ? '<span class="verdict good">Proven to work</span>' : r.verdict === 'losing' ? '<span class="verdict bad">Proven to lose</span>' : '';
+const kindCell = r => `<td class="q">${esc(r.label)}<span class="meta">${esc(r.dim_title)}</span></td>`;
+const needs = r => r.verdict === 'too_few' ? `${plural(r.more, 'more pick')} before it's judged`
+  : r.more == null ? 'Average is zero or below: not on track'
+  : r.more > 3000 ? 'Thousands more: the difference is too small to prove'
+  : `About ${plural(r.more, 'more pick')}, if its average holds`;
+function renderWorking() {
+  const W = D.working, el = $('work');
+  if (!W) { el.innerHTML = '<h1>Not ready yet</h1><p class="sub">This tab fills in with the next update.</p>'; return; }
+  const rows = W.rows || [], good = rows.filter(r => r.verdict === 'working'), bad = rows.filter(r => r.verdict === 'losing');
+  const rest = rows.filter(r => r.verdict !== 'working' && r.verdict !== 'losing');
+  const proven = list => `<div class="scroll"><table class="stack"><thead><tr><th>Kind of bet</th><th class="n">Settled picks</th><th class="n">Profit per contract</th><th class="n">Likely range</th><th class="n">Won (Pinnacle expected)</th><th class="n">Could buy</th></tr></thead><tbody>` +
+    list.map(r => `<tr>${kindCell(r)}<td class="n">${r.n}</td><td class="n ${cls(r.mean)}">${sc(r.mean)} ${verdictTag(r)}</td><td class="n">${sc(r.low)} to ${sc(r.high)}</td><td class="n">${r.won} (${r.pinnacle_expected.toFixed(0)})</td><td class="n">${pct(r.for_sale)}</td></tr>`).join('') + `</tbody></table></div>`;
+  const head = good.length ? `${plural(good.length, 'kind')} of bet proven to work` : 'Nothing is proven to work yet';
+  const sub = good.length
+    ? `These made money per contract by more than luck can explain, across ${plural(W.picks, 'settled pick')}.`
+    : `${plural(W.picks, 'settled pick')} so far, and no kind of bet has made money by more than luck can explain.` + (bad.length ? ` ${bad.length === 1 ? 'One kind is' : bad.length + ' kinds are'} proven to lose, below.` : ' None is proven to lose either.');
+  el.innerHTML = `<h1>${esc(head)}</h1><p class="sub" style="font-size:19px">${esc(sub)}</p>` +
+    (good.length ? `<h2>Proven to work</h2>${proven(good)}` : '') +
+    (bad.length ? `<h2>Proven to lose</h2>${proven(bad)}` : '') +
+    (rest.length ? `<details><summary>Still being tested: ${plural(rest.length, 'kind')} of bet</summary>
+      <p class="note" style="margin-top:10px">Shown only so you can see what's being tested. None of these numbers is reliable yet: each has too few picks to judge, or a likely range that still includes zero.</p>
+      <div class="scroll"><table class="stack"><thead><tr><th>Kind of bet</th><th class="n">Settled picks</th><th class="n">Profit per contract so far</th><th>What it needs</th></tr></thead><tbody>` +
+      rest.map(r => `<tr>${kindCell(r)}<td class="n">${r.n}</td><td class="n">${sc(r.mean)}</td><td>${esc(needs(r))}</td></tr>`).join('') + `</tbody></table></div></details>` : '') +
+    `<p class="how"><b>How it's judged:</b> every settled pick counts as one $1 contract bought at Kalshi's price, after Kalshi's fee. A kind of bet is judged once it has ${W.min_picks} settled picks. It counts as proven only if its average profit stays above zero (or below, for "proven to lose") across its whole likely range. Because ${plural(W.tested, 'kind')} are checked at once, each range is extra wide (±${W.z} standard errors), so there's under a ${pct(W.false_alarm)} chance that anything shows up here by luck. Picks where nothing was for sale still count, because they show whether that kind of pick was right.` +
+    (W.wrong_matches ? ` ${plural(W.wrong_matches, 'pick')} paired with a game from another sport ${W.wrong_matches === 1 ? 'is' : 'are'} left out.` : '') + `</p>`;
+}
 const cur = () => (D.modes && D.modes[MODE]) || (D.modes && D.modes.main) || D;
 function render() {
+  for (const b of $('tabs').children) b.setAttribute('aria-selected', b.dataset.t === TAB);
+  $('reshead').hidden = TAB !== 'results';
+  for (const sec of document.querySelectorAll('.res')) sec.hidden = TAB !== 'results';
+  $('work').hidden = TAB !== 'working';
+  if (TAB === 'working') renderWorking();
   const M = cur(), A = M.account, R = D.rules, V = M.verdict, change = A.balance - A.start;
   const order = D.mode_order || [];
   if (!D.modes || !D.modes[MODE]) MODE = 'main';
@@ -322,6 +375,13 @@ const pickMode = e => {
   render();
 };
 $('modes').addEventListener('click', pickMode);
+$('tabs').addEventListener('click', e => {
+  const t = e.target.closest('button')?.dataset.t;
+  if (!t || t === TAB) return;
+  TAB = t;
+  history.replaceState(null, '', t === 'working' ? '#working' : MODE === 'main' ? location.pathname + location.search : '#' + MODE);
+  render();
+});
 $('compare').addEventListener('click', pickMode);
 render();
 

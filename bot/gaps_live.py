@@ -22,7 +22,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .gaps import (SPORTS, PinnAPI, PinnError, append_jsonl, available_at, book_levels, budget, edge_at, edges,
-                   fill_levels, game_series, is_side_event,
+                   fill_levels, game_series, is_side_event, pair_sports,
                    is_tie, kalshi_games, match, name_index, outcome_name, pairs, parse_event, read_jsonl, save_budget,
                    settings, settle, size_bet, write_report)
 from .kalshi import KalshiClient, KalshiError
@@ -177,6 +177,7 @@ class LiveGaps:
                 if not is_side_event(e):
                     game = parse_event(e)
                     if game:
+                        game["sport"] = sport
                         pin[game["id"]] = game
         self.pin.update(pin)
         horizon = now + timedelta(hours=float(self.g["window_hours"]))
@@ -193,11 +194,12 @@ class LiveGaps:
         if sc["i"] < len(sc["series"]):
             return
         links, by_ticker = {}, {}
-        for k in sc["kev"]:
-            hit = match(k, sc["games"], float(self.g["match_score"]), sc["idx"])
-            if not hit:
+        hits = [(k, hit) for k in sc["kev"] for hit in [match(k, sc["games"], float(self.g["match_score"]), sc["idx"])] if hit]
+        sport_of = pair_sports([(k, hit[0]) for k, hit in hits])
+        for k, (p, sides, _) in hits:
+            want = sport_of.get(k["series"])
+            if want and p.get("sport") and p["sport"] != want:      # paired across sports: a wrong match
                 continue
-            p, sides, _ = hit
             prs, why = pairs(k, p, sides)
             if why or not prs:
                 continue
@@ -213,7 +215,7 @@ class LiveGaps:
                  f"across {len(sc['series'])} Kalshi leagues in {self.last_scan['seconds']} s, watching every "
                  f"{self.g['poll_seconds']} s")
         for pid in links:
-            self.evaluate(pid, now)
+            self.evaluate(pid, now, "paired")
 
     # ---- Pinnacle --------------------------------------------------------------------------
     def poll(self, now: datetime) -> None:
@@ -237,6 +239,8 @@ class LiveGaps:
                 if pid not in self.links or is_side_event(e):
                     continue
                 new, old = parse_event(e), self.pin.get(pid)
+                if new is not None:
+                    new["sport"] = sport
                 self.pin[pid] = new                  # None = off the board: no bets until it's back
                 if new is None or old is None:
                     continue
@@ -258,7 +262,7 @@ class LiveGaps:
                                      "fair_before": round(old["fair"][key], 4), "fair_after": round(new["fair"][key], 4),
                                      "mid_before": before.get(t), "mid_at": _mid(self.quotes.get(t)), "after": {},
                                      "due": [now + timedelta(seconds=s) for s in FOLLOW_SECONDS]})
-        self.evaluate(pid, now)
+        self.evaluate(pid, now, "pinnacle_moved")
 
     def follow_up(self, now: datetime) -> None:
         fetched = set()
@@ -268,7 +272,7 @@ class LiveGaps:
                 if rec["event"] not in fetched:
                     self.fetch_event(rec["event"])
                     fetched.add(rec["event"])
-                    self.evaluate(rec["pid"], now)
+                    self.evaluate(rec["pid"], now, "pinnacle_moved")
                 sec = FOLLOW_SECONDS[len(FOLLOW_SECONDS) - len(rec["due"]) - 1]
                 game = self.pin.get(rec["pid"])
                 rec["after"][str(sec)] = {"mid": _mid(self.quotes.get(rec["ticker"])),
@@ -312,10 +316,11 @@ class LiveGaps:
                 if any(self.quotes.get(t) != q for t, q in old.items()):
                     changed.add(pid)
         for pid in changed:
-            self.evaluate(pid, now)
+            self.evaluate(pid, now, "kalshi_moved")
 
     # ---- deciding ----------------------------------------------------------------------------
-    def evaluate(self, pid, now: datetime) -> None:
+    def evaluate(self, pid, now: datetime, why: str = "kalshi_moved") -> None:
+        """why: what set this check off ('pinnacle_moved', 'kalshi_moved' or 'paired'), saved with any bet."""
         game, link = self.pin.get(pid), self.links.get(pid)
         if not game or not link:
             return
@@ -350,7 +355,7 @@ class LiveGaps:
                     self.dirty = True
         if best:                                     # the single best side of this game
             t, side, price, edge, fair = best
-            self.bet(t, side, price, fair, edge, game, link, now)
+            self.bet(t, side, price, fair, edge, game, link, now, why)
 
     def top_up(self, t, b, fair, bid, ask, now) -> None:
         """The "top up" view: after the first buy, keep buying the same side before the game whenever
@@ -377,7 +382,7 @@ class LiveGaps:
         self.spent[t] = self.spent.get(t, 0) + fill["spent"]
         self.dirty = True
 
-    def bet(self, t, side, price, fair, edge, game, link, now) -> None:
+    def bet(self, t, side, price, fair, edge, game, link, now, why: str = "kalshi_moved") -> None:
         m = next((x for x in link["kev"]["markets"] if x["ticker"] == t), {"ticker": t})
         fair_side, stake = (fair if side == "yes" else 1 - fair), float(self.g["stake_usd"])
         levels = book_levels(self.kalshi, t, side)          # the whole order book, read once
@@ -388,7 +393,10 @@ class LiveGaps:
                "league": game["league"], "team": outcome_name(m), "side": side, "price": round(price, 4),
                "fair": round(fair_side, 4), "edge": round(edge, 4), **size,
                "starts": iso(game["starts"]),
-               "pin_id": game["id"], "pin_teams": f"{game['home']} vs {game['away']}", "live": True}
+               "pin_id": game["id"], "pin_teams": f"{game['home']} vs {game['away']}", "live": True,
+               # labels for the "What's working" tab
+               "sport": game.get("sport"), "trigger": why, "vol24": self.vol24.get(t, 0),
+               "minutes_before": round((game["starts"] - now).total_seconds() / 60)}
         append_jsonl(self.data / "gap_bets.jsonl", [row])
         bid, ask = self.quotes.get(t, (None, None))
         append_jsonl(self.data / "gap_snaps.jsonl", [self.snap(t, fair, bid, ask, game, now)])   # the entry price

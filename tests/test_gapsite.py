@@ -178,3 +178,42 @@ def test_buy_deeper_and_top_up_views(tmp_path):
     assert M["topup"]["settled"][0]["n"] == 30
     assert M["topup"]["account"]["realized"] == round(30 - (5.5 + 0.18) - (11.2 + 0.35), 2)
     assert M["topup"]["which"].startswith("Favorites only")
+
+
+# ---- "What's working" tab -------------------------------------------------------------------
+def _pick(i, won, price=0.40, fair=0.45, **kw):
+    b = {"ts": f"2026-12-01T{i % 24:02d}:00:00+00:00", "ticker": f"KXNBAGAME-26DEC01X{i}-A", "event": f"E{i}",
+         "series": "KXNBAGAME", "league": "NBA", "side": "yes", "price": price, "fair": fair, "edge": 0.04,
+         "starts": f"2026-12-01T{i % 24:02d}:30:00+00:00", "result": "yes" if won else "no", "filled": 10,
+         "close_fair": fair, "sport": "basketball", "trigger": "pinnacle_moved", "vol24": 500}
+    b.update(kw)
+    return b
+
+
+def test_what_works_needs_enough_picks_and_a_real_edge():
+    from bot.gapwork import what_works
+    coin = [_pick(i, i % 2 == 0, price=0.49) for i in range(40)]            # wins half at 49c: no edge
+    out = what_works(coin, [])
+    every = next(r for r in out["rows"] if r["label"] == "Every pick")
+    assert every["verdict"] == "unproven" and every["n"] == 40
+    assert next(r for r in out["rows"] if r["label"] == "Pinnacle's price moved")["n"] == 40
+    sure = [_pick(i, i % 10 != 0, price=0.40) for i in range(200)]          # wins 90% at 40c: clearly working
+    out = what_works(sure, [])
+    assert next(r for r in out["rows"] if r["label"] == "Every pick")["verdict"] == "working"
+    assert next(r for r in out["rows"] if r["label"] == "Basketball")["verdict"] == "working"
+    few = what_works(sure[:12], [])
+    assert all(r["verdict"] == "too_few" for r in few["rows"])
+    bad = what_works([_pick(i, i % 10 == 0, price=0.60) for i in range(200)], [])   # wins 10% at 60c
+    assert next(r for r in bad["rows"] if r["label"] == "Every pick")["verdict"] == "losing"
+
+
+def test_what_works_leaves_out_cross_sport_matches_and_labels_old_bets():
+    from bot.gapwork import labels, what_works
+    wrong = _pick(1, True, series="KXNHLGAME", league="NBA", sport=None)
+    out = what_works([wrong] + [_pick(i, True) for i in range(2, 5)], [])
+    assert out["wrong_matches"] == 1 and out["picks"] == 3
+    old = {"series": "KXBOLPDIVGAME", "league": "Bolivia - Primera Division", "fair": 0.25, "edge": 0.09,
+           "ts": "2026-11-28T10:00:00+00:00", "starts": "2026-11-28T22:00:00+00:00"}
+    lab = labels(old, 20, tie_series={"KXBOLPDIVGAME"})
+    assert lab == {"all": "Every pick", "sport": "Soccer", "chance": "Long shot (under 30%)", "gap": "8¢ or more",
+                   "time": "Over 8 hours", "volume": "Quiet (under 50 contracts)"}

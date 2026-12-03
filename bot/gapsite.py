@@ -22,7 +22,8 @@ import statistics
 from datetime import datetime
 from pathlib import Path
 
-from .gaps import _mean, _share_edge, _tight, read_jsonl, score_bets, settings
+from .gaps import _mean, _share_edge, _tight, read_jsonl, score_bets, settings, sport_conflict
+from .gapwork import what_works
 from .strategy import order_fee
 from .util import iso, parse_time, utcnow
 
@@ -199,7 +200,8 @@ def build_data(root: Path, cfg: dict, now: datetime | None = None) -> dict:
     g = settings(cfg)
     data = Path(root) / "data"
     snaps = read_jsonl(data / "gap_snaps.jsonl")
-    bets = score_bets(data)
+    scored_bets = score_bets(data)
+    bets = [b for b in scored_bets if not sport_conflict(b)]     # paired with another sport's game: never a real bet
     settled_at = {o["ticker"]: o["ts"] for o in read_jsonl(data / "gap_outcomes.jsonl")}
     latest_fair = {}
     for s in snaps:
@@ -237,6 +239,7 @@ def build_data(root: Path, cfg: dict, now: datetime | None = None) -> dict:
         "status": {"last_run": state.get("last_run"), "calls_today": state.get("calls"), "day": state.get("day")},
         **{k: v for k, v in modes["main"].items() if k not in ("key", "name", "which", "size", "exit", "since")},
         "modes": modes, "mode_order": [m["key"] for m in MODES],
+        "working": what_works(scored_bets, snaps),
         "scan": {"rows": len(snaps), "since": first if snaps else None, "edge": _share_edge(tight) if tight else None},
     }
 

@@ -213,3 +213,22 @@ def test_game_series_adds_kalshis_own_list_once_a_day(tmp_path):
     assert game_series(tmp_path, kalshi=K(), now=NOW + timedelta(hours=5))[-1] == "KXUFCFIGHT" and K.calls == 1
     game_series(tmp_path, kalshi=K(), now=NOW + timedelta(hours=25))
     assert K.calls == 2                                       # re-read after a day
+
+
+def test_an_nhl_game_is_never_paired_with_an_nba_game():
+    from datetime import datetime, timezone
+    from bot.gaps import kalshi_sport, match, pair_sports
+    assert kalshi_sport("KXNHLGAME") == "hockey" and kalshi_sport("KXITFWMATCH") == "tennis"
+    assert kalshi_sport("KXCOPADELREYGAME") is None                     # 'DEL' inside another name isn't hockey
+    when = datetime(2026, 12, 3, 0, 0, tzinfo=timezone.utc)
+    nba = {"id": 1, "home": "Los Angeles Clippers", "away": "Minnesota Timberwolves", "starts": when, "sport": "basketball",
+           "league": "NBA", "fair": {"home": 0.4, "away": 0.6}}
+    nhl = {**nba, "id": 2, "home": "Los Angeles Kings", "away": "Minnesota Wild", "sport": "hockey", "league": "NHL"}
+    kev = {"event": "KXNHLGAME-26DEC02MINLA", "series": "KXNHLGAME", "teams": ["Minnesota", "Los Angeles"],
+           "time": None, "day": when.date()}
+    assert match(kev, [nba], 0.8) is None
+    assert match(kev, [nba, nhl], 0.8)[0]["id"] == 2
+    # a league whose sport isn't known in advance: what most of its games pair with
+    hits = [({"series": "KXFOOGAME"}, {"sport": "soccer"})] * 3 + [({"series": "KXFOOGAME"}, {"sport": "basketball"})]
+    assert pair_sports(hits) == {"KXFOOGAME": "soccer"}
+    assert pair_sports(hits[3:]) == {}                                  # one game proves nothing
