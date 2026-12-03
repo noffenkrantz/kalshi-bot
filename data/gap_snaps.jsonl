@@ -105305,3 +105305,22 @@
 {"ts":"2026-12-03T14:52:51+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.48,"ask":0.5,"vol24":812}
 {"ts":"2026-12-03T14:53:03+00:00","ticker":"KXSKLGAME-26DEC031300ILINOV-NOV","league":"Slovenia - 1. SKL","fair":0.288,"bid":0.25,"ask":0.3,"vol24":144}
 {"ts":"2026-12-03T14:53:03+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.49,"ask":0.5,"vol24":812}
+{"ts":"2026-12-03T14:53:45+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.48,"ask":0.5,"vol24":812}
+{"ts":"2026-12-03T14:53:50+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6635,"bid":0.48,"ask":0.5,"vol24":812}
+{"ts":"2026-12-03T14:54:56+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.46,"ask":0.49,"vol24":812}
+{"ts":"2026-12-03T14:54:56+00:00","ticker":"KXNKLGAME-26DEC031100KEDKAU-KAU","league":"Lithuania - National Basketball League","fair":0.1969,"bid":0.17,"ask":0.22,"vol24":475}
+{"ts":"2026-12-03T14:55:26+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.45,"ask":0.49,"vol24":812}
+{"ts":"2026-12-03T14:56:05+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.45,"ask":0.48,"vol24":812}
+{"ts":"2026-12-03T14:56:05+00:00","ticker":"KXNKLGAME-26DEC031100KEDKAU-KAU","league":"Lithuania - National Basketball League","fair":0.1969,"bid":0.17,"ask":0.21,"vol24":475}
+{"ts":"2026-12-03T14:57:49+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.46,"ask":0.48,"vol24":812}
+{"ts":"2026-12-03T14:58:28+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.09,"vol24":175}
+{"ts":"2026-12-03T14:59:33+00:00","ticker":"KXCOPADELREYGAME-26DEC03JAEVCF-VCF","league":"Spain - Copa del Rey","fair":0.4918,"bid":0.51,"ask":0.52,"vol24":25810}
+{"ts":"2026-12-03T14:59:46+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6643,"bid":0.47,"ask":0.48,"vol24":812}
+{"ts":"2026-12-03T14:59:46+00:00","ticker":"KXITFMATCH-26DEC02LORMAL-LOR","league":"ITF Men Santa Cruz - R1","fair":0.124,"bid":0.08,"ask":0.1,"vol24":175}
+{"ts":"2026-12-03T15:00:18+00:00","ticker":"KXITFMATCH-26DEC02CIACUE-CIA","league":"ITF Men Santa Cruz - R1","fair":0.1753,"bid":0.13,"ask":0.16,"vol24":295}
+{"ts":"2026-12-03T15:00:18+00:00","ticker":"KXDOTA2GAME-26DEC030930LGDLIQUID-LIQUID","league":"Dota 2 - DreamLeague","fair":0.7526,"bid":0.76,"ask":0.78,"vol24":2262}
+{"ts":"2026-12-03T15:00:52+00:00","ticker":"KXNKLGAME-26DEC031100KEDKAU-KAU","league":"Lithuania - National Basketball League","fair":0.1969,"bid":0.18,"ask":0.2,"vol24":475}
+{"ts":"2026-12-03T15:01:22+00:00","ticker":"KXVALORANTGAME-26DEC031230FIREPCFIC-PCFIC","league":"Valorant - EMEA Kickoff: Turkey Qualifier","fair":0.3133,"bid":0.28,"ask":0.29,"vol24":414}
+{"ts":"2026-12-03T15:01:37+00:00","ticker":"KXNCAAWBGAME-26DEC03CSNCP-CSN","league":"NCAA","fair":0.6584,"bid":0.47,"ask":0.48,"vol24":812}
+{"ts":"2026-12-03T15:01:53+00:00","ticker":"KXNCAAWBGAME-26DEC03CSBUCSB-UCSB","league":"NCAA","fair":0.796,"bid":0.94,"ask":0.96,"vol24":16}
+{"ts":"2026-12-03T15:03:15+00:00","ticker":"KXITFMATCH-26DEC03RAFSCH-RAF","league":"ITF Men Tallahassee - R16","fair":0.2154,"bid":0.2,"ask":0.21,"vol24":1435}
