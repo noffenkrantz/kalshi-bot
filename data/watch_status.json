@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-03T06:56:04+00:00",
- "markets_open": 44,
- "markets_in_play": 37,
+ "updated": "2026-12-03T09:09:58+00:00",
+ "markets_open": 42,
+ "markets_in_play": 42,
  "stations_known": 37,
- "signals_today": 0,
+ "signals_today": 1,
  "bets_today": 0,
- "station_checks_since_start": 60939,
- "recent_errors": [
-  "2026-12-03T05:21:33+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
-  "2026-12-03T05:29:32+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
-  "2026-12-03T05:30:14+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
-  "2026-12-03T05:34:53+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
-  "2026-12-03T05:38:39+00:00 Kalshi: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
- ],
+ "station_checks_since_start": 706,
+ "recent_errors": [],
  "host": "render",
  "research": false,
  "last_research_run": "2026-11-24T14:22:00+00:00",
@@ -20,6 +14,6 @@
  "last_research_error": null,
  "gap_tracker": true,
  "gap_mode": "live",
- "last_gap_snapshot": "2026-12-03T06:47:07+00:00",
- "last_gaps_error": "KalshiError: GET /markets -> HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+ "last_gap_snapshot": "2026-12-03T09:05:50+00:00",
+ "last_gaps_error": null
 }
