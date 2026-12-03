@@ -122,3 +122,6 @@
 {"ts":"2026-12-03T02:51:52+00:00","ticker":"KXITFWMATCH-26DEC03VAZGAI-GAI","side":"yes","fair":0.3212,"n":21,"spent":5.67,"cost":5.96,"avg":0.27,"levels":[[0.27,21]]}
 {"ts":"2026-12-03T03:15:48+00:00","ticker":"KXITFWMATCH-26DEC03DESDIP-DES","side":"yes","fair":0.3056,"n":384,"spent":99.84,"cost":105.02,"avg":0.26,"levels":[[0.26,384]]}
 {"ts":"2026-12-03T03:19:55+00:00","ticker":"KXITFWMATCH-26DEC03SARBOJ-SAR","side":"yes","fair":0.1011,"n":10,"spent":0.6,"cost":0.64,"avg":0.06,"levels":[[0.06,10]]}
+{"ts":"2026-12-03T03:21:57+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":22,"spent":8.79,"cost":9.17,"avg":0.3995,"levels":[[0.39,1],[0.4,21]]}
+{"ts":"2026-12-03T03:24:04+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":116,"spent":48.04,"cost":50.03,"avg":0.4141,"levels":[[0.39,8],[0.41,44],[0.42,64]]}
+{"ts":"2026-12-03T03:27:14+00:00","ticker":"KXNCAAWBGAME-26DEC03NAUMONT-MONT","side":"no","fair":0.5436,"n":20,"spent":7.99,"cost":8.34,"avg":0.3995,"levels":[[0.37,1],[0.38,9],[0.42,10]]}
